@@ -117,7 +117,7 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
   `python ringkasan.py --ch ch001-ch217 --metode awal,acak,textrank,mmr,mmr_kw,emb,kobart,kobart_padat,kobart_ft --dari_berkas`
   (membaca ringkasan yang ada, tanpa meringkas ulang); rata-rata set uji bergeser ≤ 0,002 dan kesimpulan tidak berubah.
 - **Ringkasan per adegan + cek atribusi (metode terbaik saat ini)**: `kobart_unit` = KoBART dasar meringkas tiap unit
-  adegan (`adegan.py`); `kobart_unit_cek` = itu + `cek_atribusi.py`. Cek atribusi: subjek pertama tiap anak kalimat
+  adegan (`adegan.py`); `kobart_unit_cek` = itu + `cek_atribusi.py` (sekarang v2, butir 9; butir 2–8 di bawah memakai v1). Cek atribusi: subjek pertama tiap anak kalimat
   ("A는 …", "A: …") dibandingkan dengan pembicara balon yang isinya paling mirip (KR-SBERT, ambang 0,5); beda → ditolak.
   Urutan percobaan (semua dinilai fakta oleh LLM, lihat `evaluasi_manusia/`):
   1. *Fine-tune per adegan* (`latih_adegan.py`, 138 unit latih, epoch terbaik 3), penilaian buta 8 chapter arc 1
@@ -130,7 +130,8 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
      `kobart_unit_cek` 0,73 (57% benar, 10% salah) vs `kobart_unit` 0,62 vs `kobart` 0,55 vs `kobart_ft` 0,24;
      `kobart_unit_cek` > `kobart` di 19/26 chapter (Wilcoxon p = 0,007). Kalimat benar per chapter: 2,7 (`kobart` 1,2).
      Kalimat benar yang ikut ditolak 9/80 (6 oleh saring "rusak" pada salinan dialog sangat pendek, 3 oleh atribusi).
-     Metrik otomatis kembali terbalik: `sim_kal` `kobart_unit_cek` 0,081 < `kobart` 0,105 < `kobart_ft` 0,135.
+     Metrik otomatis kembali terbalik: `sim_kal` `kobart_unit_cek` 0,081 < `kobart` 0,105 < `kobart_ft` 0,135
+     (angka butir ini untuk v1; dengan v2 lihat butir 9).
   4. *Ringkasan arc* `kobart_unit_cek` (`ringkasan/kobart_unit_cek/arc_*.md`): bukan lagi KoBART yang meringkas ulang
      ringkasan chapter (hasilnya butir panjang yang kacau), melainkan ekstraktif: satu kalimat yang lolos cek per
      chapter, urut cerita. Versi pertama memilih menurut sentralitas TextRank di arc dikurangi penalti mutu (kalimat
@@ -176,7 +177,7 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
      uji yang adil untuk versi pemilih. Versi TextRank+mutu dibuat ulang dari kalimat `kobart_unit_cek` yang sama
      (`arc_textrank.md` di tiap folder); 165 kalimat baru dinilai, 31 memakai penilaian lama.
 
-     | Arc (chapter) | Pemilih | TextRank | Poin acuan tertangkap (P / T) | `rouge1` `kobart_unit_cek` |
+     | Arc (chapter) | Pemilih (v1) | TextRank | Poin acuan tertangkap (P / T) | `rouge1` `kobart_unit_cek` (v1) |
      |---|---|---|---|---|
      | 2 양진수와의 갈등 (39) | 0,68 | 0,63 | 50% / 50% | 0,290 |
      | 3 이리나 결별 (19) | 0,58 | 0,68 | 12% / 12% | 0,300 |
@@ -184,6 +185,8 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
      | 5 최기량 등장 (39) | 0,72 | 0,73 | 47% / 40% | 0,241 |
      | 6 원수지 등장 (17) | 0,62 | 0,62 | 54% / 69% | 0,357 |
      | **Gabungan (128)** | **0,660** | **0,668** | | |
+
+     (Angka tabel ini dihitung dengan cek atribusi v1; arc yang sama dengan v2 ada di butir 9.)
 
      Per chapter pemilih lebih baik di 22, lebih buruk di 23, sama di 83 (Wilcoxon p = 0,82); kalimat benar 47% vs 46%,
      salah 15% vs 13%, tokoh tertukar 23% vs 25%. Kenaikan di arc 1 (0,63 → 0,80) ternyata hanya hasil penyetelan di arc
@@ -195,6 +198,37 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
      sebagai perbaikan; batasnya ada pada kandidat kalimat (potongan dialog per adegan), bukan pada cara memilihnya.
      Juga diperbaiki: `--dari_berkas` dulu ikut menghitung label `[chXXX]` di awal kalimat arc sebagai teks (arc 1
      `rouge1` terbaca 0,259, seharusnya 0,306).
+  9. *Cek atribusi v2* (`cek_atribusi.py`, `Penyaring.halus = True`; `evaluasi_manusia/uji_unit/cek_atribusi_v2.csv`,
+     `evaluasi_manusia/uji_arc_v2/`): anak kalimat juga dipecah di sambungan "~며 / ~면서 / ~고 했고 / ~는데 / ~하자 /
+     ~묻자", dan bagian tanpa nama mewarisi subjek bagian sebelumnya, sehingga "X는 [ucapan X]라며 [ucapan Y]라고 했다"
+     tertangkap. Aturan disetel di 292 kalimat bernilai dari chapter non-uji (arc 1 pilot + uji arc 2–6; kalimat salah
+     karena tokoh tertukar yang ditolak 18 → 27, kalimat benar yang ditolak 7 → 7), dibekukan, lalu diuji satu kali di
+     26 chapter uji. Satu-satunya bukti independen:
+
+     | Set uji 26 chapter | v1 | v2 |
+     |---|---|---|
+     | Kalimat lolos | 125 | 119 |
+     | Skor fakta | 0,728 | 0,748 |
+     | Kalimat benar per chapter | 2,73 | 2,73 |
+     | Kalimat salah per chapter | 0,54 | 0,46 |
+     | Kalimat lolos dengan tokoh tertukar | 25,6% | 22,7% |
+
+     Ketujuh kalimat yang ditolak tambahan tidak ada yang benar utuh (5 sebagian salah, 2 salah); satu kalimat berbalik
+     arah (ch076, "Suwon membeli kacamata", sebagian salah: ditolak v1, lolos v2). Per chapter v2 lebih baik di 6,
+     lebih buruk di 1, sama di 19 (Wilcoxon p = 0,078): **belum nyata pada tingkat 0,05**. Keluaran KoBART tidak berubah
+     (1.056 kalimat `kobart_unit_cek` yang baru semuanya ada di `kobart_unit`); metrik otomatis hampir sama (`sim_kal`
+     0,0814 → 0,0807, `rouge1_kal` 0,1236 → 0,1213, `sim_acuan` 0,4779 → 0,4717).
+     Ringkasan arc ikut berubah di arc 2, 4, dan 5 (1–4 kalimat tiap arc; 1 kalimat baru dinilai, sebagian salah).
+     Skor fakta gabungan arc 2–6: pemilih v2 0,680 vs pemilih v1 0,660 (6 lebih baik / 1 lebih buruk / 121 sama,
+     p = 0,125) vs TextRank 0,668 (23 / 21 / 84, p = 0,73). Per arc v2: 0,705 / 0,579 / 0,643 / 0,744 / 0,618; `rouge1`
+     arc 2, 4, 5: 0,283 / 0,250 / 0,237. **Perbandingan arc ini tidak independen** karena kalimat arc 2–6 ikut
+     dalam set penyetelan; anggap sebagai pemeriksaan konsistensi, bukan bukti. Poin acuan tertangkap belum dihitung ulang.
+     Tidak dikerjakan: kalimat tindakan ("X가 가출했다") yang dicocokkan ke pembicara lain (tidak ada kasus penolakan
+     keliru di data penyetelan) dan pelonggaran saring "rusak" (kalimat benar yang ditolak hanyalah seruan pendek
+     seperti "크윽!!"; menyetelnya berarti melihat set uji untuk kedua kalinya). Keduanya untuk versi beku berikutnya.
+     Catatan: `ringkasan/uji_statistik.csv` dihitung ulang; baris selain `kobart_unit_cek` hanya berubah di kolom
+     `p_holm` (koreksi ikut berubah), dan tiga baris membandingkan `kobart_unit_cek` v2 dengan `kobart_unit_multi*`
+     (dibuat dengan v1, tidak dibuat ulang karena hasil negatif) yang kini tampak nyata di `rougeL` / `rouge1_kal`.
 
 GPU NVIDIA: pasang torch versi CUDA dulu, mis. `pip install torch --index-url https://download.pytorch.org/whl/cu128`.
 
