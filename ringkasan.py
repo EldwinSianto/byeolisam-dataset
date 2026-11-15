@@ -15,6 +15,16 @@ Metode ekstraktif (memilih kalimat asli, tidak menulis kalimat baru):
 Metode abstraktif (menulis kalimat baru):
   kobart    KoBART (transformer kecil ~124M, --kobart) bertingkat: dialog chapter dipotong per ~--max_in token
             ("Nama: teks" per baris), tiap potongan diringkas jadi satu kalimat; arc = ringkasan dari ringkasan chapter.
+  kobart_tag     seperti kobart, tetapi jenis teks ditandai: "Nama(속마음): ..." (pikiran), "Nama(글): ..." (tulisan)
+  kobart_adegan  seperti kobart_tag, tetapi input dipotong PER ADEGAN (lihat di bawah), bukan per jumlah token
+Input padat (padat.py: baris "Nama: teks" satu chapter, dipadatkan TextRank sampai <= 1000 token, satu ringkasan utuh):
+  kobart_padat   KoBART dasar (--kobart) tanpa pelatihan tambahan, pada input padat
+  kobart_ft      KoBART hasil fine-tune (--kobart_ft, latih_kobart.py: 61 acuan latih, validasi arc 1) pada input padat
+Varian ekstraktif per adegan (ablasi; ketiga varian ini TIDAK lebih baik di set setel, jadi tidak dipakai di hasil utama):
+  mmr_adegan  unit yang dipilih = jendela --w balon berurutan dalam satu adegan (bukan balon tunggal), dinilai seperti
+              mmr_kw; unit yang tumpang tindih tidak boleh dipilih bersama; total balon = k seperti metode lain.
+Adegan: batas dipasang bila jarak vertikal ke balon sebelumnya >= --jeda % tinggi chapter, atau pada narasi pendek
+  berisi waktu/tempat (mis. "토요일", "준현의 집.", "(라떼월드 가는 날)"); adegan < --min_adegan balon digabung ke sebelumnya.
 Kata sangat umum (STOP: 80 morfem tersering + kata fungsi) dibuang sebelum menghitung kemiripan TF-IDF.
 Arc ekstraktif: kandidat = gabungan ringkasan chapter dalam arc (batas arc dari arc.csv), lalu dipilih lagi.
 
@@ -26,7 +36,18 @@ Metrik tanpa ringkasan acuan (dihitung terhadap teks chapter/arc):
   nama_asing proporsi nama tokoh di ringkasan yang tidak muncul di sumber (indikasi halusinasi; 0 = baik)
 Dengan ringkasan acuan (acuan/ringkasan_acuan.csv, bila ada untuk chapter/arc itu):
   rouge1/2/L ROUGE F1 pada morfem isi Kiwi;  sim_acuan  F1 kemiripan embedding evaluasi per kalimat
-Keluaran: ringkasan/<metode>/chNNN.md, ringkasan/<metode>/arc_*.md, ringkasan/metrik.csv
+  *_lain     rata-rata skor yang sama terhadap acuan semua chapter LAIN (batas bawah: gaya sama, isi beda)
+  *_kal      terkalibrasi = skor chapter sama - *_lain (kecocokan isi; 0 = tidak lebih baik dari chapter acak)
+             Perlu karena sim_acuan acuan-vs-acuan chapter lain saja sudah ~0,5 (embedding banyak menangkap gaya).
+
+Pembagian set (kolom `set` di metrik.csv, hanya chapter yang punya acuan):
+  setel  chapter yang dipakai saat mengembangkan/menyetel metode (--setel, default arc 1 ch001-ch016)
+  uji    chapter acuan lainnya; kesimpulan akhir hanya dari set ini
+Uji statistik (ringkasan/uji_statistik.csv): Wilcoxon signed-rank berpasangan per chapter untuk setiap pasangan
+metode pada set uji, per metrik acuan; p dikoreksi Holm untuk banyak perbandingan dalam satu metrik.
+  python ringkasan.py --statistik      # hanya menghitung ulang uji dari ringkasan/metrik.csv yang sudah ada
+
+Keluaran: ringkasan/<metode>/chNNN.md, ringkasan/<metode>/arc_*.md, ringkasan/metrik.csv, ringkasan/uji_statistik.csv
 """
 import argparse, csv, random, re, time
 from collections import Counter
@@ -39,18 +60,74 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--ch", default="ch001-ch016", help="rentang chapter, mis. ch001-ch016")
-ap.add_argument("--metode", default="awal,acak,textrank,mmr,mmr_kw,emb,kobart")
+ap.add_argument("--metode", default="awal,acak,textrank,mmr,mmr_kw,emb,kobart",
+                help="varian ablasi (kobart_tag, kobart_adegan, mmr_adegan) bisa ditambahkan; lihat ringkasan/ablasi_setel.csv")
 ap.add_argument("--k", type=int, default=0, help="jumlah kalimat per chapter (0 = otomatis ~8%%, min 6, maks 12)")
 ap.add_argument("--k_arc", type=int, default=15)
 ap.add_argument("--lam", type=float, default=0.7, help="bobot relevansi pada MMR")
 ap.add_argument("--emb", default="jhgan/ko-sroberta-multitask", help="embedding untuk memilih kalimat (metode emb)")
 ap.add_argument("--emb_eval", default="snunlp/KR-SBERT-V40K-klueNLI-augSTS", help="embedding untuk metrik")
 ap.add_argument("--kobart", default="EbanLee/kobart-summary-v3", help="KoBART ringkasan (dipilih dari 4 kandidat, lihat README)")
+ap.add_argument("--kobart_ft", default="model/kobart_ft", help="folder KoBART hasil latih_kobart.py (metode kobart_ft)")
 ap.add_argument("--max_in", type=int, default=400, help="panjang maksimum satu potongan input KoBART (token)")
 ap.add_argument("--out", default="ringkasan")
+ap.add_argument("--jeda", type=float, default=2.5, help="jarak vertikal (%% tinggi chapter) yang dianggap ganti adegan")
+ap.add_argument("--min_adegan", type=int, default=3, help="adegan lebih kecil dari ini digabung ke adegan sebelumnya")
+ap.add_argument("--w", type=int, default=3, help="ukuran jendela balon untuk mmr_adegan")
+ap.add_argument("--kb_adegan", default="kemas", choices=["kemas", "satu"],
+                help="kobart_adegan: kemas = beberapa adegan utuh digabung sampai --max_in; satu = satu adegan satu kalimat")
+ap.add_argument("--kb_tag", type=int, default=1, help="kobart_adegan: 1 = tandai (속마음)/(글), 0 = tanpa tanda")
+ap.add_argument("--setel", default="ch001-ch016", help="rentang chapter set penyetelan; acuan lain = set uji")
+ap.add_argument("--statistik", action="store_true", help="hanya uji statistik dari metrik.csv yang ada")
+ap.add_argument("--dari_berkas", action="store_true",
+                help="tidak meringkas ulang: baca ringkasan/<metode>/*.md yang ada lalu hitung metrik saja (mis. setelah acuan dibetulkan)")
 a = ap.parse_args()
-
 OUT = Path(a.out)
+METRIK_ACUAN = ["rouge1", "rouge2", "rougeL", "sim_acuan", "rouge1_kal", "rougeL_kal", "sim_kal"]
+
+
+def uji_statistik(M):
+    """Wilcoxon berpasangan (per chapter) antar-metode pada set uji, koreksi Holm per metrik."""
+    from itertools import combinations
+    from scipy.stats import wilcoxon
+    U = M[(M.tingkat == "chapter") & (M.get("set") == "uji")]
+    if U.empty:
+        print("(tidak ada chapter set uji yang punya acuan)"); return
+    baris_ = []
+    for v in [m for m in METRIK_ACUAN if m in U]:
+        W = U.pivot(index="nama", columns="metode", values=v).dropna()
+        hasil_v = []
+        for x, y in combinations(W.columns, 2):
+            d = W[x] - W[y]
+            p = wilcoxon(W[x], W[y]).pvalue if (d != 0).any() else 1.0
+            hasil_v.append({"metrik": v, "a": x, "b": y, "n": len(d), "rata_a": W[x].mean(), "rata_b": W[y].mean(),
+                            "selisih": d.mean(), "a_menang": int((d > 0).sum()), "b_menang": int((d < 0).sum()), "p": p})
+        # koreksi Holm
+        urut = sorted(range(len(hasil_v)), key=lambda i: hasil_v[i]["p"]); m_ = len(hasil_v); maks = 0
+        for r, i in enumerate(urut):
+            maks = max(maks, min(1.0, (m_ - r) * hasil_v[i]["p"])); hasil_v[i]["p_holm"] = maks
+        baris_ += hasil_v
+    if not baris_:
+        print("(uji statistik dilewati: butuh minimal dua metode)"); return
+    S = pd.DataFrame(baris_)
+    S["nyata"] = S.p_holm < 0.05
+    S.round(4).to_csv(OUT / "uji_statistik.csv", index=False, encoding="utf-8-sig")
+    n = U.nama.nunique()
+    print(f"\n== Set uji: {n} chapter (set setel {a.setel} tidak dihitung) ==")
+    print(U.groupby("metode", sort=False)[[m for m in METRIK_ACUAN if m in U]].mean().round(3).to_string())
+    for v in S.metrik.unique():
+        T = S[S.metrik == v]
+        print(f"\n{v}: pasangan yang berbeda nyata (Wilcoxon, Holm p<0,05)")
+        for r in T[T.nyata].itertuples():
+            lebih, kurang = (r.a, r.b) if r.selisih > 0 else (r.b, r.a)
+            print(f"  {lebih:8s} > {kurang:8s}  selisih {abs(r.selisih):.3f}  menang {max(r.a_menang, r.b_menang)}/{r.n}  p_holm={r.p_holm:.4f}")
+        sama = T[~T.nyata]
+        print("  tidak berbeda nyata:", ", ".join(f"{r.a}~{r.b}" for r in sama.itertuples()) or "-")
+
+
+if a.statistik:
+    uji_statistik(pd.read_csv(OUT / "metrik.csv", encoding="utf-8-sig"))
+    raise SystemExit
 df = pd.read_csv("data/dialog.csv", encoding="utf-8-sig").sort_values("urutan").reset_index(drop=True)
 df["teks"] = df.teks.astype(str).str.replace("\n", " ")
 df["gi"] = df.index
@@ -160,21 +237,77 @@ def pilih(rows, k, metode, seed=0):
     return sorted(sel)
 
 
+# ---------- adegan ----------
+POLA_WAKTU = re.compile(r"요일|날|시각|시점|아침|점심|저녁|밤|새벽|방과|다음|\d+년|\d+월|\d+일|집|학교|교실|건물|공원|병원|가게|^\(.*\)$")
+
+
+def tandai_adegan():
+    """kolom df.adegan: nomor adegan dalam chapter (untuk baris isi)."""
+    df["adegan"] = -1
+    for c, d in df[df.isi].groupby("chapter"):
+        g = d.posisi_persen.diff().fillna(99).values
+        cap = (d.pembicara.eq("Narration") & d.teks.str.len().le(20) & d.teks.str.contains(POLA_WAKTU)).values
+        b = (g >= a.jeda) | cap
+        for i in range(1, len(b)):  # keterangan berturut-turut ("2006년." "3월의 어느 날.") = satu batas
+            if cap[i] and cap[i - 1] and g[i] < a.jeda:
+                b[i] = False
+        sid = np.cumsum(b) - 1
+        ukuran = Counter(sid); peta, cur = {}, -1
+        for x in sorted(ukuran):
+            if cur < 0 or ukuran[x] >= a.min_adegan:
+                cur += 1
+            peta[x] = cur
+        df.loc[d.index, "adegan"] = [peta[x] for x in sid]
+
+
+def pilih_adegan(rows, k, w):
+    """mmr_adegan: pilih jendela w balon berurutan dalam satu adegan; kembalikan (posisi balon, daftar unit)."""
+    U = []
+    for _, g in rows.groupby("adegan", sort=True):
+        idx = list(g.index)
+        U += [idx] if len(idx) <= w else [idx[i:i + w] for i in range(len(idx) - w + 1)]
+    if sum(map(len, U)) <= k:
+        return list(range(len(rows))), U
+    mf = [sum((rows.morf[i] for i in u), []) for u in U]
+    X = tfidf(mf); S = X @ X.T
+    tr = textrank(S); rel = (tr - tr.min()) / (np.ptp(tr) or 1)
+    kw = np.array([sum(KW[rows.chapter.iloc[0]].get(t, 0) for t in set(m)) for m in mf])
+    rel = 0.5 * rel + 0.5 * (kw - kw.min()) / (np.ptp(kw) or 1)
+    pil, dipakai = [], set()
+    while len(dipakai) < k:
+        sc = a.lam * rel - (1 - a.lam) * (S[:, pil].max(1) if pil else 0)
+        for j, u in enumerate(U):
+            if dipakai & set(u) or len(dipakai) + len(u) > k + w - 1:
+                sc[j] = -1e9
+        j = int(np.argmax(sc))
+        if sc[j] <= -1e9:
+            break
+        pil.append(j); dipakai |= set(U[j])
+    return sorted(dipakai), [U[j] for j in sorted(pil, key=lambda j: U[j][0])]
+
+
 # ---------- KoBART abstraktif ----------
 _KB = {}
 
 
-def kobart(potongan):
-    """potongan: daftar string input; keluaran: satu kalimat ringkasan per potongan."""
+def _muat(model):
+    """(tokenizer, model) KoBART, dimuat sekali per nama model / folder."""
     import torch
-    if not _KB:
+    if model not in _KB:
         from huggingface_hub import hf_hub_download
         from transformers import PreTrainedTokenizerFast, BartForConditionalGeneration
         # tokenizer.json dimuat langsung: AutoTokenizer di transformers 5 salah mengenali tokenizer KoBART (jadi byte-level)
-        _KB["tok"] = PreTrainedTokenizerFast(tokenizer_file=hf_hub_download(a.kobart, "tokenizer.json"))
-        _KB["mdl"] = BartForConditionalGeneration.from_pretrained(a.kobart).to(
-            "cuda" if torch.cuda.is_available() else "cpu").eval()
-    tok, mdl = _KB["tok"], _KB["mdl"]
+        tj = Path(model) / "tokenizer.json"
+        tok = PreTrainedTokenizerFast(tokenizer_file=str(tj) if tj.exists() else hf_hub_download(model, "tokenizer.json"))
+        mdl = BartForConditionalGeneration.from_pretrained(model).to("cuda" if torch.cuda.is_available() else "cpu").eval()
+        _KB[model] = (tok, mdl)
+    return _KB[model]
+
+
+def kobart(potongan, model=None, max_len=96):
+    """potongan: daftar string input; keluaran: satu ringkasan per potongan (model default = --kobart)."""
+    import torch
+    tok, mdl = _muat(model or a.kobart)
     bos, eos, pad = mdl.config.bos_token_id, mdl.config.eos_token_id, mdl.config.pad_token_id
     out = []
     for i in range(0, len(potongan), 8):
@@ -183,17 +316,14 @@ def kobart(potongan):
         x = torch.tensor([s + [pad] * (n - len(s)) for s in ids], device=mdl.device)
         m = torch.tensor([[1] * len(s) + [0] * (n - len(s)) for s in ids], device=mdl.device)
         with torch.no_grad():
-            g = mdl.generate(input_ids=x, attention_mask=m, num_beams=4, max_length=96, no_repeat_ngram_size=3,
+            g = mdl.generate(input_ids=x, attention_mask=m, num_beams=4, max_length=max_len, no_repeat_ngram_size=3,
                              early_stopping=True)
         out += [t.strip() for t in tok.batch_decode(g, skip_special_tokens=True)]
     return out
 
 
 def potong(baris_list):
-    tok = _KB["tok"] if _KB else None
-    if tok is None:
-        kobart(["."])  # memuat model
-        tok = _KB["tok"]
+    tok = _muat(a.kobart)[0]
     hasil, cur, n = [], [], 0
     for b in baris_list:
         l = len(tok.tokenize(b)) + 1
@@ -207,6 +337,34 @@ def potong(baris_list):
 
 def nama_kr(sp):
     return sp if re.fullmatch(r"[가-힣]{2,4}", str(sp)) else {"Narration": "내레이션"}.get(sp, "누군가")
+
+
+def baris_kb(r, tag):
+    nm = nama_kr(r.pembicara)
+    if tag and nm != "내레이션":
+        nm += {"pikiran": "(속마음)", "tulisan": "(글)"}.get(r.tipe, "")
+    return f"{nm}: {r.teks}"
+
+
+def potong_adegan(src):
+    """potongan input KoBART yang tidak memotong adegan (adegan > --max_in tetap dipotong per token)."""
+    tok = _muat(a.kobart)[0]
+    grup = [[baris_kb(r, a.kb_tag) for r in g.itertuples()] for _, g in src.groupby("adegan", sort=True)]
+    hasil, cur, n = [], [], 0
+    for gr in grup:
+        L = sum(len(tok.tokenize(b)) + 1 for b in gr)
+        if L > a.max_in:  # adegan terlalu panjang: gabung dengan sisa sebelumnya lalu potong per token
+            hasil += potong(cur + gr); cur, n = [], 0
+            continue
+        if a.kb_adegan == "satu":
+            hasil.append("\n".join(gr))
+            continue
+        if cur and n + L > a.max_in:
+            hasil.append("\n".join(cur)); cur, n = [], 0
+        cur += gr; n += L
+    if cur:
+        hasil.append("\n".join(cur))
+    return hasil
 
 
 # ---------- metrik ----------
@@ -229,7 +387,7 @@ def metrik(semua, teks, kunci=None):
     out = dict(js=round(js, 4), cakupan=round(cak, 4), cak_emb=round(cak_e, 4), ulang=round(ul, 4),
                nama_asing=round(asing, 3))
     if kunci in ACUAN:
-        out.update(banding_acuan(teks, ACUAN[kunci]))
+        out.update(banding_acuan(teks, kunci))
     return out
 
 
@@ -254,21 +412,61 @@ def _lcs(x, y):
     return d[-1]
 
 
-def banding_acuan(teks, acuan):
-    """ROUGE-1/2/L (F1) pada morfem isi (Kiwi, tanpa STOP agar nama tokoh tetap dihitung) dan
-    sim_acuan: F1 kemiripan embedding per kalimat (tiap kalimat acuan ↔ kalimat ringkasan terdekat, dan sebaliknya)."""
-    s, r = morf(" ".join(teks)), morf(acuan)
+_KA = {}
+
+
+def _kal_acuan(nama):
+    """kalimat, morfem, dan embedding sebuah ringkasan acuan (di-cache)."""
+    if nama not in _KA:
+        t = ACUAN[nama]
+        ka = [k for k in re.split(r"(?<=[.!?])\s+",t) if k.strip()]
+        _KA[nama] = (morf(t), embed(a.emb_eval, ka))
+    return _KA[nama]
+
+
+def _skor(s, Es, nama):
+    """ROUGE-1/2/L dan sim_acuan ringkasan (morfem s, embedding Es) terhadap acuan `nama`."""
+    r, Ea = _kal_acuan(nama)
     out = {}
     for n in (1, 2):
         cs_ = Counter(zip(*[s[i:] for i in range(n)])); cr = Counter(zip(*[r[i:] for i in range(n)]))
         ov = sum((cs_ & cr).values())
-        out[f"rouge{n}"] = round(_f(ov / max(sum(cs_.values()), 1), ov / max(sum(cr.values()), 1)), 4)
+        out[f"rouge{n}"] = _f(ov / max(sum(cs_.values()), 1), ov / max(sum(cr.values()), 1))
     l = _lcs(s, r)
-    out["rougeL"] = round(_f(l / max(len(s), 1), l / max(len(r), 1)), 4)
-    ka = [k for k in re.split(r"(?<=[.!?다])\s+", acuan) if k.strip()]
-    S = embed(a.emb_eval, teks) @ embed(a.emb_eval, ka).T
-    out["sim_acuan"] = round(_f(float(S.max(1).mean()), float(S.max(0).mean())), 4)
+    out["rougeL"] = _f(l / max(len(s), 1), l / max(len(r), 1))
+    S = Es @ Ea.T
+    out["sim_acuan"] = _f(float(S.max(1).mean()), float(S.max(0).mean()))
     return out
+
+
+def banding_acuan(teks, kunci):
+    """ROUGE-1/2/L (F1) pada morfem isi (Kiwi, tanpa STOP agar nama tokoh tetap dihitung) dan
+    sim_acuan: F1 kemiripan embedding per kalimat (tiap kalimat acuan <-> kalimat ringkasan terdekat, dan sebaliknya).
+    Terkalibrasi (*_kal, hanya tingkat chapter): skor terhadap acuan chapter itu dikurangi rata-rata skor terhadap
+    acuan semua chapter LAIN. Ini membuang bagian skor yang datang dari gaya bahasa (narasi vs dialog) dan kata umum,
+    sehingga yang tersisa adalah kecocokan isi khusus chapter itu (0 = tidak lebih cocok daripada chapter acak)."""
+    s, Es = morf(" ".join(teks)), embed(a.emb_eval, teks)
+    sama = _skor(s, Es, kunci)
+    out = {k: round(v, 4) for k, v in sama.items()}
+    if re.fullmatch(r"ch\d{3}", kunci):
+        lain = [_skor(s, Es, n) for n in ACUAN if n != kunci and re.fullmatch(r"ch\d{3}", n)]
+        for k in ("rouge1", "rougeL", "sim_acuan"):
+            nl = "sim" if k == "sim_acuan" else k
+            out[f"{nl}_lain"] = round(float(np.mean([x[k] for x in lain])), 4)
+            out[f"{nl}_kal"] = round(sama[k] - out[f"{nl}_lain"], 4)
+    return out
+
+
+def baca_md(p):
+    """butir ringkasan dari berkas .md yang ditulis skrip ini (kebalikan dari baris() / '- kalimat')."""
+    out = []
+    for l in p.read_text(encoding="utf-8").splitlines()[2:]:
+        if l.startswith("- "):
+            out.append(l[2:])
+        elif out and l.strip():
+            out[-1] += "\n" + l  # teks balon yang memuat baris baru
+    pola = re.compile(r"(?:\[ch\d{3}\] )?\*\*.+?\*\* \(\w+\): (.*?)\s+`\S+`\s*$", re.S)
+    return [m.group(1) if (m := pola.fullmatch(b)) else b for b in out]
 
 
 def baris(r, ch=False):
@@ -285,6 +483,8 @@ _e = embed(a.emb_eval, pakai.teks); E_EVAL = np.zeros((len(df), _e.shape[1]), np
 if "emb" in metodes:
     _e = embed(a.emb, pakai.teks); E_SEL = np.zeros((len(df), _e.shape[1]), np.float32); E_SEL[pakai.gi.values] = _e
 
+tandai_adegan()
+_UNIT, _SARING, _DITOLAK = {}, [None], []
 hasil = []
 for metode in metodes:
     t0 = time.time()
@@ -292,12 +492,50 @@ for metode in metodes:
     per_ch = {}
     for c in chs:
         semua = df[(df.chapter == c) & df.kandidat].reset_index(drop=True)
-        if metode == "kobart":
+        if a.dari_berkas:
+            teks = baca_md(D / f"{c}.md")
+            hasil.append({"tingkat": "chapter", "nama": c, "metode": metode, "k": len(teks), **metrik(semua, teks, c)})
+            continue
+        if metode in ("kobart_padat", "kobart_ft"):
+            from padat import baris_chapter, padatkan
+            mod = a.kobart if metode == "kobart_padat" else a.kobart_ft
+            inp = padatkan(baris_chapter(df[df.chapter == c]), _muat(mod)[0], 1000)
+            ring = kobart([inp], mod, max_len=320)[0]
+            teks = [k for k in re.split(r"(?<=[.!?])\s+",ring) if k.strip()] or [ring]; per_ch[c] = teks
+            isi = "\n".join(f"- {t}" for t in teks)
+            judul = f"{len(teks)} kalimat, satu ringkasan dari input padat {len(inp.splitlines())} baris"
+        elif metode in ("kobart_unit", "kobart_unit_cek"):
+            # KoBART dasar per unit adegan (adegan.py), 1-2 kalimat per unit; _cek = + cek_atribusi.py
+            if c not in _UNIT:
+                import adegan
+                U = adegan.unit_chapter(df[df.chapter == c].sort_values("urutan"), _muat(a.kobart)[0])
+                hasil_u = kobart([adegan.teks_unit(u) for u in U], max_len=128)
+                _UNIT[c] = ([k for t in hasil_u for k in re.split(r"(?<=[.!?])\s+", t) if k.strip()], len(U))
+            teks, n_u = _UNIT[c]
+            judul = f"{len(teks)} kalimat dari {n_u} unit adegan"
+            if metode == "kobart_unit_cek":
+                if _SARING[0] is None:
+                    from cek_atribusi import Penyaring
+                    _SARING[0] = Penyaring(tokoh.pembicara.tolist(), lambda t: embed(a.emb_eval, t))
+                teks, alasan = _SARING[0].saring(teks, df[df.chapter == c])
+                _DITOLAK.extend({"chapter": c, "kalimat": k, "alasan": al} for k, al in zip(_UNIT[c][0], alasan) if al)
+                judul = f"{len(teks)} dari {len(_UNIT[c][0])} kalimat lolos cek, {n_u} unit adegan"
+            teks = teks or ["(tidak ada kalimat yang lolos)"]
+            per_ch[c] = teks
+            isi = "\n".join(f"- {t}" for t in teks)
+        elif metode.startswith("kobart"):
             src = df[(df.chapter == c) & df.isi]
-            pot = potong([f"{nama_kr(r.pembicara)}: {r.teks}" for r in src.itertuples()])
+            pot = (potong_adegan(src) if metode == "kobart_adegan"
+                   else potong([baris_kb(r, metode == "kobart_tag") for r in src.itertuples()]))
             teks = kobart(pot); per_ch[c] = teks
             isi = "\n".join(f"- {t}" for t in teks)
             judul = f"{len(teks)} kalimat dari {len(pot)} potongan dialog ({len(src)} baris)"
+        elif metode == "mmr_adegan":
+            k = a.k or max(6, min(12, round(0.08 * len(semua))))
+            idx, U = pilih_adegan(semua, k, a.w)
+            pil = semua.iloc[idx]; per_ch[c] = pil; teks = pil.teks.tolist()
+            isi = "\n\n".join("\n".join(baris(r) for r in semua.iloc[u].itertuples()) for u in U)
+            judul = f"{len(pil)} dari {len(semua)} kalimat, {len(U)} potongan adegan"
         else:
             k = a.k or max(6, min(12, round(0.08 * len(semua))))
             pil = semua.iloc[pilih(semua, k, metode, seed=int(c[2:]))]; per_ch[c] = pil
@@ -310,14 +548,21 @@ for metode in metodes:
         if len(cs) < 2:
             continue
         semua = df[df.chapter.isin(cs) & df.kandidat].reset_index(drop=True)
-        if metode == "kobart":
+        if a.dari_berkas:
+            f = D / f"arc_{ar['dari']}-{ar['sampai']}.md"
+            if f.exists():
+                teks = baca_md(f)
+                hasil.append({"tingkat": "arc", "nama": ar["arc"], "metode": metode, "k": len(teks),
+                              **metrik(semua, teks, f"{ar['arc']} ({ar['dari']}-{ar['sampai']})")})
+            continue
+        if metode.startswith("kobart"):
             # tingkat 2: ringkasan chapter digabung, dipotong lagi, diringkas lagi
             pot = potong([f"[{c}] " + " ".join(per_ch[c]) for c in cs])
             teks = kobart(pot)
             isi = "\n".join(f"- {t}" for t in teks)
         else:
             kand = pd.concat([per_ch[c] for c in cs]).sort_values("urutan").reset_index(drop=True)
-            pil = kand.iloc[pilih(kand, a.k_arc, metode, seed=1)]
+            pil = kand.iloc[pilih(kand, a.k_arc, "mmr_kw" if metode == "mmr_adegan" else metode, seed=1)]
             teks = pil.teks.tolist(); isi = "\n".join(baris(r, ch=True) for r in pil.itertuples())
         hasil.append({"tingkat": "arc", "nama": ar["arc"], "metode": metode, "k": len(teks),
                       **metrik(semua, teks, f"{ar['arc']} ({ar['dari']}-{ar['sampai']})")})
@@ -325,7 +570,16 @@ for metode in metodes:
             f"# Arc {ar['arc']} ({ar['dari']}–{ar['sampai']}) — {metode}\n\n{isi}\n", encoding="utf-8")
     print(f"{metode}: {time.time() - t0:.1f} dtk", flush=True)
 
+if _DITOLAK:
+    pd.DataFrame(_DITOLAK).to_csv(OUT / "kobart_unit_cek" / "ditolak.csv", index=False, encoding="utf-8-sig")
 M = pd.DataFrame(hasil)
+if (OUT / "metrik.csv").exists():  # metode yang tidak dijalankan ulang tetap disimpan
+    _L = pd.read_csv(OUT / "metrik.csv", encoding="utf-8-sig")
+    M = pd.concat([_L[~_L.metode.isin(metodes)].drop(columns="set", errors="ignore"), M], ignore_index=True)
+_lo, _, _hi = a.setel.partition("-")
+_ada = M.rouge1.notna() if "rouge1" in M else pd.Series(False, index=M.index)
+M["set"] = np.where(~_ada | (M.tingkat != "chapter"), "", np.where(M.nama.between(_lo, _hi or _lo), "setel", "uji"))
 M.to_csv(OUT / "metrik.csv", index=False, encoding="utf-8-sig")
-kol = [k for k in ["k", "js", "cakupan", "cak_emb", "ulang", "nama_asing", "rouge1", "rouge2", "rougeL", "sim_acuan"] if k in M]
+kol = [k for k in ["k", "js", "cakupan", "cak_emb", "ulang", "nama_asing", "rouge1", "rouge2", "rougeL", "sim_acuan", "rouge1_kal", "sim_kal"] if k in M]
 print(M.groupby(["tingkat", "metode"], sort=False)[kol].mean().round(3).to_string())
+uji_statistik(M)

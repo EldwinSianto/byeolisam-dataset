@@ -1,0 +1,188 @@
+﻿id,metode,penilaian,jenis,kalimat,n_klausa,klausa,kep
+ch002-S01,kobart_ft,Salah,Tokoh tertukar,"김인섭은 지수원에게 오늘 촛불한다고 도와 달라고 부탁하고, 지수원은 설칠 때부터 알아봤다고 답한다.",2,김인섭~오인호(0.63)✗ ; 지수원~김인섭(0.78)✗,tolak
+ch002-S02,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,지수원은 내가 없는게 더 행복한 너~라면 못난 내 사아~랑도 지랄들을 한다고 했다.,1,지수원~지수원(0.69)✓,lolos
+ch002-S03,kobart_adegan_ft,Sebagian salah,Hubungan/alasan salah,김인섭은 신난은행 앞에서 이준현과 혜원을 만난다.,1,김인섭~김인섭(0.46)✓,tak bisa dicek
+ch002-S04,kobart_adegan_dasar,Benar,,"지수원(속마음): 내가 하는 이야기들은, 내 관심사는, 애들한테는 통할까?",1,지수원~지수원(0.70)✓,lolos
+ch002-S05,kobart,Sebagian salah,Tokoh tertukar,설효림이 머리 잘랐다는 말에 설효림은 원래는 더 짧아야 한다고 말했다.,1,설효림~Unknown(0.00)✗,tak bisa dicek
+ch002-S06,kobart_adegan_ft,Salah,Tokoh tertukar,"김인섭은 이준현에게 오늘 촛불을 한다고 도와 달라고 하고, 이준현은 설칠 때부터 알아본다.",2,김인섭~오인호(0.63)✗ ; 이준현~김인섭(0.79)✗,tolak
+ch002-S07,kobart_adegan_ft,Salah,Tokoh tertukar,급식 시간에 설효림이 두발을 잘랐다는 이야기를 들은 김인섭은 이준현에게 머리통을 자르라고 한다.,1,설효림~지수원(0.47)✗,tak bisa dicek
+ch002-S08,kobart_adegan_ft,Salah,Tokoh tertukar,설효림은 지수원에게 양진수가 양진수와 같은 패거리였냐고 묻는다.,1,설효림~지수원(0.51)✗,tolak
+ch002-S09,kobart_ft,Tak bermakna,,지수원은 박동에게 마음을 준대신 준 여자애를 본 이후로 못난 내 사아랑도 지랄을 한다.,1,지수원~지수원(0.67)✓,lolos
+ch002-S10,kobart,Benar,,지수원은 키도 작고 성격도 소심하고 입담도 없다.,1,지수원~지수원(0.96)✓,lolos
+ch002-S11,kobart_adegan_dasar,Benar,Salinan dialog,점근할 자신도 없어.지수원( 속마음).,0,,tak bisa dicek
+ch002-S12,kobart_adegan_ft,Salah,Tokoh tertukar,"지수원은 여자친구와 말 섞는 장면조차 목격된 적이 없다고 말하고, 인섭은 키도 작고 성격도 소심하고 입담도 없다고 생각한다.",1,지수원~지수원(0.72)✓,lolos
+ch002-S13,kobart_adegan_dasar,Benar,,지수원은 키도 작고 성격도 소심하고 입담도 없다.,1,지수원~지수원(0.96)✓,lolos
+ch002-S14,kobart_adegan_ft,Salah,Kejadian dikarang,"박동은 마음을 준 대신 지수원에게 화를 내고, 지수원은 혼자만의 사랑이라 그랬을 것이라고 생각한다.",2,박동~지수원(0.64)✗ ; 지수원~지수원(0.91)✓,tolak
+ch002-S15,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,설효림이 머리 잘랐다는 말에 설효림은 원래는 더 짧아야 한다고 했다.,1,설효림~Unknown(0.00)✗,tak bisa dicek
+ch002-S16,kobart,Sebagian salah,Tokoh tertukar,지수원은 내가 없는게 더 행복한 너~라면 못난 내 사아~랑도 지랄들을 한다고 했다.,1,지수원~지수원(0.69)✓,lolos
+ch002-S17,kobart_ft,Salah,Tokoh tertukar,"지수원은 여자 잘 아는 척 하면서 랑 말 섞는 장면조차 목격된 적 없다고 말하고, 설효림은 원래는 더 짧아야 한다고 말한다.",1,설효림~Unknown(0.00)✗,tak bisa dicek
+ch002-S18,kobart_adegan_dasar,Sebagian salah,Lainnya,"설효림,지수원,지수원은 머리 잘랐다고 말했다.지수원은 하랑이는 짧도 안되니 무슨 대화를 할까,지수원은 엄청 수줍은 아이일 것 같다고 했다.지수원은 같은 패거리였냐고 했다.",1,지수원~지수원(0.50)✓,lolos
+ch002-S19,kobart_adegan_dasar,Benar,Salinan dialog,지수원: 나와는 너무 다른 냄새.,1,지수원~지수원(0.85)✓,lolos
+ch002-S20,kobart,Sebagian salah,Hubungan/alasan salah,지수원은 양진수에게 사과해달라고 했다. 양진수는 미안하다고 했다. 지수원은 그 애한테는 통할 것 같다고 했다.지수원은 내 존재를 알릴 수 있을까? 했다.,3,지수원~지수원(0.51)✓ ; 양진수~지수원(0.53)✗ ; 지수원~지수원(0.65)✓,tolak
+ch002-S21,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,"양진수는 이준현에게 지랄 좀 하지 말라고 하고, 지수원은 양진수에게 사과하라고 한다.",2,양진수~박동(0.51)✗ ; 지수원~지수원(0.53)✓,tolak
+ch004-S01,kobart,Sebagian salah,Nama tidak dikenal,김 씨는 중딩때 봤던 고딩 형들처럼 어른스러워 지는 건 멀고도 허난한 길이라고 했다.,0,,tak bisa dicek
+ch004-S02,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,이리나에게 100일에 뭔가 해줄거 없을까라는 김진경의 물음에 진경은 특별한 거라 했다.,0,,tak bisa dicek
+ch004-S03,kobart_ft,Salah,Tokoh tertukar,"박동은 설효림에게 양진수가 자신을 괴롭히고 싶다고 장난치고, 양진수는 왜 이리나에게 화풀이를 하냐고 따진다.",2,박동~설효림(0.50)✓ ; 양진수~양진수(0.51)✓,lolos
+ch004-S04,kobart_adegan_ft,Salah,Tokoh tertukar,"김인섭은 이준현에게 설효림이 중딩때 잘 나갔냐고 묻고, 지수원은 친구들끼리 놀러 가겠다고 한다.",2,김인섭~박동(0.50)✓ ; 지수원~지수원(0.44)✓,lolos
+ch004-S05,kobart_adegan_ft,Benar,,"박동은 설효림을 나쁜 뜻으로 그런 게 아니라고 말하고, 이리나는 잘 그린다고 한다.",2,박동~양진수(0.63)✓ ; 이리나~이리나(0.73)✓,lolos
+ch004-S06,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,"이준현은 무혈강호를 반납했냐고 묻고, 김인섭은 잘됐으니 빌려주라고 한다.",2,이준현~김인섭(0.63)✗ ; 김인섭~김인섭(0.71)✓,tolak
+ch004-S07,kobart_ft,Salah,Nama tidak dikenal,"김인섭은 김인섭이 나국종 출신이냐고 묻자, 김인경이 사탕을 사줬다고 답한다.",1,김인섭~김인섭(0.49)✓,tak bisa dicek
+ch004-S08,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,설효림에게 사과한다는 뜻이었냐는 양진수의 말에 설효림은 다 풀렸다고 답했다.,1,설효림~설효림(0.71)✓,lolos
+ch004-S09,kobart_adegan_ft,Salah,Tokoh tertukar,"박동은 양진수에게 이리나한테 꼰지를 것 같다고 하고, 양진수는 이리나에게 사과하라고 한다.",2,박동~지수원(0.49)✗ ; 양진수~양진수(0.53)✓,lolos
+ch004-S10,kobart_adegan_ft,Salah,Tokoh tertukar,"양진수는 설효림에게 화풀이를 하고, 박동은 양진수에게 사과한다고 한다.",2,양진수~박동(0.66)✗ ; 박동~설효림(0.54)✓,tolak
+ch004-S11,kobart_ft,Salah,Kejadian dikarang,"이리나는 김진경에게 선물을 주며 친구들한테 말해 달라고 부탁하고, 김인섭도 김인경의 말을 빌린다.",2,이리나~이리나(0.48)✓ ; 김인섭~Narration(0.00)✗,tak bisa dicek
+ch004-S12,kobart,Sebagian salah,Tokoh tertukar,김 씨는 이리나에게 100일에 뭔가 특별한 것을 해줄 것이 없을까 물었다.,0,,tak bisa dicek
+ch004-S13,kobart_adegan_dasar,Sebagian salah,Hubungan/alasan salah,김 씨는 중딩때 잘 나갔다는 지수원의 말에 중딩 친구들이 누가 실세였는지 알겠다고 했다.,0,,tak bisa dicek
+ch004-S14,kobart,Sebagian salah,Lainnya,설효림이 사람을 멋대로 했다면 내가 뭐라 하겠냐는 질문에 설효림은 웃기고 있다고 답했다.,1,설효림~설효림(0.54)✓,lolos
+ch004-S15,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,"김인섭은 진경에게 100일에 뭔가 해줄 것이 없냐고 묻고, 김진경은 효림이 그림 그렸던 개에게 커플을 해달라고 부탁한다.",2,김인섭~이리나(0.70)✗ ; 김진경~김진경(0.86)✓,tolak
+ch004-S16,kobart_ft,Salah,Tokoh tertukar,"박동은 양진수에게 사과해달라고 부탁하고, 이리나는 김인섭에게 자신이 다른애와 좋아하지 않았는지 말해달라고 부탁한다.",2,박동~설효림(0.55)✓ ; 이리나~김인섭(0.53)✗,tolak
+ch004-S17,kobart_adegan_dasar,Sebagian salah,Lainnya,설효림이 사람을 멋대로 했다면 내가 뭐라 하겠냐는 질문에 설효림은 웃기고 있다고 답했다.,1,설효림~설효림(0.54)✓,lolos
+ch004-S18,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,설효림은 양진수와 설효림에게 연습장을 가져가라고 한다.,1,설효림~지수원(0.58)✗,tolak
+ch004-S19,kobart_adegan_dasar,Benar,,양진수는 ᄉᄁ 쌤한테 꼰지를 것 같다며 불안해했다.,1,양진수~양진수(0.75)✓,lolos
+ch004-S20,kobart,Sebagian salah,Tokoh tertukar,양진수는 ᄉᄁ가 내 친구 몰래 그리고 있으니까 야마 돌아서 그런건데 왜 오바야 하고 괴롭히고 싶어서 그런거 모르냐고 했다.,1,양진수~양진수(0.84)✓,lolos
+ch006-S01,kobart_ft,Salah,Tokoh tertukar,"이리나는 설효림에게 이리나 울리면 주거여 저한테 진짜 잘어울려여, 평생가랏^3^라고 말해 주고, 설효림은 부럽다며 다른 애들한테 더 부탁한다고 말한다.",2,이리나~설효림(0.70)✗ ; 설효림~김진경(0.46)✗,tolak
+ch006-S02,kobart,Benar,Salinan dialog,설효림: 잘 그리긴 했습니다.,1,설효림~설효림(0.86)✓,lolos
+ch006-S03,kobart_adegan_dasar,Benar,Salinan dialog,설효림: 이리나 울리면 주거여 저한테 진짜 잘어울려여ᄏᄏ ᄉ3ᄉ 병이고 평생가랏^3^,1,설효림~설효림(0.86)✓,lolos
+ch006-S04,kobart_adegan_dasar,Salah,Tokoh tertukar,정철규와 지수원은 화해가 목적이 아니라 지가 세 보이고 싶어서 저러는 것 같지만 여튼 개쩔어 한다.,1,지수원~Unknown(0.00)✗,tak bisa dicek
+ch006-S05,kobart_adegan_ft,Benar,,이리나 울리면 이리나한테 잘 어울린다는 설효림의 말에 김진경은 부럽다고 한다.,1,김진경~김진경(0.49)✓,tak bisa dicek
+ch006-S06,kobart_adegan_ft,Benar,,"정철규는 친구들끼리 싸운다며 화를 내고, 최진우는 적당히 하고 가자고 한다.",2,정철규~정철규(0.61)✓ ; 최진우~최진우(0.53)✓,lolos
+ch006-S07,kobart_adegan_ft,Salah,Tokoh tertukar,입학한 지 한 달도 되지 않은 지수원에게 정철규는 나와 보라고 한다.,1,정철규~정철규(0.67)✓,lolos
+ch006-S08,kobart_adegan_dasar,Tak bermakna,,정철규가 나와보라고 하자 ᄉᄇ 니가 뒤졌다.,1,정철규~정철규(0.83)✓,lolos
+ch006-S09,kobart,Benar,,지수원은 입학한지 한달도 채 되지 않은 시점에서 맞짱이 일어난다.,1,지수원~지수원(0.77)✓,lolos
+ch006-S10,kobart_ft,Salah,Tokoh tertukar,"정철규와 지수원이 맞짱을 뜨자 정철규는 화를 내고, 지수원은 친구들끼리 왜 싸운 건지 화를 낸다.",3,지수원~지수원(0.75)✓ ; 정철규~이리나(0.40)✗ ; 지수원~정철규(0.65)✗,tolak
+ch006-S11,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,설효림과 이리나는 언제부터 친했냐는 질문에 개 나쁜애는 아닌 것 같고 조용한 애인 것 같다고 답했다.,1,이리나~이리나(0.61)✓,lolos
+ch006-S12,kobart,Benar,,설효림이 언제부터 친했냐는 질문에 이리나는 개 나쁜애는 아닌 것 같고 조용한 애인 것 같다고 답했다.,1,설효림~이리나(0.59)✗,tolak
+ch006-S13,kobart_adegan_ft,Sebagian salah,Hubungan/alasan salah,"이리나는 설효림에게 조용한 애인 것 같다고 말하고, 설효림은 이리나에게 100일 이벤트를 해 주라고 한다.",2,이리나~이리나(0.69)✓ ; 설효림~이리나(0.55)✗,tolak
+ch006-S14,kobart_ft,Sebagian salah,Tokoh tertukar,최진우는 상지고 최고 실세인 최진우에게 적당히 하고 너희 반으로 가라고 경고한다.,1,최진우~Narration(0.00)✓,tak bisa dicek
+ch006-S15,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,이리나는 이걸 완성하려면 이리나가 도와주라고 한다.,1,이리나~이리나(0.61)✓,lolos
+ch006-S16,kobart_adegan_ft,Sebagian salah,Lainnya,이리나는 설효림을 미니홈피에 올리면 좋겠다고 한다.,1,이리나~이리나(0.68)✓,lolos
+ch006-S17,kobart,Sebagian salah,Tokoh tertukar,이리나는 나이거 이벤트로 이쁘다 잘 만들었다며 너네가 도와주길 바란다고 했다. 설효림은 이리나 울리면 주거여 저한테 잘어울려여 평생가랏^3^라고 했다. 이리나는 다른 애들한테 부탁해서 불인 다음에 이 그림을 불이는 거라며 말했다. 설효림이 나이거 미니홈피에 올리면 안된다고 하자 이리나이는 맘대로 한다고 했다.,4,이리나~김진경(0.67)✓ ; 설효림~설효림(0.81)✓ ; 이리나~이리나(0.69)✓ ; 설효림~이리나(0.82)✗,tolak
+ch008-S01,kobart_adegan_dasar,Benar,,양진수는 그림 잘 그리는 건 알았는데 이정도였는지 물었다.,1,양진수~양진수(0.68)✓,lolos
+ch008-S02,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,"양진수가 야리 떼러 갈 거냐 물었고 양진수는 그림 보고 쪼개던 거냐며 오타쿠면 뭐 어때서 붕신아, 빨리 가자고 했다.",1,양진수~박동(0.59)✗,tolak
+ch008-S03,kobart,Sebagian salah,Tokoh tertukar,양진수: 박동 저ᄉᄁ 맨날 찌질이랑 낄낄거리네요. 그럼 얘네는 원래 사귀던 사이인 거냐고 물었다.,1,양진수~양진수(0.89)✓,lolos
+ch008-S04,kobart_adegan_dasar,Sebagian salah,Lainnya,누군가는 머리 잘 잘랐다며 X됐다.,0,,tak bisa dicek
+ch008-S05,kobart_adegan_ft,Benar,,"지수원은 뒷장부터 보라고 하고, 박동은 따라와 보라고 한다.",2,지수원~지수원(0.78)✓ ; 박동~박동(0.60)✓,lolos
+ch008-S06,kobart_ft,Salah,Tokoh tertukar,"양진수는 박동에게 사귀던 사이냐고 묻고, 지수원은 양진수가 그림 잘 그리는 건 알았는데 이정도였냐며 칭찬을 아끼지 않지만, 박동은 지루하다 지루하다며 물러나지 않는다.",3,양진수~박동(0.64)✗ ; 지수원~양진수(0.62)✗ ; 박동~강혁(0.51)✗,tolak
+ch008-S07,kobart_adegan_ft,Salah,Tokoh tertukar,"강혁이 10시까지 야자를 하라고 하고, 박동은 자극을 원하지만 친구들은 그러지 않는다.",2,강혁~임용진(0.78)✗ ; 박동~박동(0.66)✓,tolak
+ch008-S08,kobart,Sebagian salah,Tokoh tertukar,임용진은 구달공고 간 새끼들은 야자도 안하고 머리도 기르는데 난 지루하기만 하고 재미가 없다고 했다.,1,임용진~임용진(0.75)✓,lolos
+ch008-S09,kobart_adegan_ft,Salah,Tokoh tertukar,박동은 양진수에게 얌전한 척하다가 매니아였다며 꾸짖는다.,1,박동~박동(0.58)✓,lolos
+ch008-S10,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,"양진수는 박동과 사귀던 사이인지 물어보고, 박동은 이리 이리나한테 퍼뜨리겠다고 한다.",2,양진수~박동(0.59)✗ ; 박동~박동(0.38)✓,tolak
+ch008-S11,kobart_adegan_dasar,Benar,Salinan dialog,지수원(속마음): 나만의 드라마를 만들 것이다.,1,지수원~지수원(0.91)✓,lolos
+ch008-S12,kobart_adegan_dasar,Benar,,박동은 목사탕은 무슨 목사탕이냐며 쪽팔려 죽겠네라고 했다.,1,박동~박동(0.88)✓,lolos
+ch008-S13,kobart_adegan_ft,Salah,Hubungan/alasan salah,박동은 목사탕을 먹으러 가다가 쪽팔려 죽겠다며 화를 낸다.,1,박동~박동(0.73)✓,lolos
+ch008-S14,kobart_adegan_ft,Benar,,"지수원에게 오인호는 왜 오지 않냐고 묻고, 지수원은 자기만의 드라마를 만들 것이라고 다짐한다.",2,오인호~오인호(0.62)✓ ; 지수원~지수원(0.72)✓,lolos
+ch008-S15,kobart,Sebagian salah,Tokoh tertukar,양진수는 양진수에게 그림 잘 그리는 건 알았는데 이정도였는지 물었다.,1,양진수~양진수(0.63)✓,lolos
+ch008-S16,kobart_ft,Sebagian salah,Lainnya,"구달공고에 숨어있는 ᄉᄁ들이 주말 동안 머리도 안 자르고 뭐했냐고 묻자, 이준현은 오늘따라 일찍 나와 있다고 답하고, 지수원은 나만의 드라마를 만들 것이라고 다짐한다.",2,이준현~이준현(0.56)✓ ; 지수원~지수원(0.78)✓,lolos
+ch008-S17,kobart_adegan_ft,Salah,Tokoh tertukar,"이준현은 오늘따라 일찍 나와 있다며 이리 와 있으라고 하고, 일찍 오는 10대만 맞으니 전부 20대씩이라고 한다.",1,이준현~이준현(0.55)✓,lolos
+ch008-S18,kobart,Benar,,지수원은 나만의 드라마를 만들 것이라고 말했다.,1,지수원~지수원(0.83)✓,lolos
+ch008-S19,kobart_adegan_ft,Benar,,"양진수가 그림을 잘 그린다는 말에 박동은 한 번 더 부르라고 하고, 양진수는 주인공으로 넣어 주면 안되냐고 한다.",2,양진수~양진수(0.43)✓ ; 양진수~양진수(0.82)✓,lolos
+ch010-S01,kobart_adegan_dasar,Benar,Salinan dialog,오인호: 그래도 연락 해봐야지.,1,오인호~오인호(0.97)✓,lolos
+ch010-S02,kobart_adegan_ft,Sebagian salah,Hubungan/alasan salah,"양진수는 지수원에게 치킨까스를 먹으라고 하고, 이준현은 오늘 돈까스를 같이 먹자고 한다.",2,양진수~양진수(0.70)✓ ; 이준현~Unknown(0.00)✓,lolos
+ch010-S03,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,양진수는 선생이 들어온 거였으면 우리 다 ᄌ됐을걸 하고 말했다.,1,양진수~anon_c040(0.70)✗,tolak
+ch010-S04,kobart_adegan_dasar,Benar,Salinan dialog,누군가: 크윽!!,0,,tak bisa dicek
+ch010-S05,kobart_adegan_dasar,Benar,,지수원은 최진우에게 만화가가 꿈이라고 말했다.,1,지수원~지수원(0.58)✓,lolos
+ch010-S06,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,양진수는 치킨까스가 좋은데 지수원에서 같이 먹는 친구들이 다른반이라 개네 만나서 먹게 한다고 말했다.,1,양진수~지수원(0.83)✗,tolak
+ch010-S07,kobart_adegan_ft,Salah,Tokoh tertukar,박동은 김인섭에게 양진수를 X밥으로 보고 가라고 한다.,1,박동~김인섭(0.46)✗,tak bisa dicek
+ch010-S08,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,양진수는 주말에 부모님이 여행가서 돈이 없었다며 거짓말하지 말라고 한다.,1,양진수~양진수(0.72)✓,lolos
+ch010-S09,kobart_adegan_dasar,Benar,Salinan dialog,지수원(글): 나 친구들이랑 먹는중ᄏᄏᄏ,0,,tak bisa dicek
+ch010-S10,kobart_adegan_dasar,Benar,,지수원은 짱에게 받은 인정은 나에게 그 어떤 것보다 좋은 원동력이 되었다.,1,지수원~지수원(0.82)✓,lolos
+ch010-S11,kobart_adegan_dasar,Benar,,김인섭은 아침부터 우유를 원샷 했더니 배 아파서 터질 것 같다고 했다.,1,김인섭~김인섭(0.87)✓,lolos
+ch010-S12,kobart_ft,Salah,Tokoh tertukar,"양진수는 주말에 부모님이 여행가서 돈이 없었다며 거짓말을 하지 말라고 경고하지만, 지수원은 거짓말하지 말라고 말한다.",2,양진수~양진수(0.62)✓ ; 지수원~anon_c111(0.46)✗,lolos
+ch010-S13,kobart_ft,Sebagian salah,Hubungan/alasan salah,"양진수가 잘 싸우는 줄 알겠다고 하자 박동은 웃기다며 미안해하고, 지수원은 박동에게 너스레를 떨며 매점도 같이 가는 사이가 된다.",3,양진수~양진수(0.65)✓ ; 박동~박동(0.55)✓ ; 지수원~지수원(0.78)✓,lolos
+ch010-S14,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,"박동은 양진수가 문 잠그다 심장 마비에 걸리는 줄 알았다고 말하고, 김인섭은 양진수 때문에 놀랐다고 말한다.",2,박동~양진수(0.59)✗ ; 김인섭~박동(0.39)✗,tolak
+ch010-S15,kobart_adegan_ft,Salah,Kejadian dikarang,"오인호와 김인섭은 강가에서 밤을 먹고, 지수원은 친구들이랑 먹다가 혼자 먹을 수도 있다고 말한다.",2,김인섭~오인호(0.40)✗ ; 지수원~지수원(0.77)✓,lolos
+ch010-S16,kobart_adegan_dasar,Benar,Salinan dialog,쌔..쌤!!,0,,tak bisa dicek
+ch010-S17,kobart_adegan_ft,Salah,Tokoh tertukar,"강혁과 임용진은 그림이 쉽게 나오는 게 아니라며 지수원에게 너스레를 떨 수 있게 하고, 박동과 매점도 같이 간다.",1,임용진~지수원(0.58)✗,tolak
+ch010-S18,kobart_adegan_dasar,Benar,,오인호는 밖에서 수업 했으면 바로 급식실에 갔겠지.,1,오인호~오인호(0.98)✓,lolos
+ch010-S19,kobart,Benar,,최진우에게 받은 인정은 나에게 그 어떤 것보다 좋은 원동력이 되었다.,0,,tak bisa dicek
+ch010-S20,kobart,Benar,,양진수는 ᄏᄏᄉᄇ 솔직히 땅꼬마는 내가 바르다고 했다.,1,양진수~양진수(0.79)✓,lolos
+ch010-S21,kobart_adegan_ft,Benar,,김인섭은 5층 교직원 화장실에서 담배 냄새가 난다고 생각한다.,1,김인섭~김인섭(0.55)✓,lolos
+ch010-S22,kobart_adegan_ft,Salah,Tokoh tertukar,만화가가 꿈인 지수원은 최진우에게 만화가가 되라고 한다.,1,지수원~지수원(0.48)✓,tak bisa dicek
+ch010-S23,kobart_adegan_ft,Sebagian salah,Hubungan/alasan salah,최진우는 지수원에게 만화가를 꿈꿀 수 있게 해준다.,1,최진우~지수원(0.56)✗,tolak
+ch010-S24,kobart_ft,Salah,Tokoh tertukar,지수원은 최진우에게 미친듯이 그림을 그리기 시작한 첫 순간 담배 냄새를 맡으며 양진수에게 망 좀 봐달라고 부탁한다.,1,지수원~양진수(0.42)✓,tak bisa dicek
+ch010-S25,kobart_adegan_dasar,Salah,Hubungan/alasan salah,강혁이 여주인공 ᄌᄂ의 스타일을 보여주자 지수원은 너스레를 떨 수 있게 되었다.,2,강혁~강혁(0.55)✓ ; 지수원~지수원(0.74)✓,lolos
+ch010-S26,kobart,Benar,,오인호는 밖에서 수업 했으면 바로 급식실에 갔겠지?,1,오인호~오인호(0.97)✓,lolos
+ch010-S27,kobart_adegan_dasar,Benar,Salinan dialog,양진수: 크아악!!,1,양진수~양진수(0.87)✓,lolos
+ch010-S28,kobart,Sebagian salah,Tokoh tertukar,양진수는 양진수에게 얼른 똑바로 안 대라고 했다.,1,양진수~anon_c111(0.72)✗,tolak
+ch010-S29,kobart_adegan_dasar,Benar,Salinan dialog,김인섭: 혼자 먹을 수도..,0,,tak bisa dicek
+ch010-S30,kobart,Sebagian salah,Nama tidak dikenal,강혁이 쉬는 시간에 바로 달려온다고 하자 임혁이 빨리빨리 그려보라고 했다.,1,강혁~강혁(0.80)✓,lolos
+ch010-S31,kobart_adegan_dasar,Benar,,지수원은 미친듯이 그림을 그린 첫 순간이었을 것이다.,1,지수원~지수원(0.99)✓,lolos
+ch010-S32,kobart_adegan_dasar,Benar,Salinan dialog,ᄉᄁ야 ᄏᄏᄏ 영덩이 큰거 봐ᄏᄏ,0,,tak bisa dicek
+ch010-S33,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,"양진수는 지수원에게 내려 달라고 하고, 다음 시간에도 머리 안잘려 있으면 죽겠다고 한다.",1,양진수~양진수(0.53)✓,lolos
+ch012-S01,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,설효림에게 라떼월드 무료입장 이벤트가 아깝지 않냐는 질문에 설효림은 애들이 무서워 아무도 안 가려 한다고 답했다.,1,설효림~설효림(0.68)✓,lolos
+ch012-S02,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,설효림은 남친이 PC방에 간다고 하자 이리나는 PC방 간다고 했다.,2,설효림~이리나(0.69)✗ ; 이리나~이리나(0.91)✓,tolak
+ch012-S03,kobart_ft,Salah,Tokoh tertukar,"이리나와 놀러가던 지수원은 떡볶이 코트를 입어 보라고 권하고, 이준현은 여자랑 말이라도 섞어본 줄 알겠다고 말한다.",2,지수원~이준현(0.70)✗ ; 이준현~지수원(0.82)✗,tolak
+ch012-S04,kobart_adegan_ft,Benar,,이준현은 여자와 연이 없다며 나중에 유행할 일이 있으면 장 지킨다고 말한다.,1,이준현~이준현(0.45)✓,tak bisa dicek
+ch012-S05,kobart_adegan_ft,Salah,Kejadian dikarang,"PC방에 간 이리나는 진경아, 양진수에게 담배 피러 가자고 한다.",0,,tak bisa dicek
+ch012-S06,kobart,Sebagian salah,Tokoh tertukar,설효림에게 무료입장 이벤트에 대해 묻자 설효림은 끌리기는 하지만 애들이 무서워 아무도 안 가려 한다고 했다.,1,설효림~설효림(0.68)✓,lolos
+ch012-S07,kobart_adegan_ft,Salah,Tokoh tertukar,"이준현은 이리나에게 옷을 입어 보라고 하고, 이리나도 구릴 수 있다는 사실에 놀란다.",2,이준현~이준현(0.63)✓ ; 이리나~오인호(0.76)✗,tolak
+ch012-S08,kobart,Sebagian salah,Tokoh tertukar,지수원은 떡볶이 코트를 빌려주겠다며 너도 이쁜 옷 없지 않냐며 너보단 있어.,1,지수원~이준현(0.72)✗,tolak
+ch012-S09,kobart_ft,Sebagian salah,Tokoh tertukar,"설효림이 라떼월드에 가기로 하자 설민수가 용돈을 주며 놀기 좀 부족하다고 하자, 설효림은 엄마도 갔다 오라고 했다고 답한다.",3,설효림~설효림(0.87)✓ ; 설민수~설효림(0.49)✗ ; 설효림~설효림(0.80)✓,lolos
+ch012-S10,kobart_adegan_ft,Sebagian salah,Hubungan/alasan salah,"설효림은 양진수와 라떼월드에 가자고 하고, 이리나는 너무 재밌으면 안 된다고 한다.",2,설효림~설효림(0.71)✓ ; 이리나~이리나(0.71)✓,lolos
+ch012-S11,kobart_ft,Salah,Tokoh tertukar,설민수는 오빠가 남자애들과 놀면 다 죽인다고 난리라며 걱정한다.,1,설민수~설효림(0.90)✗,tolak
+ch012-S12,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,지수원은 오인호: 저렇게 구릴 수 있다니?,1,지수원~오인호(0.79)✗,tolak
+ch012-S13,kobart,Salah,Hubungan/alasan salah,설효림이 라떼월드에 가기로 해서 용돈을 줬다고 하자 설민수는 놀기가 부족해서 갔다고 했다.,2,설효림~설효림(0.67)✓ ; 설민수~설효림(0.65)✗,tolak
+ch012-S14,kobart_adegan_dasar,Sebagian salah,Nama tidak dikenal,내레이션: 준현의 집에서 지원은 왁스를 바르고 오인호는 얼굴은 안 바꾸고 수원은 머리 좀 길었는지 물었다.,1,오인호~이준현(0.66)✗,tolak
+ch012-S15,kobart_ft,Sebagian salah,Hubungan/alasan salah,설효림에게 남자애들이랑 놀다 사고를 친 적이 있냐고 묻자 김진경은 오빠가 너무 애 취급이라며 걱정한다고 답한다.,1,김진경~김진경(0.55)✓,lolos
+ch012-S16,kobart_adegan_ft,Sebagian salah,Lainnya,지수원에게 이준현은 떡볶이 코트를 빌려 주겠다며 옷을 빌려 주겠다고 한다.,1,이준현~이준현(0.52)✓,lolos
+ch012-S17,kobart_adegan_ft,Sebagian salah,Hubungan/alasan salah,라떼월드 가는 날 지수원에게 이준현은 머리를 짧게 하고 왁스를 발랐다.,1,이준현~지수원(0.78)✗,tolak
+ch012-S18,kobart,Sebagian salah,Tokoh tertukar,설효림은 남친이 PC방에 간다고 하자 이리나는 저녁에 동네 오면 보재라고 했다.,2,설효림~이리나(0.69)✗ ; 이리나~이리나(0.74)✓,tolak
+ch012-S19,kobart_adegan_dasar,Salah,Tokoh tertukar,지수원은 떡볶이 코트는 여자랑 연이 없다며 너보단 있어.,1,지수원~이준현(0.72)✗,tolak
+ch012-S20,kobart_adegan_ft,Salah,Kejadian dikarang,설효림은 친구들과 라떼월드에 가기로 하고 박동이랑 애들과 같이 간다며 이리나랑 진경이에게 용돈을 준다.,1,설효림~설효림(0.60)✓,lolos
+ch014-S01,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,설효림은 오빠들한테 전화 좀 하고 싶다고 말했다.,1,설효림~anon_c009(0.77)✗,tolak
+ch014-S02,kobart_ft,Salah,Tokoh tertukar,"설효림 앞에서 가오 상하게 꿀릴 순 없다는 양진수의 말에 지수원은 오빠들한테 전화해 그만 좀 해달라고 부탁하고, 양진수도 맞짱 뜨지 말라며 맞짱을 뜨라고 한다.",2,지수원~anon_c009(0.70)✗ ; 양진수~anon_c112(0.71)✗,tolak
+ch014-S03,kobart,Sebagian salah,Tokoh tertukar,양진수는 니네 친구가 빵을 던졌다고 했다.,1,양진수~지수원(0.65)✗,tolak
+ch014-S04,kobart_adegan_ft,Salah,Tokoh tertukar,이리나 몇 살이냐고 묻는다.,0,,tak bisa dicek
+ch014-S05,kobart,Sebagian salah,Tokoh tertukar,설효림에게 양진수는 맞짱 뜨자며 닥쳐라고 했다.,1,양진수~anon_c112(0.72)✗,tolak
+ch014-S06,kobart_adegan_dasar,Tak bermakna,,지수가 몇 살인지 묻는 이 씨에게 이 씨는 니네 몇 살이냐고 물었다.,1,지수원~anon_c009(0.64)✗,tolak
+ch014-S07,kobart_adegan_ft,Salah,Tokoh tertukar,"양진수는 설효림에게 맞짱을 피우라고 하고, 설효림은 싸울 것도 아니면서 소리샘으로 와 부딪친다.",2,양진수~anon_c112(0.60)✓ ; 설효림~Narration(0.00)✗,lolos
+ch014-S08,kobart_adegan_ft,Salah,Tokoh tertukar,"양진수가 양진수에게 시비를 걸자, 양진수는 이리 이리 눈에 자주 띄는 것 같냐고 따진다.",2,양진수~양진수(0.55)✓ ; 양진수~설효림(0.65)✗,tolak
+ch014-S09,kobart_ft,Salah,Tokoh tertukar,"지수원은 양진수에게 시비를 건 양진수와 양진수가 라떼월드에 온 이유를 물어보고, 양진수는 지수원에게 상하게 쫄지 말라고 경고한다.",2,지수원~anon_c009(0.63)✗ ; 양진수~양진수(0.56)✓,tolak
+ch014-S10,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,설효림(속마음)은 양진수에게 라떼월드에서 왔는지 물었다.,1,설효림~anon_c009(0.73)✗,tolak
+ch014-S11,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,양진수는 설효림 앞에서 또 싸운다며 이리나에게 욕하지 말라고 한다.,1,양진수~양진수(0.56)✓,lolos
+ch014-S12,kobart_ft,Salah,Kejadian dikarang,"설효림이 화장실에 가던 유진에게 미쳤냐고 따지자, 설효림은 미쳤냐며 화를 낸다.",2,설효림~anon_c112(0.39)✗ ; 설효림~anon_c025(0.39)✗,tak bisa dicek
+ch014-S13,kobart_adegan_ft,Salah,Tokoh tertukar,이리나는 양진수에게 한 판을 겨루러 가자고 한다.,1,이리나~설효림(0.51)✗,tolak
+ch014-S14,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,"이준현은 이준현에게 시비가 터졌냐고 묻고, 이준현은 죄송하다고 사과한다.",2,이준현~양진수(0.58)✗ ; 이준현~지수원(0.55)✗,tolak
+ch014-S15,kobart,Salah,Tokoh tertukar,설효림이 라떼월드 왔는지 묻자 지수원은 라떼월드에 왔다고 답했다.,2,설효림~anon_c009(0.80)✗ ; 지수원~anon_c009(0.80)✗,tolak
+ch014-S16,kobart_adegan_dasar,Benar,Salinan dialog,설효림: 내가 왜 여기까지 와서 설효림(속마음): 저런거나,1,설효림~설효림(0.65)✓,lolos
+ch014-S17,kobart_adegan_ft,Salah,Tokoh tertukar,이리나도 찌질함은 숨길 수 없다고 한다.,1,이리나~anon_c009(0.73)✗,tolak
+ch014-S18,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,양진수는 니네 친구가 던졌다고 하자 니네가 빵을 뜰라 하잖아.,1,양진수~anon_c025(0.86)✗,tolak
+ch014-S19,kobart,Salah,Tokoh tertukar,지수원은 너네가 던진 시비가 내 머리에 맞았다며 죄송하다고 말했다.,1,지수원~anon_c009(0.65)✗,tolak
+ch014-S20,kobart_adegan_ft,Salah,Tokoh tertukar,설효림은 이준현에게 사과 받았다며 이리나에게 이리나한테 전화해 달라고 한다.,1,설효림~설효림(0.51)✓,lolos
+ch014-S21,kobart,Benar,Salinan dialog,설효림: 쎈척 하지마. 손 대면 뒤진다.,1,설효림~설효림(0.82)✓,lolos
+ch016-S01,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,설효림에게 지수원에 대한 이야기를 그만하라고 하자 양진수는 노래방이나 가자고 했다.,1,양진수~양진수(0.81)✓,lolos
+ch016-S02,kobart_adegan_dasar,Benar,,"지수원( 속마음)은 헤헤, 이상한 하루였어.",0,,tak bisa dicek
+ch016-S03,kobart_adegan_dasar,Benar,Salinan dialog,지수원 : 그 많은 인파 속에서 나를 발견해 준 양진수도 지수원은 고맙게 느껴지는구나.,1,양진수~지수원(0.75)✗,tolak
+ch016-S04,kobart,Benar,,지수원은 설효림 대신 다치던 순간의 나는 꽤 멋지지 않았던가?,1,지수원~지수원(0.84)✓,lolos
+ch016-S05,kobart_adegan_dasar,Benar,Salinan dialog,내레이션: 라떼월드 무료 이벤트로 인한 부상자가 속출하고 있다는 소식이다.,0,,tak bisa dicek
+ch016-S06,kobart_adegan_dasar,Benar,Salinan dialog,"지수원(속마음): 수원이, 효림이 흑기사야?",0,,tak bisa dicek
+ch016-S07,kobart_adegan_ft,Salah,Tokoh tertukar,"박동은 설효림에게 그만 쪼개라고 하고, 이리나는 도망친다.",2,박동~설효림(0.60)✗ ; 이리나~이리나(0.44)✓,tolak
+ch016-S08,kobart_adegan_ft,Salah,Tokoh tertukar,놀러 간 이준현은 오인호에게 잘한다며 한대 쥐어박으라고 한다.,1,이준현~Unknown(0.00)✗,tak bisa dicek
+ch016-S09,kobart_adegan_dasar,Tak bermakna,,설효림 : 박동 : 앙?,0,,tak bisa dicek
+ch016-S10,kobart_adegan_ft,Benar,,지수원은 뼈를 내주고 점수를 취한다.,1,지수원~Narration(0.00)✗,tak bisa dicek
+ch016-S11,kobart_adegan_dasar,Benar,Salinan dialog,설효림: 왜 이리 짠한 모습만 생각나지?,1,설효림~설효림(0.99)✓,lolos
+ch016-S12,kobart_adegan_dasar,Benar,,지수원은 뼈를 내주고 점수를 취한다.,1,지수원~Narration(0.00)✗,tak bisa dicek
+ch016-S13,kobart_adegan_ft,Benar,,라떼월드 무료 이벤트로 인한 부상자가 속출하고 있다는 뉴스가 나왔다.,0,,tak bisa dicek
+ch016-S14,kobart_adegan_ft,Salah,Tokoh tertukar,"지수원은 이리나 혼자 웃고, 양진수도 양아치 패거리라고 생각한다.",2,지수원~지수원(0.40)✓ ; 양진수~지수원(0.63)✗,tolak
+ch016-S15,kobart_ft,Sebagian salah,Tokoh tertukar,"설효림은 지수원의 머리가 길어졌다며 고마워하고, 지수원은 두 달 정도 걸린다고 답한다.",2,설효림~지수원(0.60)✗ ; 지수원~지수원(0.66)✓,tolak
+ch016-S16,kobart_adegan_dasar,Benar,Salinan dialog,왜 불러?,0,,tak bisa dicek
+ch016-S17,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,"이리나는 언제쯤 김스가 풀리냐고 묻고, 김진경은 뭐하는 거냐고 묻는다.",2,이리나~설효림(0.73)✗ ; 김진경~김진경(0.53)✓,tolak
+ch016-S18,kobart_adegan_dasar,Benar,Salinan dialog,"미친, 고전겜을 아직도 하냐며 디겼다 날 도발해?",0,,tak bisa dicek
+ch016-S19,kobart_adegan_dasar,Benar,Salinan dialog,설효림: 너가 거길 왜 끼어들어서 이 꼴이야?,1,설효림~설효림(0.98)✓,lolos
+ch016-S20,kobart_adegan_dasar,Benar,Salinan dialog,"박동: 스타로 가자, 서비스 많이 주잖아.",1,박동~박동(0.65)✓,lolos
+ch016-S21,kobart_adegan_dasar,Benar,Salinan dialog,"오인호: 얍쌥이 그만 써라, 오노.",1,오인호~오인호(0.76)✓,lolos
+ch016-S22,kobart_adegan_dasar,Sebagian salah,Tokoh tertukar,오인호: 킹오브오~?,1,오인호~이준현(0.66)✗,tolak
+ch016-S23,kobart_adegan_dasar,Benar,Salinan dialog,지수원: 헤헤 헤헤.,1,지수원~지수원(0.93)✓,lolos
+ch016-S24,kobart_ft,Salah,Tokoh tertukar,양진수는 라떼월드에 모여 있던 이용객들이 넘어져 큰 부상을 입었다고 털어놓으며 금이 간 줄 알았다고 털어놓는다.,1,양진수~Narration(0.00)✗,tak bisa dicek
+ch016-S25,kobart,Benar,,설효림에게 인간적으로 그 정도 희생해줬으면 사겨라는 박동의 말에 설효림은 시끄러워했다.,1,설효림~설효림(0.71)✓,lolos
+ch016-S26,kobart_adegan_dasar,Benar,,지수원: 설효림 대신 다치던 순간의 나는 멋지지 않았던가.,1,지수원~지수원(0.87)✓,lolos
+ch016-S27,kobart,Sebagian salah,Tokoh tertukar,"설효림에게 오인호는 얍쌥이 그만 써라, 오노라고 했다.",1,오인호~오인호(0.76)✓,lolos
+ch016-S28,kobart_ft,Sebagian salah,Tokoh tertukar,"박동은 지수원이 인간적으로 그 정도 희생해줬으면 사겨라고 소리치고, 지수원은 그만 두라고 소리친다.",2,박동~박동(0.75)✓ ; 지수원~설효림(0.47)✗,lolos
+ch016-S29,kobart_adegan_ft,Benar,,"박동은 양진수에게 지수원 설효림을 좋아한다고 말하고, 설효림은 내 눈에 띄지 말라고 한다.",2,박동~박동(0.68)✓ ; 설효림~설효림(0.83)✓,lolos
+ch016-S30,kobart_adegan_dasar,Benar,Salinan dialog,양진수: 노래방 어디로 갈래?,1,양진수~양진수(0.72)✓,lolos
+ch016-S31,kobart_ft,Sebagian salah,Tokoh tertukar,양진수가 노래방에 가자고 하자 박동은 지수원에게 왜 이리 짠한 모습만 생각나냐고 따진다.,2,양진수~양진수(0.74)✓ ; 박동~설효림(0.84)✗,tolak
+ch016-S32,kobart,Benar,Salinan dialog,내레이션: 라떼월드 무료 이벤트로 인한 부상자가 속출하고 있다는 소식이다.,0,,tak bisa dicek
+ch016-S33,kobart_adegan_dasar,Benar,,지수원은 니가 위험해 보여서 나도 모르게 했다.,1,지수원~지수원(0.60)✓,lolos
+ch016-S34,kobart,Sebagian salah,Tokoh tertukar,"설효림: 머리가 길어졌네, 엄청 자란건지.지수원: 신기하다, 하하. 지수원: 이제 집 가야겠다.",3,설효림~지수원(0.81)✗ ; 지수원~지수원(0.77)✓ ; 지수원~지수원(0.95)✓,tolak
+ch016-S35,kobart_adegan_ft,Sebagian salah,Tokoh tertukar,"양진수는 이리나에게 김스가 또 부러진 줄 알았다고 말하고, 이리나는 걸리기만 해 보라고 한다.",2,양진수~양진수(0.59)✓ ; 이리나~양진수(0.51)✗,tolak
+ch016-S36,kobart_adegan_ft,Sebagian salah,Hubungan/alasan salah,"설효림은 박동을 불러 이리 짠한 모습만 생각나냐고 묻고, 이준현은 지수원에게 수원이 폰 울린 건지 물어본다.",2,설효림~설효림(0.76)✓ ; 이준현~이준현(0.87)✓,lolos

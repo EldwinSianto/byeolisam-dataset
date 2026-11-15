@@ -15,8 +15,14 @@ Dibuat untuk proyek kuliah text mining & profil karakter.
 | `data/dibuang.csv` | 4.824 teks yang dikeluarkan + alasannya (duplikat, kredit penerjemah/penulis, belum dilabel) |
 | `panels/chNNN/panel_PPP.jpg` | Gambar webtoon (16.822 potongan, ±1600 px tinggi, urut atas → bawah) untuk mengecek teks |
 | `profil_karakter.py` → `profil/` | Kartu profil otomatis per tokoh (kemunculan, gaya bicara, kata khas, lawan bicara, honorifik, ucapan vs pikiran) + `gaya_bicara.csv`, `relasi.csv`, `honorifik.csv` |
-| `ringkasan.py` → `ringkasan/` | Ringkasan otomatis per chapter dan per arc (ekstraktif TextRank/MMR/embedding + abstraktif KoBART) dan metrik tanpa acuan (`ringkasan/metrik.csv`) |
+| `ringkasan.py` → `ringkasan/` | Ringkasan otomatis per chapter dan per arc (ekstraktif TextRank/MMR/embedding + abstraktif KoBART, termasuk `kobart_unit_cek`) dan metriknya (`ringkasan/metrik.csv`, `uji_statistik.csv`); `--dari_berkas` menghitung ulang metrik dari ringkasan yang ada |
 | `acuan/ringkasan_acuan.csv` | Ringkasan acuan (bahasa Korea + terjemahan Indonesia) untuk 42 chapter (seluruh arc 1 + 4 chapter per arc musim 1 lainnya + 6 chapter musim 2) dan arc 1, ditulis Claude dari dialog berlabel; dipakai untuk ROUGE/`sim_acuan` |
+| `latih_kobart.py`, `padat.py` | Fine-tune KoBART pada acuan latih; pemadatan input dialog ≤ 1000 token |
+| `penilaian_manusia.py` → `evaluasi_manusia/` | Lembar penilaian manusia (Excel) untuk kebenaran fakta ringkasan di set uji, penghitung hasilnya, dan hasil penilaian oleh LLM (Claude) |
+| `acuan/cek_namuwiki.csv` | Pencocokan 43 ringkasan acuan dengan uraian tokoh di namu.wiki (sesuai / sesuai sebagian / tidak dibahas) |
+| `adegan.py` | Memecah chapter menjadi unit adegan (rata-rata 5,4 per chapter, ≤ ±700 token) untuk ringkasan per adegan |
+| `cek_atribusi.py` | Penyaring kalimat abstraktif: buang potongan rusak dan kalimat yang pelakunya tertukar (dipakai `kobart_unit_cek`) |
+| `latih_adegan.py`, `acuan/adegan_latih.csv` | Percobaan fine-tune KoBART per adegan: 163 unit acuan dari 31 chapter latih (ditulis Claude, dengan nomor balon bukti) |
 | `arc.csv` | Batas arc musim 1 (dari namu.wiki 별이삼샵/회차) |
 | `analisis.ipynb` | Notebook awal: kemunculan tokoh, bicara vs. berpikir, gaya bicara, kata khas, siapa bicara dengan siapa, pencarian teks, `lihat()` untuk menampilkan gambar |
 
@@ -62,6 +68,65 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
 - **Metrik dengan acuan** (bila chapter/arc ada di `acuan/ringkasan_acuan.csv`): `rouge1/2/L` (morfem isi Kiwi) dan
   `sim_acuan` (F1 kemiripan embedding per kalimat). Acuan dibuat dengan bantuan LLM (Claude), bukan oleh penulis
   komik; tidak dipakai untuk melatih atau menyetel model.
+- **Set setel vs set uji**: arc 1 (ch001–ch016) dipakai saat mengembangkan metode (`set=setel` di `metrik.csv`);
+  kesimpulan diambil dari 26 chapter acuan lainnya (`set=uji`).
+- **Uji statistik**: `ringkasan/uji_statistik.csv` = Wilcoxon signed-rank berpasangan per chapter untuk tiap pasangan
+  metode di set uji, p dikoreksi Holm (`nyata` = p_holm < 0,05). Hitung ulang saja: `python ringkasan.py --statistik`.
+- **Metrik terkalibrasi** (`rouge1_kal`, `rougeL_kal`, `sim_kal`): skor terhadap acuan chapter itu dikurangi rata-rata
+  skor terhadap acuan semua chapter lain. Diperlukan karena acuan vs acuan chapter lain saja sudah mendapat
+  `sim_acuan` ≈ 0,5: embedding lebih banyak menangkap gaya (narasi vs dialog) daripada isi. Setelah dikalibrasi,
+  keunggulan KoBART dasar menyusut: masih berbeda nyata dari mmr/mmr_kw pada `sim_kal` tetapi tipis (p_holm ≈ 0,04),
+  dan tidak berbeda nyata dari textrank maupun pada `rouge1_kal`; sebagian besar keunggulan mentahnya dari gaya bahasa.
+- **Ablasi** (`ringkasan/ablasi_setel.csv`, hanya set setel): input KoBART dipotong per adegan (`kobart_adegan`),
+  penanda pikiran `Nama(속마음):` (`kobart_tag`), dan ekstraktif per potongan adegan (`mmr_adegan`). Tidak ada yang
+  konsisten lebih baik dari versi dasar (ROUGE naik sedikit, kemiripan makna turun; `mmr_adegan` lebih buruk), jadi
+  hasil utama tetap memakai `kobart` dan `mmr_kw`. Batas atas ekstraktif ("oracle" yang melihat acuan, 6 balon):
+  `rouge1_kal` ≈ 0,31 dan `sim_kal` ≈ 0,16 di set uji — jauh di atas semua metode.
+- **Fine-tune KoBART** (`latih_kobart.py` → `model/kobart_ft/`, tidak di-commit karena ~500 MB): 61 ringkasan acuan
+  latih (`acuan/ringkasan_latih.csv`, ditulis Claude, chapter di luar set uji dan tidak bertetangga dengannya),
+  validasi arc 1, epoch terbaik 4 dari 12. Input = `padat.py` (dialog satu chapter dipadatkan TextRank ≤ 1000 token).
+  Metode `kobart_ft` vs `kobart_padat` (model dasar pada input yang sama) di `ringkasan.py`. Set uji: `rouge1_kal`
+  0,176 dan `sim_kal` 0,135, berbeda nyata dari semua metode ekstraktif dan dari `kobart_padat`, tetapi tidak dari
+  `kobart` dasar setelah kalibrasi. Karena acuan latih dan acuan evaluasi sama-sama ditulis Claude, skor ini bisa ikut
+  naik karena gaya yang mirip. Penilaian fakta (di bawah) menunjukkan justru `kobart_ft` paling sering salah fakta.
+- **Penilaian manusia** (`penilaian_manusia.py`): `python penilaian_manusia.py buat` membuat
+  `evaluasi_manusia/lembar_penilaian.xlsx` untuk 26 chapter set uji. Ringkasan A/B = `kobart_ft` dan `kobart`
+  (urutan diacak seimbang per chapter, kunci di `evaluasi_manusia/kunci.csv`), tiap kalimat dinilai Benar / Sebagian
+  salah / Salah / Tak bermakna / Tidak yakin; C = `mmr_kw` (kutipan). Ketiganya dinilai cakupan, keterbacaan (1–5), dan
+  peringkat. Terjemahan Indonesia (`evaluasi_manusia/terjemahan_id.csv`) ditulis Claude secara harfiah tanpa
+  membetulkan kesalahan model. Setelah diisi: `python penilaian_manusia.py hitung` (skor fakta per metode, Wilcoxon +
+  Holm; dua lembar dari dua penilai → Cohen's kappa).
+- **Penilaian oleh LLM** (bukan manusia): Claude menilai lembar yang sama dari balon asli `data/dialog.csv` tanpa membuka
+  kunci (`evaluasi_manusia/penilaian_llm_claude.csv`, catatan alasan + nomor panel per kalimat; diisi ke salinan
+  `lembar_llm_claude.xlsx` dengan `python penilaian_manusia.py isi --dari … --ke …`; hasil di
+  `evaluasi_manusia/hasil_*_lembar_llm_claude.csv`). Hasilnya berbalik dari metrik otomatis: skor fakta `kobart_ft`
+  0,24 vs `kobart` 0,56 (kalimat benar seluruhnya 5% vs 29%, salah 57,5% vs 16%; p_holm ≈ 0,0005); peringkat 1 paling
+  sering `mmr_kw` (17/26), `kobart` 9, `kobart_ft` 0; kesalahan dominan kedua model abstraktif = tokoh tertukar.
+  Fine-tune pada acuan Claude meniru gaya acuan tetapi memperbanyak kalimat yang dikarang. Batasan: satu penilai, penilai
+  sama dengan penulis acuan, dan gaya kalimat bisa membocorkan model (blinding sebagian).
+- **Pengecekan acuan dengan namu.wiki** (`acuan/cek_namuwiki.csv`): 43 acuan dicocokkan dengan bagian 작중 행적
+  halaman tokoh namu.wiki (sumber independen buatan manusia, CC BY-NC-SA 2.0 KR). 39 sesuai, 2 sesuai setelah
+  dibetulkan (ch040: ucapan cabul dimulai Jung Cheolgyu lalu ditimpali Jinsu, acuan semula hanya menyebut Jinsu;
+  ch130: Won Suji satu klub seni, bukan teman sekelas), 2 tidak dibahas; tidak ada yang bertentangan. namu.wiki tidak
+  merinci tiap chapter, jadi ini memeriksa alur besar, bukan setiap kalimat. Setelah kedua acuan dibetulkan
+  (backup acuan lama di `acuan/backup_ringkasan_acuan_sebelum_ch040_ch130_*.csv`), metrik dihitung ulang dengan
+  `python ringkasan.py --ch ch001-ch217 --metode awal,acak,textrank,mmr,mmr_kw,emb,kobart,kobart_padat,kobart_ft --dari_berkas`
+  (membaca ringkasan yang ada, tanpa meringkas ulang); rata-rata set uji bergeser ≤ 0,002 dan kesimpulan tidak berubah.
+- **Ringkasan per adegan + cek atribusi (metode terbaik saat ini)**: `kobart_unit` = KoBART dasar meringkas tiap unit
+  adegan (`adegan.py`); `kobart_unit_cek` = itu + `cek_atribusi.py`. Cek atribusi: subjek pertama tiap anak kalimat
+  ("A는 …", "A: …") dibandingkan dengan pembicara balon yang isinya paling mirip (KR-SBERT, ambang 0,5); beda → ditolak.
+  Urutan percobaan (semua dinilai fakta oleh LLM, lihat `evaluasi_manusia/`):
+  1. *Fine-tune per adegan* (`latih_adegan.py`, 138 unit latih, epoch terbaik 3), penilaian buta 8 chapter arc 1
+     (`pilot_adegan/`): skor fakta `kobart_ft` 0,19, `kobart_adegan_ft` 0,36, KoBART dasar per adegan 0,64, `kobart`
+     0,69 → fine-tune pada acuan sedikit merusak fakta; jangan dipakai.
+  2. *Cek atribusi*: aturan disetel di 8 chapter arc 1 (ganjil), dibekukan (`pilot_adegan/cek_atribusi_beku.py`), lalu
+     divalidasi buta di 8 chapter lain (`pilot_adegan_validasi/`): kalimat benar yang ikut ditolak 2/60, kalimat tokoh
+     tertukar yang tertangkap 50/92. Aturan "tolak tokoh yang tidak ada di adegan" hanya menangkap 1/69 kalimat salah.
+  3. *Set uji, 26 chapter* (`uji_unit/`, kalimat `kobart_unit` dinilai tanpa melihat keputusan penyaring): skor fakta
+     `kobart_unit_cek` 0,73 (57% benar, 10% salah) vs `kobart_unit` 0,62 vs `kobart` 0,55 vs `kobart_ft` 0,24;
+     `kobart_unit_cek` > `kobart` di 19/26 chapter (Wilcoxon p = 0,007). Kalimat benar per chapter: 2,7 (`kobart` 1,2).
+     Kalimat benar yang ikut ditolak 9/80 (6 oleh saring "rusak" pada salinan dialog sangat pendek, 3 oleh atribusi).
+     Metrik otomatis kembali terbalik: `sim_kal` `kobart_unit_cek` 0,081 < `kobart` 0,105 < `kobart_ft` 0,135.
 
 GPU NVIDIA: pasang torch versi CUDA dulu, mis. `pip install torch --index-url https://download.pytorch.org/whl/cu128`.
 

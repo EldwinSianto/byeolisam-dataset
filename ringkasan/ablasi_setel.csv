@@ -1,0 +1,12 @@
+﻿varian,metode,k,rouge1,rouge1_kal,rougeL_kal,sim_acuan,sim_kal,nama_asing,n_chapter
+"kobart (dasar: potong per token, tanpa tanda)",kobart,4.375,0.259,0.128,0.1,0.516,0.092,0.0,16
+"#2 tanda (속마음)/(글), potong per token",kobart_tag,4.625,0.288,0.152,0.112,0.515,0.077,0.008,16
+"#1 potong per adegan (jeda 2,5), tanpa tanda",kobart_adegan,5.188,0.264,0.13,0.107,0.497,0.073,0.01,16
+"#1 potong per adegan (jeda 2,0), tanpa tanda",kobart_adegan,5.25,0.259,0.122,0.099,0.509,0.075,0.009,16
+"#1 satu adegan = satu kalimat, tanpa tanda",kobart_adegan,7.75,0.273,0.131,0.104,0.493,0.068,0.0,16
+#1+#2 potong per adegan + tanda,kobart_adegan,5.625,0.276,0.135,0.103,0.513,0.075,0.02,16
+mmr_kw (dasar: balon tunggal),mmr_kw,6.0,0.18,0.123,0.096,0.379,0.087,0.0,16
+"#3 jendela 2 balon per adegan (jeda 2,5)",mmr_adegan,6.0,0.151,0.1,0.077,0.349,0.073,0.0,16
+"#3 jendela 3 balon per adegan (jeda 2,5)",mmr_adegan,6.0,0.132,0.084,0.075,0.347,0.068,0.0,16
+"#3 jendela 3 balon per adegan (jeda 2,0)",mmr_adegan,6.0,0.127,0.078,0.065,0.342,0.062,0.0,16
+"#3 jendela 3 balon per adegan (jeda 3,5)",mmr_adegan,6.0,0.13,0.081,0.074,0.343,0.067,0.0,16

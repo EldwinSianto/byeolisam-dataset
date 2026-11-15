@@ -1,0 +1,194 @@
+﻿chapter,id,metode,no,kalimat,penilaian,jenis,catatan,b
+ch001,ch001-S01,kobart_adegan_dasar,8,지수원은 내가 하랑이의 저런 미소를 본 적이 있는지 물었다.지수원은 사랑한다고 했다.지수원은 뽀뽀까지 하는 양아치 같은 놈이 뭐가 좋다고 했다.,Sebagian salah,Lainnya,pikiran Suwon (p64-65) disajikan sebagai bertanya/berkata; 'sayang' tulisan Harang ke pacarnya,0.5
+ch001,ch001-S02,kobart_adegan_dasar,3,지수원은 여친에게 촛불 이벤트를 해주면서 고백했다.,Salah,Tokoh tertukar,yang menembak dengan acara lilin Inseop (p28),0.0
+ch001,ch001-S03,kobart_adegan_dasar,6,지수원은 고백을 미워할 순 없다.,Tak bermakna,,'tidak bisa membenci pengakuan' salah salin dari 'tidak bisa menunda' (p39),0.0
+ch001,ch001-S04,kobart,1,지수원은 집이랑 가까워서 지원하게 된 학교는 초싸이언3 야라고 했다.,Sebagian salah,Lainnya,sekolah dekat rumah benar (p15); '초싸이언3' keterangan gambar,0.5
+ch001,ch001-S05,kobart_adegan_ft,8,박동은 중학교 2학년 때 김하랑을 처음 봤을 때 고백하고 싶다고 말한다.,Salah,Hubungan/alasan salah,Park Dong membacakan surat Suwon sambil mengejek (p46),0.0
+ch001,ch001-S06,kobart_adegan_dasar,2,울해 신설된 상지 고등학교는 집이랑 가까워서 지원하게 되었다.,Benar,,pikiran Suwon p14-15,1.0
+ch001,ch001-S07,kobart_adegan_ft,5,이준현도 너한테 호감이 있냐고 묻는다.,Benar,,Junhyeon ikut menyinggung 'dia juga suka kamu' (p29),1.0
+ch001,ch001-S08,kobart_adegan_ft,2,상지 고등학교에 지원하게 된 지수원은 초싸이언에게 두발을 잘라 달라고 한다.,Salah,Kejadian dikarang,tidak ada permintaan potong rambut,0.0
+ch001,ch001-S09,kobart,6,설효림은 안 가져가도 된다고 말했다. 지수원은 사랑에 빠진 것 같다고 했다. 설효림이 얼빵한 ᄉᄁ는 뭐야?,Sebagian salah,Tokoh tertukar,'jatuh cinta' pikiran Suwon dan 'si bodoh itu' Hyorim benar (p75-76); kalimat pertama bukan Hyorim,0.5
+ch001,ch001-S10,kobart_adegan_ft,3,양진수가 박동을 때리자 박동은 양아치에게 담배를 피우라고 한다.,Salah,Tokoh tertukar,"Jinsu memukul Suwon (p22-23), lalu mengajak Park Dong merokok",0.0
+ch001,ch001-S11,kobart_adegan_ft,11,지수원에게 설효림은 짝사랑따원은 하지 않을 것이라며 두발을 정리하고 오면 내일 바로 주겠다고 한다.,Salah,Tokoh tertukar,'kembalikan besok kalau rambut dirapikan' ucapan guru (p70); 'tidak mau cinta sepihak' pikiran Suwon,0.0
+ch001,ch001-S12,kobart_adegan_ft,9,박동은 순정남의 마음을 알 리가 없냐며 이리나와 하랑을 놀린다.,Salah,Tokoh tertukar,pikiran Suwon tentang Park Dong (p48); Rina tidak ada,0.0
+ch001,ch001-S13,kobart,4,지수원은 고백을 미를 순 없다며 김하랑을 좋아한다고 말했다.,Benar,,pikiran Suwon p38-39,1.0
+ch001,ch001-S14,kobart,5,설효림이 짝사랑따원 하지 않을거라고 하자 지수원은 짝사랑을 하지 않을 거라 했다.,Sebagian salah,Tokoh tertukar,"'tidak mau cinta sepihak' hanya pikiran Suwon (p68), bukan ucapan Hyorim",0.5
+ch001,ch001-S15,kobart_adegan_dasar,7,지수원은 중딩때부터 김하랑을 좋아했다.,Benar,,p43,1.0
+ch001,ch001-S16,kobart_adegan_ft,4,이번 주 주말쯤 고백할 거냐고 묻는 지수원에게 김인섭은 촛불 이벤트 해주면서 고백했다고 답한다.,Sebagian salah,Tokoh tertukar,Suwon yang ditanya soal akhir pekan dan Suwon yang bertanya cara Inseop menembak (p27-28),0.5
+ch001,ch001-S17,kobart_adegan_ft,7,지수원은 고백을 더 이상 미룰 수 없다고 생각한다.,Benar,,pikiran Suwon p38-39,1.0
+ch001,ch001-S18,kobart_adegan_dasar,4,지수원(속마음)은 중학교 때 같은 학원에서 짝궁이었던 하랑이를 내 첫사랑으로 여겼다.,Benar,,pikiran Suwon p33-34,1.0
+ch001,ch001-S19,kobart_ft,1,지수원은 중학교 때 같은 학원에서 만난 박동에게 고백을 미룰 순 없다고 털어놓는다.,Salah,Tokoh tertukar,"teman les itu Harang, bukan Park Dong; tidak ada curhat ke Park Dong",0.0
+ch001,ch001-S20,kobart_adegan_dasar,1,김 씨는 야 인섭이 주말에 남문으로 옷 사러 갈건데 같이 갈래?,Sebagian salah,Nama tidak dikenal,"ajakan belanja benar (p8) tapi pembicara tak dikenal, bukan 'Kim-ssi', dan ajakan ditujukan ke Inseop",0.5
+ch001,ch001-S21,kobart_adegan_ft,6,중학교 때 김하랑은 짝궁이었던 지수원을 짝궁으로 여긴다.,Sebagian salah,Lainnya,Suwon yang menceritakan mereka selalu sebangku (p34); kalimat berputar,0.5
+ch001,ch001-S22,kobart_adegan_dasar,9,설효림이 짝사랑따원 하지 않을거라 하자 지수원은 안 가져가겠다고 했다.,Salah,Tokoh tertukar,kalimat kacau; Hyorim tidak bicara soal cinta sepihak,0.0
+ch001,ch001-S23,kobart_ft,2,"중학교 2학년 때 박동은 지수원을 처음 봤을 때 좋아했던 것 같다고 말했고, 지수원은 고백을 할 수 없다고 답한다.",Salah,Hubungan/alasan salah,"Park Dong membacakan surat Suwon, bukan pengakuannya sendiri",0.0
+ch001,ch001-S24,kobart,3,지수원은 중학교 때 같은 학원에서 만난 하랑이를 항상 좋아했다.,Benar,,pikiran Suwon p34-38,1.0
+ch001,ch001-S25,kobart,2,지수원은 형한테 ᄌᄂ 맞는거라고 말했다.,Sebagian salah,Tokoh tertukar,ucapan murid tak dikenal (p21),0.5
+ch001,ch001-S26,kobart_ft,3,"박동은 지수원에게 문자를 쓰는 게 더 진심 느껴진다고 말하며, 지수원의 마음을 알 리가 있냐고 묻고, 지수원은 친구들에게 고백해 보라고 말한다.",Salah,Tokoh tertukar,Suwon yang bilang surat lebih tulus (p48); sisanya dikarang,0.0
+ch001,ch001-S27,kobart_adegan_dasar,5,지수원은 나를 항상 좋아했다.,Tak bermakna,,'Suwon selalu menyukaiku' kata ganti rusak,0.0
+ch001,ch001-S28,kobart_adegan_ft,1,"김인섭은 이준현과 주말에 옷 사러 간다고 하고, 이준현은 몸빵으로 기르겠다며 답장을 오지 않는다.",Salah,Tokoh tertukar,Inseop yang diajak belanja; 'tunggu balasan' pikiran Suwon (p10),0.0
+ch001,ch001-S29,kobart_adegan_ft,10,"박동은 박동에게 고백해 달라고 하고, 지수원은 먼저 간다며 먼저 간다고 한다.",Salah,Tokoh tertukar,'Park Dong minta Park Dong menembaknya' kacau,0.0
+ch003,ch003-S01,kobart_adegan_ft,3,"설효림은 김인섭이 재도 6반이라니 부럽다고 말하고, 양진수는 웃긴다고 하고, 지수원은 옆에 양아치가 있다고 말한다.",Salah,Tokoh tertukar,"iri sekelas dengan Hyorim dan 'di sebelahnya berandalan' pikiran Suwon (p11-13), bukan Hyorim",0.0
+ch003,ch003-S02,kobart_adegan_dasar,5,지수원은 그림은 속제 도와줄 때만 어필이 된다.,Benar,,pikiran Suwon p33,1.0
+ch003,ch003-S03,kobart_adegan_ft,4,김인섭은 설효림과 재 같은 애들은 만나지 말라고 경고한다.,Sebagian salah,Hubungan/alasan salah,"Inseop bilang menyerah saja, cewek seperti Hyorim tidak sembarang pacaran (p15-17); bukan larangan menemui",0.5
+ch003,ch003-S04,kobart_ft,2,"지수원은 설효림에게 사과하는 게 어려웠냐고 묻고, 설효림은 인섭이 ᄉᄁ 같은 반이라니 부럽다며 칭찬한다.",Salah,Tokoh tertukar,Hyorim tidak terlibat; pertanyaan PR apel dari guru/Jinsu,0.0
+ch003,ch003-S05,kobart_ft,4,"지수원은 혼자 좋아하는 건 할 수 있는 거라며 설효림을 칭찬하고, 설효림이 노래를 잘하면 안 된다고 말한다.",Salah,Kejadian dikarang,pikiran Suwon dirangkai jadi ucapan ke Hyorim yang tidak ada,0.0
+ch003,ch003-S06,kobart_adegan_ft,8,양진수는 설효림을 좋아하냐고 묻는 지수원에게 설효림은 설효림과 머리띠가 같다고 말한다.,Salah,Tokoh tertukar,Jinsu yang bertanya ke Suwon dan menyebut bando sama (p45-47),0.0
+ch003,ch003-S07,kobart_ft,1,양진수는 지수원을 때리는 양진수에게 사과 한마디만 해달라며 꾸미고 화장실에 가자고 한다.,Tak bermakna,,kalimat kacau,0.0
+ch003,ch003-S08,kobart_adegan_dasar,3,지수원은 인섭이 ᄉᄁ 같은 반이라니 부럽다고 말했다.,Benar,,pikiran Suwon p11,1.0
+ch003,ch003-S09,kobart_adegan_ft,7,설효림은 설효림의 눈이 진짜 예뻤던 것 같다고 말한다.,Salah,Tokoh tertukar,pikiran Suwon tentang mata Hyorim (p41),0.0
+ch003,ch003-S10,kobart,2,지수원은 예쁜 애들 주위엔 사람이 득실거린다고 했다.,Benar,,pikiran Suwon p13,1.0
+ch003,ch003-S11,kobart_adegan_dasar,2,양진수에게 사과하는 게 어려웠냐는 질문에지수원은 내가 너 좋은 일을 해줄거 같냐고 했다.,Benar,,"Jinsu bertanya apakah sesulit itu (p6), Suwon membatin (p8)",1.0
+ch003,ch003-S12,kobart,3,지수원은 하랑이도 나에게 호감이 있다고 생각한 걸까. 지수원은 노래를 잘 하거나 하는 행동마다 웃기기만 하면 안된다고 했다.,Benar,,pikiran Suwon p31-32,1.0
+ch003,ch003-S13,kobart_adegan_ft,5,지수원은 잘생긴 애들을 보면 노래만 잘하면 안 된다고 생각한다.,Sebagian salah,Lainnya,potongan pikiran p32-33 tercampur,0.5
+ch003,ch003-S14,kobart_adegan_dasar,1,누군가는 사과 하나 대충 그러오는게 속제였는데 양진수(속마음): 이 선생도 때리나?,Benar,Salinan dialog,guru p2 dan pikiran Jinsu p2,1.0
+ch003,ch003-S15,kobart,1,양진수는 사과 하나 대충 그러오는게 속제였는데 어려웠는지 물었다.,Sebagian salah,Tokoh tertukar,'PR-nya cuma gambar apel' ucapan guru (p2),0.5
+ch003,ch003-S16,kobart_adegan_ft,1,양진수는 사과하러 온 양진수를 때린다.,Tak bermakna,,'Jinsu memukul Jinsu',0.0
+ch003,ch003-S17,kobart_adegan_dasar,6,지수원은 혼자 좋아하는 건 할 수 있는 거냐며 잘 그려졌다.지수원은 눈이 진짜 예뻤던 것 같다고 했다.지수원은 자고 일어나면 즐겁다고 했다.,Sebagian salah,Lainnya,pikiran Suwon benar (p39-42) tetapi 'bangun tidur menyenangkan' salah ('mengantuk'),0.5
+ch003,ch003-S18,kobart_adegan_ft,2,그림도 잘 그리는 게 어려웠냐고 묻는 지수원에게 양진수는 속제도 안 끝났는데 어떻게 해 주냐고 따진다.,Salah,Tokoh tertukar,"terbalik: Jinsu yang menagih, Suwon yang bilang PR-nya sendiri belum selesai (p6-7)",0.0
+ch003,ch003-S19,kobart_ft,3,"김인섭은 지수원의 이상한 떡볶이 코트부터 벗으라고 하지만, 지수원은 조용히 하랑이에게 호감이 있다고 생각한다.",Sebagian salah,Hubungan/alasan salah,soal mantel benar (p19); Suwon justru meragukan Harang menyukainya (p31),0.5
+ch003,ch003-S20,kobart_adegan_ft,6,그림은 왜 도와줄 때만 어필이 되는 거냐고 생각한다.,Benar,,pikiran Suwon p33,1.0
+ch003,ch003-S21,kobart,4,양진수는 설효림을 내놓으라고 하고지수원은 내놔라고 한다.,Sebagian salah,Lainnya,"Suwon memang minta 'kembalikan' (p48), tetapi Jinsu tidak 'menyerahkan Hyorim'",0.5
+ch003,ch003-S22,kobart_adegan_dasar,7,"양진수는 설효림을 좋아하냐며 양진수에게 니가 설효림 좋아하지, 니가 뭐냐며 내놔라고 했다.",Sebagian salah,Tokoh tertukar,"Jinsu bertanya ke Suwon, bukan ke dirinya sendiri (p47)",0.5
+ch003,ch003-S23,kobart_adegan_dasar,4,지수원은 하랑이에게 호감이 있다고 생각한다.지수원은 노래만 잘하면 안되고 지수원은 웃기기만 하면 안된다.,Sebagian salah,Hubungan/alasan salah,Suwon meragukan Harang menyukainya (p31); bagian soal menyanyi dan lucu dari narasi,0.5
+ch005,ch005-S01,kobart_adegan_dasar,1,"이리나: 1반이었지, 분명 이리나: 저깄다!",Benar,Salinan dialog,pikiran Rina p2-3,1.0
+ch005,ch005-S02,kobart_adegan_dasar,5,지원은 남친 있는 애를 계속 좋아하냐며 지조는 무슨지 물었다.,Sebagian salah,Nama tidak dikenal,ucapan Suwon (p25); 'Jiwon' bukan nama tokoh,0.5
+ch005,ch005-S03,kobart,1,이리나는 수원이 진짜 ᄌᄂ 잘 그린다고 신기해 했다.,Benar,,Rina memuji gambar Suwon (p16),1.0
+ch005,ch005-S04,kobart_adegan_dasar,3,"수원, 너 진짜 ᄌᄂ 잘 그리긴 한다.",Benar,Salinan dialog,ucapan Park Dong p7,1.0
+ch005,ch005-S05,kobart_adegan_dasar,7,지수원은 고마워하며 먹을거 풍년이당이라고 했다.,Sebagian salah,Lainnya,'panen makanan' pikiran Suwon (p31); yang berterima kasih Rina,0.5
+ch005,ch005-S06,kobart_adegan_ft,3,이리나는 이리나에게 사랑한다며 거절한다.,Tak bermakna,,'Rina bilang cinta pada Rina lalu menolak',0.0
+ch005,ch005-S07,kobart_adegan_dasar,2,"박동: 야, 연습장 구경 좀 한다?",Benar,Salinan dialog,p6,1.0
+ch005,ch005-S08,kobart_adegan_ft,1,"박동은 이리나에게 연습장에서 그림을 잘 그린다고 하고, 이리나는 자기 학교 생활은 끝났다고 말한다.",Salah,Tokoh tertukar,pujian Park Dong untuk Suwon (p7); 'kehidupan sekolah tamat' pikiran Suwon (p8),0.0
+ch005,ch005-S09,kobart_adegan_ft,6,"이리나는 먼저 가라고 하고, 김인섭은 안되겠다고 한다.",Benar,,Rina menyuruh Hyorim duluan (p37); pikiran Inseop p42,1.0
+ch005,ch005-S10,kobart_ft,3,"지수원은 미니홈피에 설효림의 치약을 빌려주기로 하고, 설효림은 먼저 가라고 한다.",Salah,Kejadian dikarang,kalimat dikarang dari potongan pasta gigi dan minihompy,0.0
+ch005,ch005-S11,kobart_adegan_dasar,4,이리나는 이리나이가 미안한데 나부탁 하나만 들어줄 수 있냐며 지들필요할때만 착한척 친한척 그려주겠다고 했다.,Sebagian salah,Tokoh tertukar,permintaan Rina benar (p11-12); 'pura-pura baik saat butuh' pikiran Suwon (p15),0.5
+ch005,ch005-S12,kobart_adegan_ft,5,"이리나는 설효림에게 양치하러 갔냐고 묻고, 설효림은 치약을 빌려주겠다고 한다.",Salah,Tokoh tertukar,Hyorim yang meminjam pasta gigi (p36),0.0
+ch005,ch005-S13,kobart_adegan_dasar,8,지수원은 미니홈피를 올려도 되냐 물었고 이리나는 천사라고 답했다.,Sebagian salah,Tokoh tertukar,"Rina yang bertanya boleh unggah, Suwon mengizinkan (p32-33)",0.5
+ch005,ch005-S14,kobart_adegan_ft,2,"이리나는 박동에게 이리나 사진을 그려 주겠다고 하고, 이리나는 지수원에게 친한 척을 해 주겠다고 한다.",Salah,Tokoh tertukar,kalimat kacau,0.0
+ch005,ch005-S15,kobart_ft,2,"박동은 지수원을 너무 걱정하지 말라고 경고하고, 지수원은 무시당할까 봐 화를 풀지 못하지만 다른 애들이 뭐라 해봤자 화가 풀릴 리가 없다고 생각한다.",Sebagian salah,Tokoh tertukar,'jangan khawatir' ucapan Rina (p20); pendapat Suwon soal teman sesama cewek benar (p22),0.5
+ch005,ch005-S16,kobart,3,설효림이 치약을 빌려주라고 하자 이리나는 양치하러 갔는지 물었다.,Sebagian salah,Hubungan/alasan salah,Rina membatin 'sikat gigi?' sebelum Hyorim datang (p35-36),0.5
+ch005,ch005-S17,kobart_adegan_dasar,6,이리나는 이리나리를 엄청 좋아한다고 말했다.,Tak bermakna,,'Rinari' tak bermakna,0.0
+ch005,ch005-S18,kobart,2,"이리나는 수원아, 야자 할 때쯤 또 올게라고 말했다.",Benar,,p18,1.0
+ch005,ch005-S19,kobart_ft,1,"박동은 수원이 그림 잘 그린다고 신기해하자 몰래 숨어서 그림이나 그리는 번태로 기억될 것 같다며 나부탁 하나만 들어줄 수 있냐고 묻고, 지수원은 기분 좋은 용건일리가 없다고 답한다.",Salah,Tokoh tertukar,campuran pikiran Suwon dan ucapan Rina dilekatkan ke Park Dong,0.0
+ch005,ch005-S20,kobart_adegan_ft,4,"박동은 설효림이 설효림을 좋아하는지 묻고, 지수원에게 자기나 자르라고 한다.",Salah,Tokoh tertukar,'potong saja rambutmu sendiri' gumaman Suwon tentang guru (p28),0.0
+ch005,ch005-S21,kobart,4,이리나는 고 1에 이 정도면 대학 걱정은 없겠다고 했다.,Benar,,pikiran Rina p38,1.0
+ch007,ch007-S01,kobart_ft,2,김인섭과 이준현은 중딩때 그림 그리면 찐ᄄ냐며 허세나 부린다.,Salah,Tokoh tertukar,Suwon yang menyindir Inseop soal gambar dan pamer (p14-15),0.0
+ch007,ch007-S02,kobart_adegan_ft,1,"토요일, 김인섭은 오인호에게 설효림이랑 친해 보라고 하고, 이준현은 눈매가 매눈의 미하크 수준이라고 말한다.",Salah,Tokoh tertukar,Inseop sendiri yang mencoba mendekati Hyorim; 'mata Mihawk' ucapan Inseop (p5),0.0
+ch007,ch007-S03,kobart_adegan_ft,3,김인섭이 중딩때 그림을 그리면 찐ᄄ냐고 따진다.,Sebagian salah,Tokoh tertukar,pertanyaan itu dari Suwon ke Inseop (p14),0.5
+ch007,ch007-S04,kobart_adegan_ft,4,"김인섭은 지수원에게 최신 기술을 배우라고 하고, 이준현은 꼭 공부에만 쓸 생각을 하지 말고 머리를 굴리라고 한다.",Sebagian salah,Tokoh tertukar,"'teknologi terbaru' ucapan Junhyeon (p22), bukan Inseop",0.5
+ch007,ch007-S05,kobart_adegan_dasar,3,지수원은 내가 여태껏 야한거 그려보란 말을 몇번이나 들었는지 물었다.,Benar,,p24 (pertanyaan retoris Suwon),1.0
+ch007,ch007-S06,kobart_adegan_ft,7,"박동은 이대리 때문에 자퇴한다고 말하고, 양진수는 언제 한번 녹화해 보겠다고 한다.",Sebagian salah,Tokoh tertukar,yang mau keluar sekolah Jinsu (p33); 'akan merekam' Jinsu benar (p34),0.5
+ch007,ch007-S07,kobart_adegan_dasar,1,오노의 집에서 오인호는 삼십일이고 김인섭은 삼십삼일이라고 했다.,Benar,,hitungan push-up p2,1.0
+ch007,ch007-S08,kobart_adegan_dasar,4,"이 씨는 니가 드래곤스볼 고철의 연금술사, 투피스 그리는거 봐왔지만 감탄스런 적은 없었다고 했다.",Benar,,ucapan Lee Junhyeon p29,1.0
+ch007,ch007-S09,kobart_ft,4,"임용진은 최진우의 친구에게 최진우가 잘 안피긴 하지만 니네 머리 자르냐고 따지자, 양진수가 자른다고 답한다.",Sebagian salah,Tokoh tertukar,Yongjin teman Choi Jinu dan bertanya soal rambut (p38-39); kalimat kacau,0.5
+ch007,ch007-S10,kobart_adegan_dasar,5,임용진은 니네가 안 자르니까 선생들이 괜히 더 빡세게 나오는 거 아냐며 니네 진우한테 나 담배 피는거 말하지 말라고 했다.,Benar,,Yongjin p39-40,1.0
+ch007,ch007-S11,kobart_adegan_ft,8,박동은 양진수에게 양진수가 자기 머리 안 자르냐고 따진다.,Benar,,Park Dong bertanya ke Jinsu kapan potong rambut (p32),1.0
+ch007,ch007-S12,kobart_ft,1,김인섭은 지우개나 빗이나 빌리면서 말을 걸어 보려고 했는데 김인섭이 진짜 ᄌᄂ 빡세라고 하자 지수원은 아직 살 떨린다며 걱정할 것이 없다고 말한다.,Sebagian salah,Tokoh tertukar,"bagian Inseop benar (p4-5); 'tidak perlu khawatir' ucapan Inseop, bukan Suwon",0.5
+ch007,ch007-S13,kobart_adegan_ft,2,"김인섭은 지수원에게 친구들 사이에서 이리나냐고 묻고, 지수원에게는 자기 잘못으로 용서받고 싶을 뿐이라고 말한다.",Salah,Tokoh tertukar,Suwon yang menyebut Rina dan yang ingin dimaafkan (p9-12),0.0
+ch007,ch007-S14,kobart_ft,3,박동은 대가리 때문에 자퇴한다는 양진수를 믿지 않냐고 하자 양진수는 형만 믿지 말라고 말한다.,Salah,Hubungan/alasan salah,Jinsu bilang 'percaya saja sama hyung' (p34),0.0
+ch007,ch007-S15,kobart_adegan_ft,9,박동은 박동을 깔보는 말투라고 말한다.,Sebagian salah,Tokoh tertukar,Park Dong membatin nada Yongjin meremehkan (p39),0.5
+ch007,ch007-S16,kobart,5,임용진: 니네 진우한테 나 담배 피는거 말하지 마라 니네 ᄉᄇ 여기서 또 피다 걸리면 진짜 찢어버린다.,Benar,Salinan dialog,Yongjin p40-41,1.0
+ch007,ch007-S17,kobart_adegan_ft,6,이준현은 여자친구에게 드래곤스볼 고철의 투피스 그림을 보여준다.,Salah,Kejadian dikarang,tidak ada pacar Junhyeon,0.0
+ch007,ch007-S18,kobart,2,지수원은 레베루가 맞는애를 좋아해야 사귈 가능성이 올라간다고 했다.,Sebagian salah,Tokoh tertukar,nasihat 'selevel' dari Inseop (p12),0.5
+ch007,ch007-S19,kobart_adegan_dasar,2,지수원은 개ᄉᄇ이 잘되고 싶어서 이러는 줄 아냐며 내가 잘못했으니 용서받고 싶을 뿐이라고 했다.,Benar,,Suwon p11-12,1.0
+ch007,ch007-S20,kobart,4,양진수는 니나 블루써클 가서 사라는 양진수에게 대가리 때문에 자퇴한다니 우와 무서워하며 언제 한번 녹화 해볼게라고 했다.,Salah,Tokoh tertukar,ucapan Park Dong dan Jinsu dicampur,0.0
+ch007,ch007-S21,kobart,1,오노의 집의 오인호에게 김인섭은 눈이 매눈의 미하크 수준이라고 말했다.,Sebagian salah,Tokoh tertukar,"Inseop bicara kepada Suwon, bukan kepada Ono (p5)",0.5
+ch007,ch007-S22,kobart_adegan_ft,5,이리나는 이리나의 천재적인 야한 그림을 인정해 주겠다고 한다.,Salah,Tokoh tertukar,Rina tidak ada; Inseop yang mau mengakui kalau Suwon menggambar (p24),0.0
+ch007,ch007-S23,kobart,3,김 씨는 학교에 PMP 가지고 다니던게 이걸 위한 거였나며 최신 기술을 활용해야 한다고 했다.,Sebagian salah,Tokoh tertukar,kalimat pertama Inseop benar (p21); 'teknologi terbaru' ucapan Junhyeon,0.5
+ch009,ch009-S01,kobart_ft,5,한편 지수원은 설효림을 그렸을 때와는 달리 성인이 된 것 같다고 생각한다.,Salah,Kejadian dikarang,tidak ada pikiran 'jadi dewasa',0.0
+ch009,ch009-S02,kobart_adegan_dasar,6,지수원은 기홍중을 중2때 접수해버린 전설이며 지수원은 항상 무표정이라 감정이 없다는 소문까지 도는 녀석이다.,Salah,Tokoh tertukar,yang dimaksud legenda SMP Gihong berwajah datar adalah Choi Jinu (p39),0.0
+ch009,ch009-S03,kobart,1,"박동은 자극을 원하나, 강혁:쉿은 무슨, 뭐길래 그래, 빨리 보여줘봐라고 했다.",Sebagian salah,Lainnya,salinan ucapan Park Dong dan Kang Hyeok (p1-2) dengan atribusi bercampur,0.5
+ch009,ch009-S04,kobart_adegan_dasar,4,지수는 걸리면 진짜 끝장이니깐.,Benar,,'Jisu' panggilan Suwon; ucapannya p22,1.0
+ch009,ch009-S05,kobart_adegan_ft,4,여자 반에 알려지는건 시간문제라고 생각한 지수원은 설효림을 그렸을 때랑 차원이 다른 멸시를 받을 것 같다고 생각한다.,Benar,,pikiran Suwon p29-30,1.0
+ch009,ch009-S06,kobart_adegan_dasar,2,지원은 걸리면 끝장이란 말이지?,Sebagian salah,Nama tidak dikenal,ucapan Suwon (p22); 'Jiwon' bukan nama tokoh,0.5
+ch009,ch009-S07,kobart_adegan_ft,3,박동은 이리나에게 걸리면 끝장이라고 말한다.,Salah,Tokoh tertukar,Suwon yang bilang ke Park Dong (p22); Rina tidak ada,0.0
+ch009,ch009-S08,kobart,3,지수원은 야자 시간이 되자마자 그 녀석이 등장했다.,Benar,,narasi Suwon p35,1.0
+ch009,ch009-S09,kobart_adegan_dasar,5,강혁이 골때리는 놈이라고 하자 지수원은 인정한다고 했다.,Sebagian salah,Tokoh tertukar,"Kang Hyeok yang bilang 'aku mengakuimu' (p26), Suwon hanya membatin",0.5
+ch009,ch009-S10,kobart_adegan_ft,1,"박동은 최진우의 친구에게 담배 피우는 것을 말하지 말라고 경고하고, 강혁과 매점에 가자고 한다.",Salah,Tokoh tertukar,"Yongjin yang minta Park Dong merahasiakan rokoknya dari Hyeok dan mengajak ke kantin (p4, p10)",0.0
+ch009,ch009-S11,kobart_ft,2,강혁은 최진우가 만화 이야기를 재미있게 풀어낸 것을 보고 매점에 가자고 제안한다.,Salah,Kejadian dikarang,Choi Jinu belum muncul saat ajakan ke kantin; tidak bercerita komik,0.0
+ch009,ch009-S12,kobart_ft,4,박동은 지수원을 칭찬하면서도 지수원을 좋아하는 최진우의 마음을 눈치채지 못한다.,Salah,Kejadian dikarang,tidak ada perasaan Choi Jinu kepada Suwon,0.0
+ch009,ch009-S13,kobart_adegan_dasar,7,누군가: 숨도 못 쉬겠어.,Benar,Salinan dialog,pikiran p44,1.0
+ch009,ch009-S14,kobart,2,지수원은 걸리면 진짜 끝장이란 말야. 강혁: 이녀석이 공장한 묘사를 하니 박동: 다들 좋아 죽는구만. 지원: 걸리면 니가 책임 질거야? 강혁 : 진짜 잘 봤다니까. 지지수원은 달콤한 말이긴 하지만 하루만에 일이 이렇게 커질 줄이야.,Sebagian salah,Nama tidak dikenal,"salinan beberapa ucapan benar tetapi 'Jiwon', dan pikiran Yongjin dilekatkan ke Suwon",0.5
+ch009,ch009-S15,kobart_adegan_dasar,3,강혁: 걸리면 니가 책임 질거야?,Sebagian salah,Tokoh tertukar,"ucapan Suwon (p24), bukan Kang Hyeok",0.5
+ch009,ch009-S16,kobart_ft,3,"강혁은 지수원에게 누가 그린 거냐고 묻고, 지수원은 친구들에게 함부로 보여주지 말라고 경고한다.",Benar,,Hyeok bertanya siapa yang menggambar (p21); Suwon memprotes Park Dong (p22),1.0
+ch009,ch009-S17,kobart_adegan_dasar,1,강혁이 재미없다며 매점에 가자고 하자 임용진은 재미없다고 했다.,Sebagian salah,Tokoh tertukar,"'membosankan, ke kantin' semuanya ucapan Yongjin (p10-14)",0.5
+ch009,ch009-S18,kobart_adegan_ft,5,"강혁이 다시 한번 보여줄 수 있냐고 묻자, 지수원은 피콜로 대마왕 최진우가 만화 보려고 왔다고 한다.",Benar,,Hyeok minta lihat lagi (p38); Suwon membatin Choi Jinu datang (p38-39),1.0
+ch009,ch009-S19,kobart_adegan_ft,6,최진우는 최진우에게 엄마가 컴푸터 뒤져보는 것 같다며 웃었다고 말한다.,Salah,Tokoh tertukar,kalimat kacau; Choi Jinu hanya bilang 'seru' (p49),0.0
+ch009,ch009-S20,kobart_ft,1,박동은 강혁이 최진우에게 만화 이야기를 꺼낸 것을 눈치챈다.,Salah,Tokoh tertukar,Yongjin yang memperkenalkan komik ke Jinu (p37),0.0
+ch009,ch009-S21,kobart_adegan_dasar,8,누군가: 엄마가 컴푸터 뒤져보는 것 같다.,Benar,Salinan dialog,pikiran p44,1.0
+ch009,ch009-S22,kobart_adegan_ft,2,"박동은 강혁이 반내인지 놀린다며 다시 보라고 하고, 강혁은 박동을 놀린다.",Sebagian salah,Hubungan/alasan salah,Park Dong menyuruh lihat lagi (p21); Hyeok tidak mengejek Park Dong,0.5
+ch011,ch011-S01,kobart_adegan_ft,4,"설효림은 양진수에게 똥을 먹었냐며 화를 내고, 지수원은 결국 식사 내내 즐거웠다고 말한다.",Sebagian salah,Tokoh tertukar,'makan kotoran?' ucapan Jingyeong (p21); makan siang menyenangkan pikiran Suwon (p23),0.5
+ch011,ch011-S02,kobart_adegan_dasar,4,"설효림, 양진수, 지수원, 지수원은 즐거웠다.",Tak bermakna,,daftar nama berulang,0.0
+ch011,ch011-S03,kobart_adegan_dasar,8,20.,Tak bermakna,,hanya angka,0.0
+ch011,ch011-S04,kobart_ft,2,"김인섭은 이번 일요일에 라떼월드에 갈 생각이 없냐고 묻고, 지수원은 서울 한 번도 안 가봤다며 이준현에게 여자애들한테 인기 있는 ᄉᄁ들은 왜 안 보여주고 다른 애들만 보여주냐고 따진다.",Salah,Tokoh tertukar,Junhyeon yang mengajak ke Latte World (p29); protes 'kenapa tidak diperlihatkan' dari Junhyeon ke Suwon (p33),0.0
+ch011,ch011-S05,kobart_adegan_dasar,2,이리나는 설효림이랑 같이 먹는 점심이라니 설효림: 너는 뭐 입게?,Sebagian salah,Tokoh tertukar,"'makan siang bersama Hyorim' pikiran Suwon (p9), bukan Rina",0.5
+ch011,ch011-S06,kobart_adegan_dasar,12,설효림이 내일 라떼월드 가기로 해서 해서 해서요.,Benar,,Hyorim besok ke Latte World (p48); kata berulang,1.0
+ch011,ch011-S07,kobart_adegan_dasar,7,03.,Tak bermakna,,hanya angka,0.0
+ch011,ch011-S08,kobart_adegan_ft,6,"이준현은 데이트하라고 하고, 지수원은 남자애들한테 인기가 많다고 한다.",Salah,Tokoh tertukar,Inseop yang mau kencan (p31) dan bilang Suwon populer di kalangan cowok (p32),0.0
+ch011,ch011-S09,kobart_ft,1,지수원은 설효림이 그려준 그림이 미니홈피에 울리자 기뻐하며 미술이 자기 멋대로 골랐다고 칭찬한다.,Salah,Tokoh tertukar,gambar buatan Suwon diunggah Rina; komentar soal guru seni dari Rina (p19),0.0
+ch011,ch011-S10,kobart_ft,3,지수원은 남자애들에게 인기 많은 설효림과 함께 사진을 찍으며 설효림을 칭찬한다.,Salah,Kejadian dikarang,tidak ada foto bersama,0.0
+ch011,ch011-S11,kobart_adegan_dasar,1,지수원은 내가 좋아하는 반찬인 돈까스와 이 녀석들과 밥을 먹는게 어색해서 그런 것도 아니며 수원이네 하이 등 초조한 상태이다.,Sebagian salah,Lainnya,gugup benar (p1-3) tapi potongan pikiran dan sapaan Rina dicampur,0.5
+ch011,ch011-S12,kobart,2,지수원은 그림 그리길 정말 잘했다고 칭찬했다.,Benar,,pikiran Suwon p16,1.0
+ch011,ch011-S13,kobart,4,"이리나는 이리나 김광운의 내레이션: Updated news, 사진첩, 화이트데이, 나에게-- 키스 해줘요, 이리나는 DATE: 2006. 03. 20. 스크랩:45, 이리나: 울 오빠 감동받아따 ᄏᄏᄏ",Benar,Salinan dialog,teks minihompy p35-38,1.0
+ch011,ch011-S14,kobart_adegan_ft,2,이리나는 주말에 설효림과 같이 먹는 점심에 김치에 사과를 넣는 것을 보고 놀란다.,Sebagian salah,Tokoh tertukar,Hyorim yang protes apel dalam kimchi (p12),0.5
+ch011,ch011-S15,kobart,3,김 씨는 양아치라 하지 않았냐는 질문에 친하게 지낸다고 답했다.,Sebagian salah,Tokoh tertukar,"Inseop bertanya, Suwon menjawab bagaimana bisa tidak akrab (p26-28)",0.5
+ch011,ch011-S16,kobart_adegan_dasar,10,설효림 남의 미니홈피 내레이션: 흥건..,Benar,Salinan dialog,narasi minihompy p43-45,1.0
+ch011,ch011-S17,kobart_adegan_dasar,3,"이리나: 물게써, 아직.지수원(속마음): 바로 여, 여, 옆자리라니...!!!",Benar,Salinan dialog,Rina p9 dan pikiran Suwon p9,1.0
+ch011,ch011-S18,kobart_adegan_dasar,6,이리나는 2006.,Tak bermakna,,potongan tanggal,0.0
+ch011,ch011-S19,kobart_adegan_dasar,5,라떼월드에 갈 생각이 없냐는 김 씨에게 지수원은 무료 입장 이벤트 한다고 했다.,Salah,Tokoh tertukar,Junhyeon yang mengajak dan menyebut acara gratis (p29),0.0
+ch011,ch011-S20,kobart_adegan_ft,5,"김인섭은 양아치라 하지 않았냐고 묻고, 지수원은 친구로 생각도 안 할 것 같다고 답한다.",Sebagian salah,Tokoh tertukar,'tidak akan menganggap teman sungguhan' ucapan Inseop (p27),0.5
+ch011,ch011-S21,kobart_adegan_ft,9,"설효림은 박선우에게 박선우의 사진을 빌려주고, 친구들에게 용돈을 주며 라떼월드에 가자고 한다.",Salah,Kejadian dikarang,Park Seonu hanya komentator minihompy; Hyorim minta uang saku ke kakaknya (p47-48),0.0
+ch011,ch011-S22,kobart_adegan_ft,1,"지수원(속마음)은 지금 초조한 상태로, 좋아하는 반찬인 돈까스를 한 입이라도 뻣길까 봐 그런 게 아니라고 말한다.",Benar,,pikiran Suwon p1-2,1.0
+ch011,ch011-S23,kobart,1,지수원은 설효림이랑 점심이라니 넌 뭐 입고 갈거냐는 설효림의 질문에 고개를 돌릴 수조차 없다.,Sebagian salah,Hubungan/alasan salah,"Hyorim bertanya 'kamu pakai apa' ke Rina (p9), bukan ke Suwon",0.5
+ch011,ch011-S24,kobart_adegan_ft,8,양진수는 김유라 퍼가요를 부른다.,Salah,Kejadian dikarang,"'Kim Yura퍼가요' komentar minihompy, bukan Jinsu bernyanyi",0.0
+ch011,ch011-S25,kobart_adegan_dasar,11,내레이션: 일촌공개 설효림:오빠가 용돈 좀 줘요.,Benar,Salinan dialog,p46-48,1.0
+ch011,ch011-S26,kobart_adegan_ft,7,이리나는 박동과 김진경에게 감동받아 춤을 춘다.,Salah,Kejadian dikarang,tidak ada adegan menari,0.0
+ch011,ch011-S27,kobart,5,설효림이 라떼월드에 가기로 했다.,Benar,,p48,1.0
+ch011,ch011-S28,kobart_adegan_ft,3,이리나는 양진수에게 미술이 자기 멋대로 골랐다고 말한다.,Sebagian salah,Tokoh tertukar,Rina bicara ke semua (p19); Jinsu lalu memanggilnya,0.5
+ch011,ch011-S29,kobart_adegan_dasar,9,스크랩:45,Tak bermakna,,potongan angka,0.0
+ch013,ch013-S01,kobart_ft,3,"양진수와 이준현이 고백을 못 하고 있던 이유는 설효림의 오빠가 무서워서가 아니라 그냥 용기가 없어서였으며, 지수원은 2002년 월드컵 이후 라떼월드 입구가 보이지 않는다는 것을 알게 된다.",Sebagian salah,Tokoh tertukar,"alasan tak berani menembak hanya soal Jinsu (p28-29), bukan Junhyeon; bagian Piala Dunia kacau",0.5
+ch013,ch013-S02,kobart_adegan_ft,7,"이준현은 놀이기구가 많이 올 것 같다고 말하고, 지수원은 용인의 에바랜드와 라떼월드를 떠올린다.",Sebagian salah,Lainnya,"Junhyeon bilang orang akan banyak (p33), bukan wahana; lamunan Suwon benar (p37)",0.5
+ch013,ch013-S03,kobart_adegan_ft,10,이준현은 오인호에게 환상만 있고 입장할 수 없다며 오인호와 말린다.,Sebagian salah,Hubungan/alasan salah,keluhan Junhyeon benar (p53); bukan kepada Ono dan tidak ada yang melerai,0.5
+ch013,ch013-S04,kobart_adegan_ft,3,이리나는 서울 가는 버스에서 설마 다들 라떼월드 가는 건 아니겠냐고 묻는다.,Benar,,p9,1.0
+ch013,ch013-S05,kobart,1,"이리나는 너네 번지드롬 탈거지? 양진수: 애도 아니고, 애 맞잖아. 고 1이 무슨 얘야, 니는 애 같다. 양진수는 야리 하나 떼고 온다. 설효림: 안 막아줘도 되는데? 이리나: 서울 가는 버스 원래 이렇게 사람이 많아?",Sebagian salah,Tokoh tertukar,salinan benar kecuali 'memang anak-anak kok' ucapan Rina (p4),0.5
+ch013,ch013-S06,kobart_adegan_ft,11,"양진수는 설효림에게 자기 야마 돌은 걸 왜 나한테 난리냐고 하고, 이리나는 데이트나 할 거냐고 한다.",Sebagian salah,Hubungan/alasan salah,"ucapan Jinsu benar (p59); Rina menyesal 'harusnya kencan saja' (p60), bukan bertanya",0.5
+ch013,ch013-S07,kobart_adegan_dasar,6,지수원은 어린이날도 이 정도는 아니며 키가 작아서 앞이 보이지도 않는다고 했다.,Benar,,pikiran Suwon p41-42,1.0
+ch013,ch013-S08,kobart_adegan_ft,4,양진수는 중학교에 다닐 때부터 설효림을 좋아해 왔다.,Benar,,narasi p17,1.0
+ch013,ch013-S09,kobart_adegan_ft,5,설효림은 양진수에게 짝사랑의 경쟁자조차 될 수 없었을 것이라며 장난친다.,Salah,Tokoh tertukar,"'tak bisa jadi saingan' narasi Suwon tentang dirinya (p22-23), bukan ucapan Hyorim",0.0
+ch013,ch013-S10,kobart_adegan_dasar,4,지수원: 어차피 녀석에게 나는 설효리이다.,Tak bermakna,,kalimat rusak,0.0
+ch013,ch013-S11,kobart_adegan_ft,2,양진수는 이리나에게 야리 하나 떼고 온다.,Benar,,Jinsu pamit merokok (p5),1.0
+ch013,ch013-S12,kobart_adegan_ft,6,양진수가 설효림에게 고백을 못 하고 있던 이유는 설효림의 오빠가 무서워서가 아니라 용기가 없어서였다고 말한다.,Benar,,narasi p28-29,1.0
+ch013,ch013-S13,kobart,2,내레이션: 양진수는 설효림을 좋아하고 있었다.,Benar,Salinan dialog,narasi p17,1.0
+ch013,ch013-S14,kobart_adegan_dasar,8,설효림이 실내에서 침을 뱉어 짜증이 난다고 하자 양진수는 망했다고 했다.,Sebagian salah,Tokoh tertukar,'tamat' ucapan Rina (p60); Jinsu membalas 'kenapa marah ke aku' (p59),0.5
+ch013,ch013-S15,kobart_adegan_dasar,2,내레이션: 양진수는 설효림을 좋아하고 있었다.,Benar,Salinan dialog,narasi p17,1.0
+ch013,ch013-S16,kobart_adegan_ft,9,오인호는 입장도 알 수 없다며 라떼월드 입구를 모른다고 한다.,Benar,,Ono p44-45,1.0
+ch013,ch013-S17,kobart_adegan_dasar,3,설효림에게 장난칠 거리가 생겨서 내레이션: 신났던게 아닐까.,Benar,Salinan dialog,narasi p21,1.0
+ch013,ch013-S18,kobart,3,지수원은 놀이기구를 별로 못 타는 거 아냐며 이벤트 준비할 때 다놀 수 있게 대비 해놨다고 했다.,Sebagian salah,Tokoh tertukar,kekhawatiran tak bisa naik wahana ucapan Junhyeon (p33); jawaban Suwon benar,0.5
+ch013,ch013-S19,kobart_adegan_ft,1,이리나는 학교 갈 때보다 일찍 왔다며 번지드롬을 타겠다고 한다.,Sebagian salah,Hubungan/alasan salah,Rina justru bilang tidak berani naik Bungee Drop (p2),0.5
+ch013,ch013-S20,kobart_adegan_dasar,5,지수원은 용인의 에바랜드와 라떼월드가 놀이 공원계의 쌍벽이라고 말했다.,Benar,,pikiran Suwon p37,1.0
+ch013,ch013-S21,kobart_adegan_dasar,1,이리나는 학교 갈 때보다 일찍 인났다며 너네 번지드롬 탈거지?,Benar,Salinan dialog,Rina p1,1.0
+ch013,ch013-S22,kobart_ft,1,"이리나는 김진경에게 양진수가 번지드롬을 타지 않으면 심장마비에 걸릴 것 같다고 말하고, 양진수는 고1이 맞다며 야리 하나 떼고 온다.",Sebagian salah,Hubungan/alasan salah,Rina takut serangan jantung kalau DIA yang naik (p2); Jinsu pamit merokok benar,0.5
+ch013,ch013-S23,kobart,4,지수원은 주최 측의 수용인원 계산 미스로 인원이 다 들어올 수 없었다고 말했다.,Benar,,narasi Suwon p46-47,1.0
+ch013,ch013-S24,kobart_adegan_dasar,7,환상의 무료입장은 환상만 있고 입장이 없는데 무슨!,Benar,Salinan dialog,Junhyeon p53,1.0
+ch013,ch013-S25,kobart_adegan_ft,8,키가 작아서 앞이 보이지 않는 지수원에게 이준현은 옆으로 잠깐 빠져 있으라고 한다.,Benar,,p42-43,1.0
+ch013,ch013-S26,kobart_ft,2,설효림에게 장난칠 거리가 생겨 짝사랑의 경쟁자조차 될 수 없었을 테니 장난치지 말라고 말한다.,Salah,Kejadian dikarang,tidak ada larangan bercanda,0.0
+ch015,ch015-S01,kobart_adegan_dasar,1,설효림의 오빠 설민수는 용인에서 모르는 사람이 없었다고 말했다.,Benar,,narasi p2,1.0
+ch015,ch015-S02,kobart_ft,1,"설효림의 오빠 설민수는 설효림을 좋아하지 않지만, 설효림은 오빠를 좋아하지 않는다.",Sebagian salah,Hubungan/alasan salah,narasi hanya bilang Hyorim tidak suka kakaknya (p7),0.5
+ch015,ch015-S03,kobart_adegan_dasar,5,입장할 때 힘들 수도 있으니 줄 좀 서달라고 하자 입장불가라고 했다.,Benar,,"petugas minta antre, kerumunan mendengar 'tidak bisa masuk' (p39-41)",1.0
+ch015,ch015-S04,kobart,4,설효림에게 양진수는 왜 새치기를 하냐며 일부러 밀었다.,Salah,Tokoh tertukar,yang sengaja mendorong Hyorim berandalan Gusang (p50-62); 'kenapa menyerobot' ucapan Suwon,0.0
+ch015,ch015-S05,kobart,3,양진수는 양진수에게 미쳤냐며 애들 불러서 동네에서 놀자고 했다.,Sebagian salah,Tokoh tertukar,'gila ya' Jinsu ke Jingyeong (p31); 'main di kampung' usul Rina,0.5
+ch015,ch015-S06,kobart_adegan_ft,1,설효림의 오빠 설민수는 설민수에게 남의 동네까지 와서 쳐야 한다며 꾸짖는다.,Sebagian salah,Tokoh tertukar,"Minsu memarahi anak SMA Gusang (p3-4), bukan dirinya",0.5
+ch015,ch015-S07,kobart_ft,2,"설효림이 양진수에게 한성깔을 하는 미친 짓을 하자 이준현은 괜히 뻘쭘해하고, 지수원은 맞짱 떴으면 도망갔을 거라며 맞짱을 뜨려 한다.",Salah,Tokoh tertukar,kalimat rangkaian kacau,0.0
+ch015,ch015-S08,kobart,2,"설효림: ᄌᄂ 싫어서 못 참겠어. 양진수: 어, 방금 우리 때문에 찔렸지? 지수원: 같이 휘말리게 했네. 지수원: 무섭구나, 서울에도 저런 양아치 ᄉᄁ들이 있구나. 이준현: 안 그러냐 오노? 내레이션: 괜히 뻘쭘해서 말 거는 중",Sebagian salah,Tokoh tertukar,salinan sebagian benar; 'Seoul juga ada berandalan' ucapan Junhyeon (p23),0.5
+ch015,ch015-S09,kobart_adegan_ft,4,이리나는 양진수의 집을 찾으러 가겠다고 한다.,Salah,Kejadian dikarang,tidak ada,0.0
+ch015,ch015-S10,kobart_adegan_dasar,2,설민수: 쪽팔리지도 않냐며 앞으로 돌아다니다가 걸리면 된다고 했다.,Benar,Salinan dialog,Minsu p4,1.0
+ch015,ch015-S11,kobart_ft,3,"양진수는 친구의 멱살에 맞은 지수원이 맞짱 뜨면 도망가겠다고 하지만, 지수원은 입장할 때 힘들 수도 있으니 줄 좀 서 달라고 부탁한다.",Salah,Tokoh tertukar,campuran ucapan petugas dan Jinsu,0.0
+ch015,ch015-S12,kobart_adegan_ft,5,입장 시간이 다가오자 양진수는 양진수에게 새치기를 시도한다.,Salah,Kejadian dikarang,tidak ada,0.0
+ch015,ch015-S13,kobart_adegan_ft,3,"이준현이 양진수에게 맞짱 떴으면 도망갔겠냐고 묻자, 양진수는 양진수가 개겼다고 맞선다.",Salah,Tokoh tertukar,terbalik: Jinsu yang bertanya ke Junhyeon dan memuji Suwon berani melawan (p24-28),0.0
+ch015,ch015-S14,kobart_ft,4,"입장 시간이 다가오자, 김진경은 사람들이 밀려 오는데도 엄청 밀고 있다고 느낀다.",Benar,,Jingyeong p45,1.0
+ch015,ch015-S15,kobart_adegan_ft,2,"설효림은 오빠를 좋아하지 않지만, 친구들은 설효림을 한성깔로 찔렀다고 말한다.",Sebagian salah,Lainnya,narasi sifat galak dirangkai jadi ucapan teman,0.5
+ch015,ch015-S16,kobart,1,설효림은 오빠를 좋아하지 않았지만 설민수와 설효림 둘은 닮은게 하나 있었다.,Benar,,narasi p7,1.0
+ch015,ch015-S17,kobart_adegan_ft,6,설효림은 설효림에게 설효림을 밀지 말라고 경고한다.,Tak bermakna,,'Hyorim memperingatkan Hyorim',0.0
+ch015,ch015-S18,kobart_adegan_dasar,4,지수원은 준현이 ᄉ ᄁ 때문에 이렇게 된건데 도와주지도 않고 도와주지 않았다며 양아치 ᄉᄁ 때문에 도망갔다고 했다.,Sebagian salah,Hubungan/alasan salah,pikiran Suwon soal Junhyeon benar (p25); tidak ada yang kabur,0.5
+ch015,ch015-S19,kobart_adegan_dasar,6,"설효림, 지수원, 지수원은 서로 밀지 말자고 했다.",Salah,Kejadian dikarang,tidak ada,0.0
+ch015,ch015-S20,kobart_adegan_dasar,3,설효림은 오빠를 좋아하지 않았지만 둘은 닮은게 하나 있었다.,Benar,,narasi p7,1.0

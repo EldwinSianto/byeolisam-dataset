@@ -3,7 +3,9 @@ matplotlib
 kiwipiepy
 jupyterlab
 scikit-learn
+scipy
 torch
 transformers
 sentence-transformers
 huggingface_hub
+openpyxl
