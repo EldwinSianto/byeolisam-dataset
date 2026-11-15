@@ -23,6 +23,8 @@ Dibuat untuk proyek kuliah text mining & profil karakter.
 | `adegan.py` | Memecah chapter menjadi unit adegan (rata-rata 5,4 per chapter, ≤ ±700 token) untuk ringkasan per adegan |
 | `cek_atribusi.py` | Penyaring kalimat abstraktif: buang potongan rusak dan kalimat yang pelakunya tertukar (dipakai `kobart_unit_cek`) |
 | `latih_adegan.py`, `acuan/adegan_latih.csv` | Percobaan fine-tune KoBART per adegan: 163 unit acuan dari 31 chapter latih (ditulis Claude, dengan nomor balon bukti) |
+| `penting.py` → `acuan/*penting*.csv` | Label "penting" dari acuan: tiap anak kalimat acuan diselaraskan ke unit adegan dan ke balon buktinya (77 chapter latih saja) |
+| `pemilih.py` | Percobaan pemilih balon penting (KR-SBERT + regresi logistik, validasi silang per chapter); belum dipakai karena menurunkan cakupan |
 | `arc.csv` | Batas arc musim 1 (dari namu.wiki 별이삼샵/회차) |
 | `analisis.ipynb` | Notebook awal: kemunculan tokoh, bicara vs. berpikir, gaya bicara, kata khas, siapa bicara dengan siapa, pencarian teks, `lihat()` untuk menampilkan gambar |
 
@@ -127,6 +129,28 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
      `kobart_unit_cek` > `kobart` di 19/26 chapter (Wilcoxon p = 0,007). Kalimat benar per chapter: 2,7 (`kobart` 1,2).
      Kalimat benar yang ikut ditolak 9/80 (6 oleh saring "rusak" pada salinan dialog sangat pendek, 3 oleh atribusi).
      Metrik otomatis kembali terbalik: `sim_kal` `kobart_unit_cek` 0,081 < `kobart` 0,105 < `kobart_ft` 0,135.
+  4. *Ringkasan arc* `kobart_unit_cek` (`ringkasan/kobart_unit_cek/arc_*.md`): bukan lagi KoBART yang meringkas ulang
+     ringkasan chapter (hasilnya butir panjang yang kacau), melainkan ekstraktif: satu kalimat yang lolos cek per
+     chapter, dipilih menurut sentralitas TextRank di arc dikurangi penalti mutu (kalimat tersambung tanpa spasi, nama
+     berulang, salinan dialog, terlalu pendek/panjang), urut cerita. Arc 1: 16 kalimat, skor fakta ≈ 0,63, `rouge1`
+     0,217, `sim_acuan` 0,517. Dibandingkan acuan arc 1, tidak satu pun dari 6 peristiwa inti tertangkap utuh (3
+     sebagian; penolakan Hyorim, Suwon menjadi terkenal, dan cedera di Latte World hilang); 10 dari 16 kalimat membahas
+     detail di luar acuan. Bentuknya kerangka potongan dialog per chapter, belum cerita.
+  5. *Pemilih isi* (`penting.py`, `pemilih.py`): penyelarasan acuan → adegan cocok 80% dengan penyelarasan lewat
+     ringkasan per adegan (presisi 92%), balon bukti peringkat 1 tepat 18/19 pada sampel yang dibaca. Label tingkat
+     adegan kurang berguna (69% adegan "penting", hampir hanya mengikuti ukuran adegan), jadi pemilih bekerja per balon.
+     Batas atas (KoBART hanya diberi balon bukti dari acuan, 77 chapter latih): poin acuan tertangkap 23% → 32%, kalimat
+     relevan 23% → 43%. Pemilih terlatih (validasi silang, AUC 0,80, presisi 0,35 pada 6% balon teratas vs acak 0,10)
+     justru menurunkan cakupan menjadi 13–18% (kalah dari `kobart_unit` di 31–41 dari 77 chapter, p ≤ 0,016), meski
+     kalimat relevan naik sedikit (26–29%). Belum dipasang.
+  6. *Ketahanan terhadap label otomatis* (`ringkasan.py --data`, `evaluasi_manusia/uji_otomatis/`): 13 chapter set uji
+     yang punya prediksi pembicara model VLM 32B dari repo pipeline (akurasi pembicara 72%, jenis balon 97,5%).
+     `kobart_unit_cek` dijalankan dengan pembicara otomatis, dan dengan otomatis penuh (pembicara + jenis balon + teks
+     OCR mentah); 68 kalimat baru dinilai buta terhadap balon berlabel manual. Skor fakta: label manual 0,73 → pembicara
+     otomatis 0,49 → otomatis penuh 0,56; kalimat tokoh tertukar 23% → 54% / 48%; lebih buruk di 10/13 chapter
+     (p = 0,03 / 0,09). Penyebab utamanya label pembicara, dan cek atribusi ikut tidak berguna karena membandingkan
+     dengan label yang salah; teks OCR mentah hampir tidak berpengaruh. Untuk komik baru, label pembicara perlu dicek
+     manusia sebelum diringkas.
 
 GPU NVIDIA: pasang torch versi CUDA dulu, mis. `pip install torch --index-url https://download.pytorch.org/whl/cu128`.
 

@@ -1,0 +1,69 @@
+id,penilaian,jenis,catatan
+ch020-B01,Benar,,Suwon p57
+ch020-B02,Benar,Salinan dialog,Inseop p67
+ch020-B03,Sebagian salah,Tokoh tertukar,"'lapor ke kamu?' Jinsu benar (p24); 'karena takut' tuduhan Park Dong (p24)"
+ch030-B01,Sebagian salah,Hubungan/alasan salah,pikiran Jinsu (p61) bukan ucapan kepada Hyorim
+ch030-B02,Benar,Salinan dialog,pikiran Jinsu p61
+ch030-B03,Benar,Salinan dialog,Hyorim p59
+ch030-B04,Benar,Salinan dialog,Yongjin p25
+ch030-B05,Benar,Salinan dialog,Cheolgyu p63
+ch030-B06,Salah,Tokoh tertukar,ucapan wali kelas dan siswa (p2-3) bukan Park Dong
+ch030-B07,Sebagian salah,Tokoh tertukar,"'tidak datang' jawaban Park Dong (p26); sisanya Yongjin/Rina benar"
+ch030-B08,Sebagian salah,Tokoh tertukar,'tidak datang' jawaban Park Dong (p26)
+ch040-B01,Sebagian salah,Tokoh tertukar,"Uri yang bertanya ke Huijun (p58-60); 'bikin khawatir' memang Uri (p61)"
+ch040-B02,Salah,Tokoh tertukar,'berkat alkohol' pikiran Suwon (p6)
+ch040-B03,Sebagian salah,Tokoh tertukar,"teguran Huijun benar (p44); 'pesuruh Cheolgyu' ucapan Daegyu (p45)"
+ch040-B04,Salah,Tokoh tertukar,"kacamata merah ejekan Park Dong ke Jinsu (p22); 'melindungi' pikiran Jinsu tentang Park Dong (p19)"
+ch040-B05,Sebagian salah,Tokoh tertukar,"Uri yang bertanya ke Huijun; jawaban 'bikin khawatir' Uri benar (p61)"
+ch050-B01,Sebagian salah,Tokoh tertukar,"Cheolgyu tak bisa dihubungi pikiran Jinsu benar (p24); benci kodari ucapan Yongjin (p26)"
+ch050-B02,Salah,Tokoh tertukar,ucapan murid tak dikenal dan Jiseong (p57) bukan Park Dong
+ch050-B03,Sebagian salah,Lainnya,"pikiran Jinsu menyesali pengakuannya (p39), bukan bertanya ke siapa pun"
+ch050-B04,Sebagian salah,Lainnya,"narasi pikiran Suwon (p73-77) dirangkai rusak; inti 'yang merebut tempatnya adalah aku' hilang"
+ch050-B05,Salah,Hubungan/alasan salah,Suwon bertanya ke Park Dong soal menu (p12); kalimat tidak sesuai
+ch050-B06,Benar,Salinan dialog,Rina p32
+ch050-B07,Sebagian salah,Hubungan/alasan salah,"Jinsu bilang orang tuanya menyuruh keluar sekolah (p4), bukan menyuruh"
+ch050-B08,Sebagian salah,Tokoh tertukar,"pertanyaan Suwon benar (p12); 'kenapa masuk sekolah' pikiran Jiseong (p13)"
+ch050-B09,Sebagian salah,Tokoh tertukar,"'pura-pura tak kenal' ucapan Rina (p37); penyesalan pikiran Jinsu (p39)"
+ch050-B10,Salah,Tokoh tertukar,ucapan murid tak dikenal dan Jiseong (p57) bukan Park Dong
+ch050-B11,Salah,Hubungan/alasan salah,"yang merebut tempat Jinsu adalah Suwon (p77), bukan Jinsu"
+ch050-B12,Tak bermakna,,kalimat rusak
+ch080-B01,Salah,Tokoh tertukar,kedua bagian pikiran Park Dong (p4-5)
+ch080-B02,Salah,Tokoh tertukar,nasihat orang dewasa tak bernama (p23) bukan Suwon
+ch130-B01,Benar,,Rina p22-23
+ch130-B02,Benar,,Suji p4-5
+ch135-B01,Salah,Tokoh tertukar,ucapan teman Suji (p15) bukan Hyorim dan Suji
+ch150-B01,Sebagian salah,Tokoh tertukar,"permintaan Hyorim benar (p51); 'bagaimana pakai ini' ucapan Hyorim (p53-54)"
+ch150-B02,Salah,Tokoh tertukar,"Hyorim yang minta dibawakan; 'Jiwon' bukan tokoh"
+ch150-B03,Salah,Tokoh tertukar,teman Junhyeon (p58-59) bukan Suwon
+ch150-B04,Salah,Tokoh tertukar,ucapan Park Dong dan Inseop (p16-17)
+ch150-B05,Sebagian salah,Nama tidak dikenal,isi benar (p5-6) tetapi pembicara 'Kim-ssi' tidak dikenal
+ch150-B06,Salah,Tokoh tertukar,"Junhyeon yang disita HP-nya (p36); 'datang lain kali' ucapan Suwon (p39)"
+ch150-B07,Salah,Tokoh tertukar,teman Junhyeon (p59-60) bukan Suwon
+ch150-B08,Sebagian salah,Hubungan/alasan salah,dua murid berbeda pendapat (p64-65) digabung jadi satu
+ch150-B09,Sebagian salah,Nama tidak dikenal,isi benar (p4) tetapi 'Kim-ssi' tidak dikenal
+ch150-B10,Salah,Tokoh tertukar,teman Junhyeon (p60) bukan Park Dong
+ch160-B01,Benar,Salinan dialog,pikiran Suwon p71
+ch160-B02,Salah,Tokoh tertukar,murid tak dikenal (p1) bukan Rina
+ch160-B03,Salah,Tokoh tertukar,pasangan teman sekelas (p43-44) bukan Hyorim
+ch160-B04,Salah,Tokoh tertukar,"Inseop bertanya dan murid lain menjawab (p24-25); lirik dari Mijin (p26)"
+ch160-B05,Salah,Tokoh tertukar,pasangan teman sekelas (p43-44) bukan Hyorim
+ch160-B06,Benar,Salinan dialog,pikiran Suwon p71-73
+ch170-B01,Salah,Tokoh tertukar,nasihat ibu Minsu (p29) bukan Minsu
+ch185-B01,Benar,Salinan dialog,pemilik warung p70
+ch185-B02,Sebagian salah,Tokoh tertukar,"Park Dong yang mengeluh ke Rina (p5); jawaban Rina benar (p6)"
+ch185-B03,Sebagian salah,Nama tidak dikenal,"pikiran Jingyeong (p59); 'Kim-ssi'"
+ch185-B04,Salah,Tokoh tertukar,keluhan Park Dong (p5)
+ch195-B01,Salah,Tokoh tertukar,ucapan Ma Hangyeol (p15-16) bukan Suwon
+ch195-B02,Benar,Salinan dialog,Ansihu p53
+ch195-B03,Salah,Tokoh tertukar,ucapan Ma Hangyeol (p15-16) bukan Suwon
+ch210-B01,Salah,Tokoh tertukar,"'masa sekolah merah jambu' Jingyeong (p25); 'belum tertarik' Mijin (p25)"
+ch210-B02,Salah,Tokoh tertukar,pikiran Han Seongok (p70)
+ch210-B03,Benar,Salinan dialog,Park Dong p77
+ch210-B04,Salah,Tokoh tertukar,pikiran Han Seongok (p70)
+ch210-B05,Sebagian salah,Tokoh tertukar,"yang memanggil murid lain (p60), bukan Han Seongok; jawaban Park Dong benar"
+ch210-B06,Salah,Tokoh tertukar,Rina yang menegur Park Dong (p5)
+ch210-B07,Sebagian salah,Hubungan/alasan salah,Hyorim bilang harus diet kepada Suwon (p41)
+ch210-B08,Sebagian salah,Tokoh tertukar,hanya Rina yang 'berfotosintesis' (p40)
+ch210-B09,Salah,Tokoh tertukar,pikiran Rina (p43)
+ch210-B10,Sebagian salah,Tokoh tertukar,"'dia suka kamu' ucapan Sena (p24); sisanya Mijin benar"
+ch210-B11,Benar,Salinan dialog,pikiran Rina p47

@@ -71,6 +71,7 @@ ap.add_argument("--kobart", default="EbanLee/kobart-summary-v3", help="KoBART ri
 ap.add_argument("--kobart_ft", default="model/kobart_ft", help="folder KoBART hasil latih_kobart.py (metode kobart_ft)")
 ap.add_argument("--max_in", type=int, default=400, help="panjang maksimum satu potongan input KoBART (token)")
 ap.add_argument("--out", default="ringkasan")
+ap.add_argument("--data", default="data/dialog.csv", help="tabel balon (mis. versi berlabel otomatis untuk uji ketahanan)")
 ap.add_argument("--jeda", type=float, default=2.5, help="jarak vertikal (%% tinggi chapter) yang dianggap ganti adegan")
 ap.add_argument("--min_adegan", type=int, default=3, help="adegan lebih kecil dari ini digabung ke adegan sebelumnya")
 ap.add_argument("--w", type=int, default=3, help="ukuran jendela balon untuk mmr_adegan")
@@ -128,7 +129,7 @@ def uji_statistik(M):
 if a.statistik:
     uji_statistik(pd.read_csv(OUT / "metrik.csv", encoding="utf-8-sig"))
     raise SystemExit
-df = pd.read_csv("data/dialog.csv", encoding="utf-8-sig").sort_values("urutan").reset_index(drop=True)
+df = pd.read_csv(a.data, encoding="utf-8-sig").sort_values("urutan").reset_index(drop=True)
 df["teks"] = df.teks.astype(str).str.replace("\n", " ")
 df["gi"] = df.index
 tokoh = pd.read_csv("data/tokoh.csv", encoding="utf-8-sig")
@@ -457,6 +458,24 @@ def banding_acuan(teks, kunci):
     return out
 
 
+def mutu_kalimat(s):
+    """penalti mutu kalimat abstraktif untuk ringkasan arc (0 = baik, makin negatif makin buruk)."""
+    p = 0.0
+    if re.search(r"[가-힣][.?!]\S", s):  # beberapa kalimat tersambung tanpa spasi
+        p -= 0.5
+    nama = re.findall(r"[가-힣]{3}(?=은|는|이|가|,|:|\()", s)
+    if len(nama) != len(set(nama)) or len(nama) >= 4:  # nama berulang / daftar nama
+        p -= 0.5
+    if re.match(r"^[가-힣 ]{2,6}(\(속마음\))?\s?:", s):  # salinan dialog "Nama: ..."
+        p -= 0.3
+    h = len(re.findall(r"[가-힣]", s))
+    if h < 12:
+        p -= 0.3
+    elif h > 90:
+        p -= 0.2
+    return p
+
+
 def baca_md(p):
     """butir ringkasan dari berkas .md yang ditulis skrip ini (kebalikan dari baris() / '- kalimat')."""
     out = []
@@ -555,7 +574,19 @@ for metode in metodes:
                 hasil.append({"tingkat": "arc", "nama": ar["arc"], "metode": metode, "k": len(teks),
                               **metrik(semua, teks, f"{ar['arc']} ({ar['dari']}-{ar['sampai']})")})
             continue
-        if metode.startswith("kobart"):
+        if metode == "kobart_unit_cek":
+            # tingkat 2 tanpa menulis ulang: SATU kalimat per chapter dari kalimat yang sudah lolos cek, yaitu yang
+            # paling sentral di arc (TextRank atas kemiripan embedding) dikurangi penalti mutu, urut sesuai cerita
+            kal = [(c, s) for c in cs for s in per_ch[c] if not s.startswith("(tidak ada")]
+            E = embed(a.emb_eval, [s for _, s in kal]); S = E @ E.T
+            tr = textrank(S); rel = (tr - tr.min()) / (np.ptp(tr) or 1)
+            mutu = np.array([mutu_kalimat(s) for _, s in kal])
+            skor = rel + mutu
+            pil = sorted(max((i for i in range(len(kal)) if kal[i][0] == c), key=lambda i: skor[i])
+                         for c in cs if any(k[0] == c for k in kal))
+            teks = [kal[i][1] for i in pil]
+            isi = "\n".join(f"- [{kal[i][0]}] {kal[i][1]}" for i in pil)
+        elif metode.startswith("kobart"):
             # tingkat 2: ringkasan chapter digabung, dipotong lagi, diringkas lagi
             pot = potong([f"[{c}] " + " ".join(per_ch[c]) for c in cs])
             teks = kobart(pot)
