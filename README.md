@@ -24,7 +24,7 @@ Dibuat untuk proyek kuliah text mining & profil karakter.
 | `cek_atribusi.py` | Penyaring kalimat abstraktif: buang potongan rusak dan kalimat yang pelakunya tertukar (dipakai `kobart_unit_cek`) |
 | `latih_adegan.py`, `acuan/adegan_latih.csv` | Percobaan fine-tune KoBART per adegan: 163 unit acuan dari 31 chapter latih (ditulis Claude, dengan nomor balon bukti) |
 | `penting.py` → `acuan/*penting*.csv` | Label "penting" dari acuan: tiap anak kalimat acuan diselaraskan ke unit adegan dan ke balon buktinya (77 chapter latih saja) |
-| `pemilih.py` | Percobaan pemilih balon penting (KR-SBERT + regresi logistik, validasi silang per chapter); belum dipakai karena menurunkan cakupan |
+| `pemilih.py` | Pemilih balon penting (KR-SBERT + regresi logistik, validasi silang per chapter; model di `model/pemilih/`, tidak di-commit): dipakai untuk memilih kalimat ringkasan arc `kobart_unit_cek`, tidak untuk membuang balon |
 | `arc.csv` | Batas arc musim 1 (dari namu.wiki 별이삼샵/회차) |
 | `analisis.ipynb` | Notebook awal: kemunculan tokoh, bicara vs. berpikir, gaya bicara, kata khas, siapa bicara dengan siapa, pencarian teks, `lihat()` untuk menampilkan gambar |
 
@@ -131,18 +131,24 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
      Metrik otomatis kembali terbalik: `sim_kal` `kobart_unit_cek` 0,081 < `kobart` 0,105 < `kobart_ft` 0,135.
   4. *Ringkasan arc* `kobart_unit_cek` (`ringkasan/kobart_unit_cek/arc_*.md`): bukan lagi KoBART yang meringkas ulang
      ringkasan chapter (hasilnya butir panjang yang kacau), melainkan ekstraktif: satu kalimat yang lolos cek per
-     chapter, dipilih menurut sentralitas TextRank di arc dikurangi penalti mutu (kalimat tersambung tanpa spasi, nama
-     berulang, salinan dialog, terlalu pendek/panjang), urut cerita. Arc 1: 16 kalimat, skor fakta ≈ 0,63, `rouge1`
-     0,217, `sim_acuan` 0,517. Dibandingkan acuan arc 1, tidak satu pun dari 6 peristiwa inti tertangkap utuh (3
-     sebagian; penolakan Hyorim, Suwon menjadi terkenal, dan cedera di Latte World hilang); 10 dari 16 kalimat membahas
-     detail di luar acuan. Bentuknya kerangka potongan dialog per chapter, belum cerita.
+     chapter, urut cerita. Versi pertama memilih menurut sentralitas TextRank di arc dikurangi penalti mutu (kalimat
+     tersambung tanpa spasi, nama berulang, salinan dialog, terlalu pendek/panjang): arc 1 skor fakta ≈ 0,63, `rouge1`
+     0,217, `sim_acuan` 0,517; tidak satu pun dari 6 peristiwa inti tertangkap utuh (3 sebagian; penolakan Hyorim,
+     Suwon menjadi terkenal, dan cedera di Latte World hilang), 10 dari 16 kalimat membahas detail di luar acuan.
+     **Versi terpasang** memakai skor pemilih balon (butir 5) sebagai pengganti TextRank: skor kalimat = rata-rata
+     berbobot peluang pemilih pada 3 balon yang paling mirip isinya (chapter latih pemilih memakai prediksi out-of-fold,
+     chapter lain model final). Arc 1: skor fakta 0,80 (dari 0,63; 15 kalimat dinilai), `rouge1` 0,306 (dari 0,217),
+     `sim_acuan` 0,536, peristiwa inti tetap 0 dari 6 utuh. Pemilih lebih memilih kalimat dari narasi/pikiran ("Suwon pendek dan pemalu") yang jarang salah pelaku,
+     tetapi kalimat tentang peristiwa intinya memang hampir tidak ada di kandidat. Versi ini dipilih dari 5 varian yang
+     dicoba di arc 1 yang sama (satu-satunya arc beracuan), jadi angkanya mungkin sedikit terlalu optimis.
   5. *Pemilih isi* (`penting.py`, `pemilih.py`): penyelarasan acuan → adegan cocok 80% dengan penyelarasan lewat
      ringkasan per adegan (presisi 92%), balon bukti peringkat 1 tepat 18/19 pada sampel yang dibaca. Label tingkat
      adegan kurang berguna (69% adegan "penting", hampir hanya mengikuti ukuran adegan), jadi pemilih bekerja per balon.
      Batas atas (KoBART hanya diberi balon bukti dari acuan, 77 chapter latih): poin acuan tertangkap 23% → 32%, kalimat
      relevan 23% → 43%. Pemilih terlatih (validasi silang, AUC 0,80, presisi 0,35 pada 6% balon teratas vs acak 0,10)
      justru menurunkan cakupan menjadi 13–18% (kalah dari `kobart_unit` di 31–41 dari 77 chapter, p ≤ 0,016), meski
-     kalimat relevan naik sedikit (26–29%). Belum dipasang.
+     kalimat relevan naik sedikit (26–29%). Karena itu pemilih tidak dipakai untuk membuang balon, hanya untuk
+     mengurutkan kalimat ringkasan arc (butir 4).
   6. *Ketahanan terhadap label otomatis* (`ringkasan.py --data`, `evaluasi_manusia/uji_otomatis/`): 13 chapter set uji
      yang punya prediksi pembicara model VLM 32B dari repo pipeline (akurasi pembicara 72%, jenis balon 97,5%).
      `kobart_unit_cek` dijalankan dengan pembicara otomatis, dan dengan otomatis penuh (pembicara + jenis balon + teks

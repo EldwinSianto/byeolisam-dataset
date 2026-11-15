@@ -20,6 +20,10 @@ Metode abstraktif (menulis kalimat baru):
 Input padat (padat.py: baris "Nama: teks" satu chapter, dipadatkan TextRank sampai <= 1000 token, satu ringkasan utuh):
   kobart_padat   KoBART dasar (--kobart) tanpa pelatihan tambahan, pada input padat
   kobart_ft      KoBART hasil fine-tune (--kobart_ft, latih_kobart.py: 61 acuan latih, validasi arc 1) pada input padat
+Per unit adegan (adegan.py):
+  kobart_unit      KoBART dasar meringkas tiap unit adegan (max 128 token keluaran)
+  kobart_unit_cek  kobart_unit + cek_atribusi.py (buang potongan rusak dan kalimat yang pelakunya tertukar); arc =
+                   satu kalimat per chapter dengan skor pemilih balon (pemilih.py, model/pemilih/) dikurangi penalti mutu
 Varian ekstraktif per adegan (ablasi; ketiga varian ini TIDAK lebih baik di set setel, jadi tidak dipakai di hasil utama):
   mmr_adegan  unit yang dipilih = jendela --w balon berurutan dalam satu adegan (bukan balon tunggal), dinilai seperti
               mmr_kw; unit yang tumpang tindih tidak boleh dipilih bersama; total balon = k seperti metode lain.
@@ -476,6 +480,37 @@ def mutu_kalimat(s):
     return p
 
 
+_PEMILIH = {}
+
+
+def skor_pemilih(c, kalimat, E):
+    """Skor 'penting' tiap kalimat ringkasan chapter c: rata-rata berbobot (softmax kemiripan / 0,05) peluang pemilih
+    pada 3 balon yang isinya paling mirip. Chapter latih pemilih memakai prediksi out-of-fold (model/pemilih/oof.csv),
+    jadi label chapter itu sendiri tidak ikut menilainya; chapter lain memakai model final (model/pemilih/pemilih.joblib)."""
+    if not len(kalimat):
+        return []
+    if not _PEMILIH:
+        from pemilih import Pemilih
+        oof = Path("model/pemilih/oof.csv")
+        _PEMILIH["oof"] = pd.read_csv(oof, encoding="utf-8-sig") if oof.exists() else pd.DataFrame(columns=["chapter"])
+        _PEMILIH["m"] = Pemilih(d_semua=df)
+    O = _PEMILIH["oof"]
+    if c in set(O.chapter):
+        B = O[O.chapter == c][["bubble_id", "p_logreg"]].rename(columns={"p_logreg": "p"})
+        B["teks"] = B.bubble_id.map(df.set_index("bubble_id").teks)
+    else:
+        B = _PEMILIH["m"].skor(df[df.chapter == c].sort_values("urutan"))
+    Eb = embed(a.emb_eval, B.teks.astype(str).tolist())
+    pv = B.p.values
+    out = []
+    for e in E:
+        sim = Eb @ e
+        o = np.argsort(-sim)[:3]
+        w = np.exp(sim[o] / 0.05); w /= w.sum()
+        out.append(float(w @ pv[o]))
+    return out
+
+
 def baca_md(p):
     """butir ringkasan dari berkas .md yang ditulis skrip ini (kebalikan dari baris() / '- kalimat')."""
     out = []
@@ -576,16 +611,19 @@ for metode in metodes:
             continue
         if metode == "kobart_unit_cek":
             # tingkat 2 tanpa menulis ulang: SATU kalimat per chapter dari kalimat yang sudah lolos cek, yaitu yang
-            # paling sentral di arc (TextRank atas kemiripan embedding) dikurangi penalti mutu, urut sesuai cerita
+            # skor pemilih balonnya (pemilih.py) tertinggi dikurangi penalti mutu, urut sesuai cerita.
+            # (Versi sebelumnya memakai sentralitas TextRank: skor fakta arc 1 0,63 -> 0,80 dengan pemilih.)
             kal = [(c, s) for c in cs for s in per_ch[c] if not s.startswith("(tidak ada")]
-            E = embed(a.emb_eval, [s for _, s in kal]); S = E @ E.T
-            tr = textrank(S); rel = (tr - tr.min()) / (np.ptp(tr) or 1)
+            E = embed(a.emb_eval, [s for _, s in kal])
+            p = np.array([v for c in cs for v in skor_pemilih(c, [s for cc, s in kal if cc == c],
+                                                                 E[[i for i, k in enumerate(kal) if k[0] == c]])])
+            rel = (p - p.min()) / (np.ptp(p) or 1)
             mutu = np.array([mutu_kalimat(s) for _, s in kal])
             skor = rel + mutu
             pil = sorted(max((i for i in range(len(kal)) if kal[i][0] == c), key=lambda i: skor[i])
                          for c in cs if any(k[0] == c for k in kal))
             teks = [kal[i][1] for i in pil]
-            isi = "\n".join(f"- [{kal[i][0]}] {kal[i][1]}" for i in pil)
+            isi = "\n".join(f"- [{kal[i][0]}] " + kal[i][1].replace("\n", " ") for i in pil)
         elif metode.startswith("kobart"):
             # tingkat 2: ringkasan chapter digabung, dipotong lagi, diringkas lagi
             pot = potong([f"[{c}] " + " ".join(per_ch[c]) for c in cs])
