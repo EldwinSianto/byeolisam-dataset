@@ -575,7 +575,8 @@ def baca_md(p):
         elif out and l.strip():
             out[-1] += "\n" + l  # teks balon yang memuat baris baru
     pola = re.compile(r"(?:\[ch\d{3}\] )?\*\*.+?\*\* \(\w+\): (.*?)\s+`\S+`\s*$", re.S)
-    return [m.group(1) if (m := pola.fullmatch(b)) else b for b in out]
+    # arc dari kalimat KoBART ditulis "- [chXXX] kalimat": label chapter bukan bagian ringkasan
+    return [m.group(1) if (m := pola.fullmatch(b)) else re.sub(r"^\[ch\d{3}\] ", "", b) for b in out]
 
 
 def baris(r, ch=False):

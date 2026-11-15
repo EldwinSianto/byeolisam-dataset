@@ -1,0 +1,79 @@
+﻿metode,chapter,kalimat,penilaian,jenis,skor
+textrank,ch017,지수원은 걔네가 잘 줄이는 곳 안다고 해서 강 우리랑 가자 했다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch018,김인섭은 내가 장난친거 생각하면 아직도 ᄌ같다고 했고지수원은 내가 감동받을 줄 알고 있었다고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+textrank,ch019,지수원은 실망으로 물들 것이 두려웠다.,Benar,,1.0
+textrank,ch020,오인호는 카난한이라며 사랑은 그마아아아 안다고 했다.,Sebagian salah,Lainnya,0.5
+textrank,ch021,설효림은 남자애들이 무서워해서 술 처먹거나 남자 만나면 뒤진다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch022,설효림에게 양진수는 어른스러운 나를 자랑이라고 떠들었다.,Sebagian salah,Lainnya,0.5
+textrank,ch023,양진수는 이번 주말에 고백해야 하는 이유가 뭐냐는 질문에 빡빡이 상태로 고백하면 성공 확률이 더 내려갈 것 같다고 답했다.,Benar,,1.0
+textrank,ch024,설효림에게 양진수는 고백이 코앞인데 일부러 피하는 느낌이 든다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch025,지수원은 고백까지 도와주기로 해놓고 잡생각은 버리자고 했다.,Benar,,1.0
+textrank,ch026,양진수는 부정타게 ᄉ ᄇ을 받아줄 수 밖에 없도록 만들어야 한다고 말했다.,Sebagian salah,Lainnya,0.5
+textrank,ch027,설효림(속마음)은 모두가 보는 앞에서 거절한다면 친구 사이로 돌아갈 수 없겠다며 친구와 멀어지는 건 더 싫다고 했다.,Benar,,1.0
+textrank,ch028,설민수는 내가 충분히 쫄았음을 몸으로 표현하고 내레이션: 동정심 유발&복종의 의미로 상대의 분노를 줄일 가능성이 크다.,Salah,Tokoh tertukar,0.0
+textrank,ch029,성희준은 남매가 ᄉᄇ 쌍으로 미쳐서 싸대기 날라올 때 살짝 흘려내서 아프진 않았다고 말했다.,Benar,,1.0
+textrank,ch030,설효림에게 양진수는 내가 뭘 그렇게 잘못한 거냐며 쪽이란 쪽은 다 당하고 있다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch031,"설효림과 대화를 나눈 날,지수원은 양진수가 계속 결석해 맘이 복잡한 것 같다고 말했다.",Benar,,1.0
+textrank,ch032,설효림이 애들 기분 좀 풀릴까지수원은 안 풀고 싶어 한다.,Salah,Hubungan/alasan salah,0.0
+textrank,ch033,지수원은 박동이 우리 일이라고 선을 긋듯이 얘기한 게 서운했다.,Benar,,1.0
+textrank,ch034,정철규가 성희준한테 맞았다고 하자 양진수는 맞짱이었다며 대등한 수준의 맞짱이었다고 했다.,Benar,,1.0
+textrank,ch035,김인섭은 친구한테 먼저 사과할 깡도 없는 자존심 뿐인 놈이라고 말했다.,Benar,,1.0
+textrank,ch036,양진수는 양진수에게 갑갑해 죽겠다고 말했다.,Sebagian salah,Lainnya,0.5
+textrank,ch037,지수원은 어떡하냐는 질문에 설효림이 알게 되면 어떡하지?,Benar,,1.0
+textrank,ch038,양진수는 니가 자꾸 만만한 애한테 ᄌᄅ이라고 하자 이 대규는 좀 심했다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch039,양진수는 쉽게 넘어오진 않더라고; 정철규: ᄏᄏ그럼 내가 한번 도전해볼까?,Benar,Salinan dialog,1.0
+textrank,ch040,조우리가 철규 오빠랑 싸운 건 아닌지 조우리의 물음에 성희준은 싸운 게 아니라며 사람 걱정되게 하기 때문이라고 답했다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch041,양진수는 철규가 이기더라도 구경만 했다며 해코지 안 당할 방법은 없는건가?,Sebagian salah,Hubungan/alasan salah,0.5
+textrank,ch042,지수원은 내가 조용히 있었으면 그지경까진 안 갔을 텐데 답답한 ᄉ꺄가 왜 니 편 들어주는 놈 아니냐고 했다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch043,정철규가 사기 위해서라도 알바를 하겠다고 하자 양진수는 야 담에 나도 한 번 빌려달라고 했다.,Benar,Salinan dialog,1.0
+textrank,ch044,양진수는 우리가 너한테 뭘 잘못했냐며 우리는 나름 너랑 의리 지킨다고 멀어졌다.,Salah,Tokoh tertukar,0.0
+textrank,ch045,정철규가 이겼다고 하자 양진수는 자빠졌다.,Salah,Tokoh tertukar,0.0
+textrank,ch046,정철규가 ᄉᄇᄉᄁ를 때리자 양진수는 철규를 그만하라고 했다.,Benar,,1.0
+textrank,ch047,강혁이 자퇴했으면 조용히 있을 것이지 이게 뭐 하는 거냐고 묻자 양진수는 ᄌ됐다며 지수원이 데려온 것인지 물었다.,Benar,,1.0
+textrank,ch048,임용진은 학교에서 지낸 시간이 있으니까 안 패는 거라는 양진수의 말에 알겠다고 했다.,Salah,Tokoh tertukar,0.0
+textrank,ch049,"설효림: 뭔 일인지 진짜 안 말할 거야, 박동: 야자 째서 맞았다니까, 이 새킨 야자는 멀쩡하다.",Benar,Salinan dialog,1.0
+textrank,ch050,"지수원은 양진 설마 집에 가냐며 배불러 죽겠네, 2탄 빨리 그려 ᄉ꺄~라고 했다.",Salah,Tokoh tertukar,0.0
+textrank,ch051,지수원은 양진수 주먹 한 번이 더 용기낸 거라며 괜찮다고 말했다.,Benar,,1.0
+textrank,ch052,지수원은 양진수가 자퇴하면 지도 쪽팔리니까 안나타날 것 같다고 했다.,Salah,Tokoh tertukar,0.0
+textrank,ch053,설효림은 애들이랑 놀러 간다고 말했다.,Benar,,1.0
+textrank,ch054,"설효림(속마음)은 고전 게임만 하는 타입으로 게임은 안 해, 게임~ 싸이 하고 있다.",Sebagian salah,Lainnya,0.5
+textrank,ch055,설효림(속마음)은 얼빵이는 내 스타일 아냐며 절절절대로의 스타일이라고 했다.,Sebagian salah,Lainnya,0.5
+pemilih,ch017,지수원은 걔네가 잘 줄이는 곳 안다고 해서 강 우리랑 가자 했다.,Sebagian salah,Tokoh tertukar,0.5
+pemilih,ch018,김인섭은 내가 장난친거 생각하면 아직도 ᄌ같다고 했고지수원은 내가 감동받을 줄 알고 있었다고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+pemilih,ch019,지수원은 실망으로 물들 것이 두려웠다.,Benar,,1.0
+pemilih,ch020,김인섭은 니 아가리에서 나는 술 냄새는 어떻게 설명할래?,Benar,Salinan dialog,1.0
+pemilih,ch021,지수원은 니가 모범생인 척할 거면 머리나 자르던가?,Benar,Salinan dialog,1.0
+pemilih,ch022,이리나는 양진수가 우리 셋 볼 때마다 가오 잡고 멋진척 하던 것을 알고 있다고 말했다.,Benar,,1.0
+pemilih,ch023,양진수는 이번 주말에 고백해야 하는 이유가 뭐냐는 질문에 빡빡이 상태로 고백하면 성공 확률이 더 내려갈 것 같다고 답했다.,Benar,,1.0
+pemilih,ch024,설효림에게 양진수는 고백이 코앞인데 일부러 피하는 느낌이 든다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+pemilih,ch025,지수원은 고백까지 도와주기로 해놓고 잡생각은 버리자고 했다.,Benar,,1.0
+pemilih,ch026,양진수는 설효랑 추억이 많으니 좋은 느낌을 줄 수 있을 것 같다고 했다.,Benar,,1.0
+pemilih,ch027,설효림(속마음)은 모두가 보는 앞에서 거절한다면 친구 사이로 돌아갈 수 없겠다며 친구와 멀어지는 건 더 싫다고 했다.,Benar,,1.0
+pemilih,ch028,설민수는 내가 충분히 쫄았음을 몸으로 표현하고 내레이션: 동정심 유발&복종의 의미로 상대의 분노를 줄일 가능성이 크다.,Salah,Tokoh tertukar,0.0
+pemilih,ch029,설효한테 차이면 학교 안 나온다더니지수원은 진짜 안 나오는 건 아니겠지?,Benar,,1.0
+pemilih,ch030,설효림에게 양진수는 내가 뭘 그렇게 잘못한 거냐며 쪽이란 쪽은 다 당하고 있다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+pemilih,ch031,"설효림과 대화를 나눈 날,지수원은 양진수가 계속 결석해 맘이 복잡한 것 같다고 말했다.",Benar,,1.0
+pemilih,ch032,설효림이 애들 기분 좀 풀릴까지수원은 안 풀고 싶어 한다.,Salah,Hubungan/alasan salah,0.0
+pemilih,ch033,지수원은 박동이 우리 일이라고 선을 긋듯이 얘기한 게 서운했다.,Benar,,1.0
+pemilih,ch034,정철규가 성희준한테 맞았다고 하자 양진수는 맞짱이었다며 대등한 수준의 맞짱이었다고 했다.,Benar,,1.0
+pemilih,ch035,김인섭은 친구한테 먼저 사과할 깡도 없는 자존심 뿐인 놈이라고 말했다.,Benar,,1.0
+pemilih,ch036,양진수는 양진수에게 갑갑해 죽겠다고 말했다.,Sebagian salah,Lainnya,0.5
+pemilih,ch037,지수원은 어떡하냐는 질문에 설효림이 알게 되면 어떡하지?,Benar,,1.0
+pemilih,ch038,김 씨는 설효림이랑 친해졌어도 공유할리는 없다며 뭐가 어떻게 된건지 물었다.,Sebagian salah,Nama tidak dikenal,0.5
+pemilih,ch039,정철규와 양진이는 검정고시 준비하다가 심심하면 같이 겜방 간다.,Benar,,1.0
+pemilih,ch040,조우리가 철규 오빠랑 싸운 건 아닌지 조우리의 물음에 성희준은 싸운 게 아니라며 사람 걱정되게 하기 때문이라고 답했다.,Sebagian salah,Tokoh tertukar,0.5
+pemilih,ch041,양진수는 철규가 이기더라도 구경만 했다며 해코지 안 당할 방법은 없는건가?,Sebagian salah,Hubungan/alasan salah,0.5
+pemilih,ch042,성희준은 철규와 안 놀아서 좋다고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+pemilih,ch043,"희준은 아무 일 없을 줄 알았냐는 질문에 ᄌ됐어, 뒤졌다고 답했다.",Salah,Tokoh tertukar,0.0
+pemilih,ch044,양진수는 우리가 너한테 뭘 잘못했냐며 우리는 나름 너랑 의리 지킨다고 멀어졌다.,Salah,Tokoh tertukar,0.0
+pemilih,ch045,정철규가 이겼다고 하자 양진수는 자빠졌다.,Salah,Tokoh tertukar,0.0
+pemilih,ch046,양진수는 니가 여길 어디라고 와있냐고 물었고 강혁은 어디냐며 너네 뭐 하냐며 철규라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+pemilih,ch047,강혁이 자퇴했으면 조용히 있을 것이지 이게 뭐 하는 거냐고 묻자 양진수는 ᄌ됐다며 지수원이 데려온 것인지 물었다.,Benar,,1.0
+pemilih,ch048,성희준은 철규에게 벌벌 떠는 애들 눈빛을 나눠 받는 게 싫지 않았다고 했다.,Benar,,1.0
+pemilih,ch049,내레이션: 되어 학교에 소문이 쫙 퍼졌다.,Tak bermakna,,0.0
+pemilih,ch050,양진수는 철규가 연락이 안 된다며 철규를 친구로 생각했는지 물었다.,Benar,,1.0
+pemilih,ch051,지수원은 양진수 주먹 한 번이 더 용기낸 거라며 괜찮다고 말했다.,Benar,,1.0
+pemilih,ch052,지수원은 양진수가 자퇴하면 지도 쪽팔리니까 안나타날 것 같다고 했다.,Salah,Tokoh tertukar,0.0
+pemilih,ch053,이대규는 대규가 양말부터 글러먹었다고 생각한다며 수원이 너는 내가 볼 때 거의 모든 양말이 평범했다고 했다.,Benar,,1.0
+pemilih,ch054,"설효림(속마음)은 고전 게임만 하는 타입으로 게임은 안 해, 게임~ 싸이 하고 있다.",Sebagian salah,Lainnya,0.5
+pemilih,ch055,지수원은 설효림의 공간에 당당히 사진이 올라와 있는 것이 부러웠다.,Benar,,1.0

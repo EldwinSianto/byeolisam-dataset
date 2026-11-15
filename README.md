@@ -16,7 +16,8 @@ Dibuat untuk proyek kuliah text mining & profil karakter.
 | `panels/chNNN/panel_PPP.jpg` | Gambar webtoon (16.822 potongan, ±1600 px tinggi, urut atas → bawah) untuk mengecek teks |
 | `profil_karakter.py` → `profil/` | Kartu profil otomatis per tokoh (kemunculan, gaya bicara, kata khas, lawan bicara, honorifik, ucapan vs pikiran) + `gaya_bicara.csv`, `relasi.csv`, `honorifik.csv` |
 | `ringkasan.py` → `ringkasan/` | Ringkasan otomatis per chapter dan per arc (ekstraktif TextRank/MMR/embedding + abstraktif KoBART, termasuk `kobart_unit_cek`) dan metriknya (`ringkasan/metrik.csv`, `uji_statistik.csv`); `--dari_berkas` menghitung ulang metrik dari ringkasan yang ada |
-| `acuan/ringkasan_acuan.csv` | Ringkasan acuan (bahasa Korea + terjemahan Indonesia) untuk 42 chapter (seluruh arc 1 + 4 chapter per arc musim 1 lainnya + 6 chapter musim 2) dan arc 1, ditulis Claude dari dialog berlabel; dipakai untuk ROUGE/`sim_acuan` |
+| `acuan/ringkasan_acuan.csv` | Ringkasan acuan (bahasa Korea + terjemahan Indonesia) untuk 42 chapter (seluruh arc 1 + 4 chapter per arc musim 1 lainnya + 6 chapter musim 2), arc 1, dan arc 2 (ch017–ch055, ditulis dari dialog seluruh 39 chapter), ditulis Claude dari dialog berlabel; dipakai untuk ROUGE/`sim_acuan` |
+| `acuan/peristiwa_inti_arc.csv` | 8 peristiwa inti arc 2 (Korea + Indonesia, rentang chapter) untuk menilai apakah ringkasan arc menangkap jalan cerita |
 | `latih_kobart.py`, `padat.py` | Fine-tune KoBART pada acuan latih; pemadatan input dialog ≤ 1000 token |
 | `penilaian_manusia.py` → `evaluasi_manusia/` | Lembar penilaian manusia (Excel) untuk kebenaran fakta ringkasan di set uji, penghitung hasilnya, dan hasil penilaian oleh LLM (Claude) |
 | `acuan/cek_namuwiki.csv` | Pencocokan 43 ringkasan acuan dengan uraian tokoh di namu.wiki (sesuai / sesuai sebagian / tidak dibahas) |
@@ -140,7 +141,7 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
      chapter lain model final). Arc 1: skor fakta 0,80 (dari 0,63; 15 kalimat dinilai), `rouge1` 0,306 (dari 0,217),
      `sim_acuan` 0,536, peristiwa inti tetap 0 dari 6 utuh. Pemilih lebih memilih kalimat dari narasi/pikiran ("Suwon pendek dan pemalu") yang jarang salah pelaku,
      tetapi kalimat tentang peristiwa intinya memang hampir tidak ada di kandidat. Versi ini dipilih dari 5 varian yang
-     dicoba di arc 1 yang sama (satu-satunya arc beracuan), jadi angkanya mungkin sedikit terlalu optimis.
+     dicoba di arc 1 yang sama, jadi angkanya terlalu optimis; uji di arc 2 yang tidak dipakai memilih ada di butir 8.
   5. *Pemilih isi* (`penting.py`, `pemilih.py`): penyelarasan acuan → adegan cocok 80% dengan penyelarasan lewat
      ringkasan per adegan (presisi 92%), balon bukti peringkat 1 tepat 18/19 pada sampel yang dibaca. Label tingkat
      adegan kurang berguna (69% adegan "penting", hampir hanya mengikuti ukuran adegan), jadi pemilih bekerja per balon.
@@ -168,6 +169,20 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
      cek atribusi hanya menangkap subjek bernama yang tertukar, sedangkan kalimat rusak lolos sebagai "tak bisa dicek",
      sehingga memilih kandidat menurut cek ini justru memilih kandidat yang lolos dari titik butanya. Cek atribusi
      berguna untuk membuang kalimat, bukan untuk memilih di antara keluaran. Tidak dipakai.
+  8. *Uji arc 2* (`양진수와의 갈등`, ch017–ch055; `evaluasi_manusia/uji_arc2/`): acuan arc ditulis dari dialog berlabel
+     seluruh 39 chapter (catatan per chapter, lalu dipadatkan menjadi 8 kalimat) + 8 peristiwa inti. Arc ini tidak
+     dipakai saat memilih cara menyusun arc, jadi ini uji yang adil untuk versi pemilih. 48 kalimat baru dinilai (6
+     memakai penilaian lama), versi TextRank+mutu dibuat ulang dari kalimat `kobart_unit_cek` yang sama
+     (`arc_textrank.md`). Skor fakta pemilih 0,68 (21/39 benar, 7 salah, 10 tokoh tertukar) vs TextRank 0,63 (17/39,
+     7 salah, 13 tertukar); lebih baik di 7, lebih buruk di 3, sama di 29 chapter (Wilcoxon p = 0,46, tidak nyata).
+     Kenaikan di arc 1 (0,63 → 0,80) jadi memang terlalu optimis. Poin acuan tertangkap (kemiripan ≥ 0,6) 50% untuk
+     keduanya; tidak satu pun dari 8 peristiwa inti tertangkap utuh (sebagian: pemilih 5, TextRank 6). `rouge1` arc 2:
+     `kobart_unit_cek` 0,290 (`sim_acuan` 0,584), TextRank ekstraktif biasa 0,242, `kobart_ft` 0,442 (kalimatnya belum
+     dinilai faktanya; di tingkat chapter skor faktanya 0,24). Kesimpulan: versi pemilih dipertahankan karena tidak
+     lebih buruk dan sedikit lebih sedikit tokoh tertukar, tetapi masalah utama ringkasan arc tetap: kandidat kalimat
+     berasal dari potongan dialog, jadi peristiwa besar (penolakan Hyorim, Jinsu keluar sekolah) hampir tidak pernah
+     muncul sebagai kalimat utuh. Juga diperbaiki: `--dari_berkas` dulu ikut menghitung label `[chXXX]` di awal kalimat
+     arc sebagai teks (arc 1 `rouge1` terbaca 0,259, seharusnya 0,306).
 
 GPU NVIDIA: pasang torch versi CUDA dulu, mis. `pip install torch --index-url https://download.pytorch.org/whl/cu128`.
 
