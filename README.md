@@ -157,6 +157,17 @@ Tanpa LLM generatif besar; model yang dipakai transformer kecil dari Hugging Fac
      (p = 0,03 / 0,09). Penyebab utamanya label pembicara, dan cek atribusi ikut tidak berguna karena membandingkan
      dengan label yang salah; teks OCR mentah hampir tidak berpengaruh. Untuk komik baru, label pembicara perlu dicek
      manusia sebelum diringkas.
+  7. *Banyak kandidat + saringan nama* (`kobart_unit_multi`, `kobart_unit_multi_nama`, `evaluasi_manusia/uji_multi/`;
+     aturan ditetapkan di ch001–ch003 sebelum set uji dilihat): 4 kandidat per adegan (kandidat 1 = keluaran
+     `kobart_unit`, kandidat 2–4 sampling top-p 0,9 dengan seed tetap), dipakai kandidat dengan masalah paling sedikit
+     (kalimat ditolak cek atribusi; varian `_nama` juga membuang kalimat yang menyebut tokoh di luar adegan atau nama
+     rusak seperti "지원", "김 씨"). Melarang nama itu langsung saat decoding (`bad_words_ids`) terlalu lambat (366 detik
+     untuk 3 chapter), jadi diganti saringan. Set uji 26 chapter, 57 kalimat baru dinilai buta: skor fakta 0,60 dan 0,58
+     vs `kobart_unit_cek` 0,73 (lebih buruk di 21–22/26 chapter, p ≤ 0,0001); kalimat benar per chapter tetap ≈ 2,7,
+     kalimat salah per chapter naik 0,5 → 1,6–1,7; kalimat dari kandidat sampling skor faktanya 0,23–0,26. Sebabnya,
+     cek atribusi hanya menangkap subjek bernama yang tertukar, sedangkan kalimat rusak lolos sebagai "tak bisa dicek",
+     sehingga memilih kandidat menurut cek ini justru memilih kandidat yang lolos dari titik butanya. Cek atribusi
+     berguna untuk membuang kalimat, bukan untuk memilih di antara keluaran. Tidak dipakai.
 
 GPU NVIDIA: pasang torch versi CUDA dulu, mis. `pip install torch --index-url https://download.pytorch.org/whl/cu128`.
 

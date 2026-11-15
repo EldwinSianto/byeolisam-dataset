@@ -24,6 +24,9 @@ Per unit adegan (adegan.py):
   kobart_unit      KoBART dasar meringkas tiap unit adegan (max 128 token keluaran)
   kobart_unit_cek  kobart_unit + cek_atribusi.py (buang potongan rusak dan kalimat yang pelakunya tertukar); arc =
                    satu kalimat per chapter dengan skor pemilih balon (pemilih.py, model/pemilih/) dikurangi penalti mutu
+  kobart_unit_multi       percobaan (TIDAK lebih baik): 4 kandidat per unit (1 beam + 3 sampling), dipakai kandidat
+                          dengan kalimat ditolak cek paling sedikit
+  kobart_unit_multi_nama  seperti di atas + buang kalimat yang menyebut tokoh di luar unit / nama rusak
 Varian ekstraktif per adegan (ablasi; ketiga varian ini TIDAK lebih baik di set setel, jadi tidak dipakai di hasil utama):
   mmr_adegan  unit yang dipilih = jendela --w balon berurutan dalam satu adegan (bukan balon tunggal), dinilai seperti
               mmr_kw; unit yang tumpang tindih tidak boleh dipilih bersama; total balon = k seperti metode lain.
@@ -182,6 +185,19 @@ for s in tokoh[tokoh.jenis == "tokoh bernama"].pembicara:
 POLA_NAMA = re.compile("|".join(sorted(NAMA, key=len, reverse=True)))
 
 
+_CACHE_E = {}
+
+
+def embed_cache(model, teks):
+    """embed() dengan cache per teks (cek atribusi dipanggil berkali-kali untuk balon chapter yang sama)."""
+    teks = list(teks)
+    baru = [t for t in dict.fromkeys(teks) if (model, t) not in _CACHE_E]
+    if baru:
+        for t, e in zip(baru, embed(model, baru)):
+            _CACHE_E[(model, t)] = e
+    return np.stack([_CACHE_E[(model, t)] for t in teks]) if teks else np.zeros((0, 768))
+
+
 def unit(X):
     n = np.linalg.norm(X, axis=1, keepdims=True)
     return X / np.where(n == 0, 1, n)
@@ -325,6 +341,45 @@ def kobart(potongan, model=None, max_len=96):
                              early_stopping=True)
         out += [t.strip() for t in tok.batch_decode(g, skip_special_tokens=True)]
     return out
+
+
+def kobart_kandidat(teks, n=4, max_len=128):
+    """n kandidat ringkasan untuk satu input: kandidat 1 = keluaran kobart() biasa (beam 4, sama dengan kobart_unit),
+    kandidat 2..n = sampling top-p 0,9 (seed 0 per input, jadi bisa diulang)."""
+    import torch
+    tok, mdl = _muat(a.kobart)
+    out = kobart([teks], max_len=max_len)
+    ids = torch.tensor([[mdl.config.bos_token_id] + tok(teks)["input_ids"][:1020] + [mdl.config.eos_token_id]],
+                       device=mdl.device)
+    torch.manual_seed(0)
+    with torch.no_grad():
+        g = mdl.generate(input_ids=ids, do_sample=True, top_p=0.9, num_return_sequences=n - 1, max_length=max_len,
+                         no_repeat_ngram_size=3)
+    return out + [t.strip() for t in tok.batch_decode(g, skip_special_tokens=True)]
+
+
+KORUP = ["지원", "김 씨", "박 씨", "이 씨", "최 씨", "양 씨", "설 씨", "정 씨"]  # nama rusak yang pernah muncul
+_NAMA_U = {}
+
+
+def pola_nama_asing(u):
+    """Regex nama tokoh yang TIDAK ada di unit adegan u (bukan pembicaranya dan tidak disebut di teksnya; bentuk nama
+    lengkap, nama depan, alias) + nama rusak (KORUP) yang tidak tertulis di unit. None bila tidak ada."""
+    if not _NAMA_U:
+        from cek_atribusi import ALIAS
+        penuh = {x for x in tokoh.pembicara.astype(str) if re.fullmatch(r"[가-힣]{2,4}", x)}
+        bentuk = {x: x for x in penuh}
+        bentuk.update({x[1:]: x for x in penuh if len(x) == 3})
+        bentuk.update({k: v for k, v in ALIAS.items() if v in penuh})
+        _NAMA_U["bentuk"] = bentuk
+    isi = " ".join(u.teks.astype(str))
+    ada = set(u.pembicara.astype(str)) | {v for k, v in _NAMA_U["bentuk"].items() if k in isi}
+    dilarang = [k for k, v in _NAMA_U["bentuk"].items() if v not in ada and k not in isi]
+    dilarang += [k for k in KORUP if k not in isi]
+    if not dilarang:
+        return None
+    return re.compile(r"(?<![가-힣])(?:" + "|".join(sorted(map(re.escape, dilarang), key=len, reverse=True)) + r")"
+                      r"(?:이|가|은|는|을|를|에게|의|도|와|과|랑|한테|\(속마음\))?(?![가-힣])")
 
 
 def potong(baris_list):
@@ -539,6 +594,7 @@ if "emb" in metodes:
 
 tandai_adegan()
 _UNIT, _SARING, _DITOLAK = {}, [None], []
+_DITOLAK_M = {}
 hasil = []
 for metode in metodes:
     t0 = time.time()
@@ -577,6 +633,41 @@ for metode in metodes:
             teks = teks or ["(tidak ada kalimat yang lolos)"]
             per_ch[c] = teks
             isi = "\n".join(f"- {t}" for t in teks)
+        elif metode in ("kobart_unit_multi", "kobart_unit_multi_nama"):
+            # 4 kandidat per unit adegan (1 beam = kobart_unit, 3 sampling); dipilih kandidat dengan masalah paling
+            # sedikit (kalimat ditolak atribusi + kalimat bernama asing), seri -> kandidat lebih awal (jadi kandidat
+            # sampling hanya dipakai bila keluaran biasa bermasalah dan ada kandidat yang lebih bersih);
+            # _nama = kalimat yang menyebut tokoh di luar adegan / nama rusak dibuang (cara 2)
+            import adegan
+            if _SARING[0] is None:
+                from cek_atribusi import Penyaring
+                _SARING[0] = Penyaring(tokoh.pembicara.tolist(), lambda t: embed_cache(a.emb_eval, t))
+            bc = df[df.chapter == c]
+            U = adegan.unit_chapter(bc.sort_values("urutan"), _muat(a.kobart)[0])
+            pilih_k = []
+            for u in U:
+                kand = kobart_kandidat(adegan.teks_unit(u), 4)
+                asing = pola_nama_asing(u) if metode == "kobart_unit_multi_nama" else None
+                terbaik = None
+                for j, kd in enumerate(kand):
+                    s = [k for k in re.split(r"(?<=[.!?])\s+", kd) if k.strip()]
+                    if asing is not None:  # cara 2: kalimat yang menyebut nama di luar adegan dibuang
+                        n_asing = sum(bool(asing.search(k)) for k in s)
+                        s = [k for k in s if not asing.search(k)]
+                    else:
+                        n_asing = 0
+                    lolos, al = _SARING[0].saring(s, bc)
+                    nilai = -(sum(x.startswith("atribusi") for x in al) + n_asing)  # makin sedikit masalah makin baik
+                    if terbaik is None or nilai > terbaik[0]:
+                        terbaik = (nilai, s, al)
+                pilih_k += terbaik[1]
+            teks, alasan = _SARING[0].saring(pilih_k, bc)  # ulang di tingkat chapter: buang kalimat kembar antar unit
+            _DITOLAK_M.setdefault(metode, []).extend(
+                {"chapter": c, "kalimat": k, "alasan": al} for k, al in zip(pilih_k, alasan) if al)
+            judul = f"{len(teks)} dari {len(pilih_k)} kalimat lolos cek, {len(U)} unit adegan, 4 kandidat per unit"
+            teks = teks or ["(tidak ada kalimat yang lolos)"]
+            per_ch[c] = teks
+            isi = "\n".join(f"- {t}" for t in teks)
         elif metode.startswith("kobart"):
             src = df[(df.chapter == c) & df.isi]
             pot = (potong_adegan(src) if metode == "kobart_adegan"
@@ -609,7 +700,7 @@ for metode in metodes:
                 hasil.append({"tingkat": "arc", "nama": ar["arc"], "metode": metode, "k": len(teks),
                               **metrik(semua, teks, f"{ar['arc']} ({ar['dari']}-{ar['sampai']})")})
             continue
-        if metode == "kobart_unit_cek":
+        if metode in ("kobart_unit_cek", "kobart_unit_multi", "kobart_unit_multi_nama"):
             # tingkat 2 tanpa menulis ulang: SATU kalimat per chapter dari kalimat yang sudah lolos cek, yaitu yang
             # skor pemilih balonnya (pemilih.py) tertinggi dikurangi penalti mutu, urut sesuai cerita.
             # (Versi sebelumnya memakai sentralitas TextRank: skor fakta arc 1 0,63 -> 0,80 dengan pemilih.)
@@ -641,6 +732,8 @@ for metode in metodes:
 
 if _DITOLAK:
     pd.DataFrame(_DITOLAK).to_csv(OUT / "kobart_unit_cek" / "ditolak.csv", index=False, encoding="utf-8-sig")
+for m_, rows_ in _DITOLAK_M.items():
+    pd.DataFrame(rows_).to_csv(OUT / m_ / "ditolak.csv", index=False, encoding="utf-8-sig")
 M = pd.DataFrame(hasil)
 if (OUT / "metrik.csv").exists():  # metode yang tidak dijalankan ulang tetap disimpan
     _L = pd.read_csv(OUT / "metrik.csv", encoding="utf-8-sig")

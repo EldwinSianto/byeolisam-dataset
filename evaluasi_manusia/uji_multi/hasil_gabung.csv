@@ -1,0 +1,442 @@
+﻿metode,chapter,kalimat,penilaian,jenis,skor
+kobart_unit_cek,ch020,오인호는 카난한이라며 사랑은 그마아아아 안다고 했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_cek,ch020,김인섭은 사랑한다면서 씹었다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_cek,ch020,오인호에게 카난한을 외쳤다.,Tak bermakna,,0.0
+kobart_unit_cek,ch020,지원은 늦었다며 미안해 했다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_cek,ch020,김인섭은 니 아가리에서 나는 술 냄새는 어떻게 설명할래?,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch030,"임용진: 야리나 떼러 가자고 박동: 꿈꿨냐, ᄊ아?",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch030,설효림에게 양진수는 내가 뭘 그렇게 잘못한 거냐며 쪽이란 쪽은 다 당하고 있다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch040,양진수는 내가 뭔 말을 하던 니가 왜 발끈하고 ᄌᄅ이냐며 개 찌질이 ᄉᄁ가라고 했다.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch040,성희준은 니들은 왜 부탁하지도 않은 자리를 만들어서 일을 키우냐며 니가 틀린 말을 했단 건 아니라고 했다.,Benar,,1.0
+kobart_unit_cek,ch040,조우리가 철규 오빠랑 싸운 건 아닌지 조우리의 물음에 성희준은 싸운 게 아니라며 사람 걱정되게 하기 때문이라고 답했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch050,김지성: 점심시간이군.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch050,17년 인생 제일 불편한 한 시간이었다.지수원: 넌 어떻게 식단을 다 외우고 있어?,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch050,양진수는 철규가 연락이 안 된다며 철규를 친구로 생각했는지 물었다.,Benar,,1.0
+kobart_unit_cek,ch050,양진수: 내 학교생활은 이제 볼 것도 없다.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch050,양진수(속마음): 억울해.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch050,이리나: 박동이랑 뭐 쌩깠어?,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch050,"지수원은 양진 설마 집에 가냐며 배불러 죽겠네, 2탄 빨리 그려 ᄉ꺄~라고 했다.",Salah,Tokoh tertukar,0.0
+kobart_unit_cek,ch050,양진수를 분노하게 만든 건지수원: 자길 돌아보지 않는 친구들도지수원(속마음): 자신이 있어야 할 자리를 빼악은,Sebagian salah,Lainnya,0.5
+kobart_unit_cek,ch058,이리나는 생일선물로 향수를 좋아하겠지?,Benar,,1.0
+kobart_unit_cek,ch058,이리나: 얼마 없는 용돈 모아서 산 건데 알긴 할까 몰라~,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch058,하이안은 담배가 나빴다며 끊지 못하겠다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch058,김광운은 하이안에게 피우지 말라고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_cek,ch058,하이안은 어지러운 하이안에게 피우고 싶으면 피우라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch058,하이안은 오빠가 좋아하는 거라 참게 하고 싶지 않다고 했다.,Benar,,1.0
+kobart_unit_cek,ch063,하이안은 가발이 벗겨져서 맨 앞자리에 앉은 애 책상에 떨어졌다고 했다.,Benar,,1.0
+kobart_unit_cek,ch063,지수원은 오늘 급식 맛있냐는 질문에 맛없는 거라 매점가서 때웠다고 답했다.,Benar,,1.0
+kobart_unit_cek,ch063,홍애라: 모카빵 인기 많아서 다 떨어진다고 한다.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch063,설효림: 저번부터 ᄌᄂ 쓰발 쓰발 거리네...,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch068,김광운은 연락 그만한다는 말에 가슴이 내려앉은 걸 생각하면 안된다고 했다.,Benar,,1.0
+kobart_unit_cek,ch068,설효림은 컨디션이 안 좋다며 냅두라고 했다.,Benar,,1.0
+kobart_unit_cek,ch068,지수원은 설효림이 상태 안 좋아 보이던데 개도랑 완전 빡쳤다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch068,지수원은 설효림한테 괜히 얘기해서 일이 커진 건 아닐까 싶다고 했다.,Benar,,1.0
+kobart_unit_cek,ch073,"이대규: 야 말려, 말려!",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch073,"설효림, 이리나는 김진경에게 이것들이 빠져가지고 쌈박질이나 하고 있다고 말했다.",Salah,Tokoh tertukar,0.0
+kobart_unit_cek,ch076,지수원은 좋아하는 여자애와 함게 놀러 갈 수 있다는 것에 대해 난복 받은 놈이다.,Benar,,1.0
+kobart_unit_cek,ch076,지수원은 수원인가 재가 효림이 좋아하냐며 수원인가 효림을 좋아하냐고 물었다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch076,지수원은 시골에서 물놀이를 하다가 고기 구워 먹었다고 답했다.,Benar,,1.0
+kobart_unit_cek,ch076,설효림의 지지는 대단한 건 없으니 기대는 한다고 했다.,Tak bermakna,,0.0
+kobart_unit_cek,ch076,설효림: 역사적인 날인데 사진 좀 찍을까.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch076,이리나는 알아서 잘 오겠다고 했다.,Benar,,1.0
+kobart_unit_cek,ch080,이리나가 내 옆에 앉은 게 처음이냐는 질문에 박동은 그럴리가 없다고 답했다.,Benar,,1.0
+kobart_unit_cek,ch080,지수원은 술은 어른에게 배워야 하며 술은 올바르게 취하는 법을 알아야 한다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_cek,ch080,지수원은 너 술 먹었다고 난리를 치더니 취했다며 한모금을 마셨다.,Benar,,1.0
+kobart_unit_cek,ch080,설효림: 너어무 좋다.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch084,설민수는 설효림에게 혜영이네 지금 생파 중이라는데 거기나 낄 것 같다고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_cek,ch084,"이리나는 설효, 형이 뭐라셔?",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch084,설효림: 지금 집에 온대..,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch084,설효림이 기차를 타도 설민수보다 무조건 늦는다고 하자 이리나는 기차가 없을 수도 있으니 어쩔 수 없다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch084,하루가 아쉬워 내일 갈테니 다음에 또 봐.,Benar,,1.0
+kobart_unit_cek,ch084,설효림에게 이리나는 친구들이랑 여행 갔다 왔다며 그만두라고 했다.,Benar,,1.0
+kobart_unit_cek,ch087,방학기간 실업계는 등교 안 하는걸 보며 배 많이 아팠을텐데 방학 때 집에서 쉬게 해줘요~ 방학이라고 두발검사 소홀했다지만 교직 지키는 녀석들이 이렇게 없나요?,Sebagian salah,Lainnya,0.5
+kobart_unit_cek,ch087,빨리 슈시를 내보내 달라고!,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch087,홍애라: 눈부신 외모에 화려한 의상을 입고 무대에 올랐다.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch087,홍애라: 슈시가 갑자기 서프라이즈- 하면서 두발검사를 했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_cek,ch087,홍애라: 걸리면 귀밑 3cm가 걸리니 어딜 도망가냐며 아까 담배피던 ᄉᄁ 맞다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch092,"설효림: 얼빵이가 뭘 좀 아네, 박동: 노골적인 가수 선정이군",Benar,Salinan dialog,1.0
+kobart_unit_cek,ch092,설효림과 지수원은 애들이 다 어디갔는지 물었다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch092,설효림은 짠 것처럼 다 나갔다고 답했다.,Benar,,1.0
+kobart_unit_cek,ch092,설효림에게 지원은 담백하게 주자고 했다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_cek,ch102,홍애라: 도 학교 안 다니는 사람들이다.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch102,홍애라: 이 오빠 의외로 이런 사람들이랑 어울리는구나.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch102,"누군가: 인형은 뭐야, 내 선물인가?",Benar,Salinan dialog,1.0
+kobart_unit_cek,ch102,"홍애라: 접어라니까 아아~ 접어, 접으라구..",Benar,Salinan dialog,1.0
+kobart_unit_cek,ch102,홍애라 : 인기 ᄌᄂ 많으면서 접으라고요.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch102,"누군가: 니 빠가냐 최기량의 질문에 개 여우야, 이럴거면 끼 부리는 거 보여줄라고 했다.",Benar,Salinan dialog,1.0
+kobart_unit_cek,ch112,설효림이 아는거 아무것도 없다고 하자 설효림은 아는거 쥐뿔도 없으면서 열받아 있다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch112,이리나는 멍충이래 ᄏᄏᄏ이리나: 다시 생각해도 웃겨~,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch112,지수원은 망하고 자실게 있는 사이였냐며 강 친구일 뿐이라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch112,지수원은 전교 1등을 위해 싸움 1등처럼 굴지 말라고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_cek,ch122,지수원은 개가 돈 빌리고 다닐거 갈진 않은데 돈이 없다고 했다.,Benar,,1.0
+kobart_unit_cek,ch122,설효림에게 돈 빌려주라는 지원의 말에 설효림은 너한테 빌릴 거냐며 돈 없다며 시..,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_cek,ch122,설효림(속마음)은 가출한지 몇 시간 밖에 안 됐다.,Benar,,1.0
+kobart_unit_cek,ch122,설효림은 사람 신경 쓰이게 하는거 제일 잘해.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch122,저녁 제대로 먹었는데 이게 내 전 재산이냐며 초딩이냐 물었다.,Benar,,1.0
+kobart_unit_cek,ch122,설효림(속마음)은 식혜가 왜 맛있어 보이지 않냐며 먹고 싶다고 했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_cek,ch122,설효림에게 냄새 때문에 욕먹는다고 하자 설효림이 냄새땜에 사준거니까 잘 먹을게라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch130,이리나는 박동에게 편지 써오라고 했다며 싫다고 떼쓰는 걸 억지로 했다.,Benar,,1.0
+kobart_unit_cek,ch130,이리나는 매부리코 새키에 대해 길게 썼다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_cek,ch130,설효림이 얼빵이 증사라고 하자 이리나는 지수원의 초딩 그 자체였다며 웃겼다.,Benar,,1.0
+kobart_unit_cek,ch130,"지수원은 원수지, 원수지의 이름이 원수지인지 물었고 원수지는 우연이라고 답했다.",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch135,이리나는 원수리가 화장실 갔었는지 물었고 원수리는 건들지 말아야겠다고 했다.,Salah,Nama tidak dikenal,0.0
+kobart_unit_cek,ch135,지수원은 인섭이 말대로 하는 게 맞는지 물었다.,Benar,,1.0
+kobart_unit_cek,ch135,원수지는 원수지에게 번호 좀 알려주라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch135,설효림이 매점에 갔다 오냐 묻자 지수원은 갔다 오는 길이라고 답했다.,Benar,,1.0
+kobart_unit_cek,ch135,설효림에게지수원은 넘어지겠다며 시끄러워했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch139,원수지는 열일곱이었지만 인생에서 가장 떨렸던 그날은 비가 오는 날이었다.,Benar,,1.0
+kobart_unit_cek,ch139,원수지는 짝사랑한테 고백하는 날이라서 꿈에 나왔다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_cek,ch139,홍애라에게 고백할거면 치마 좀 접어서 올리고 치마를 접어서 올리라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch143,설효림에게 고백의 순간을 경험해 본 사람들은 공감할 것이다.,Sebagian salah,Lainnya,0.5
+kobart_unit_cek,ch143,설효림이 너랑 나랑 멀다고 생각했다고 하자지수원은 너랑만 노는데 그게 먼 거면 참겠냐며 도무지 매력이란 게 없다고 했다.지수원은 친구까지만 가능하다는 설효림의 말에 시끄럽다고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_cek,ch143,지수원은 계곡 같이 갔을 때 좋았고 지수원은 화낸 것도 좋아해서 화낸 것이라고 답했다.,Benar,,1.0
+kobart_unit_cek,ch143,설효림: 우..울어?지수원: 진짜로 왜 갑자기 울었는지 설효림이 묻자지수원은 진짜로 울었다고 답했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_cek,ch143,설효림과 지수원은 매점에 가본적이 없다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_cek,ch143,설효림이 학교 와 본적이 없다고 하자 지수원은 배고프다고 했다.,Benar,,1.0
+kobart_unit_cek,ch150,김 씨는 새키가 지금 이 타이밍에 나한테 구라를 치고 있다고 했다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_cek,ch150,지수원은 방학 동안 한 번을 못 봤냐며 오노랑 또 같은 반이라며 넌 더 크다고 했다.,Benar,,1.0
+kobart_unit_cek,ch150,누군가는 겜방 쪼금만 하고 갈테니 빌려준 3천원이나 먼저 갚으라고 했다.,Benar,,1.0
+kobart_unit_cek,ch150,누군가 김지은 머리 문은 거 봤냐며 진짜 귀여운 거 같다고 했다.,Benar,,1.0
+kobart_unit_cek,ch160,누군가는 우리 학교는 급식 빼놓고 다 쓰레기라고 했다.,Benar,,1.0
+kobart_unit_cek,ch160,설효림과 이리나는 커플옷을 입는 날이 오다니 상상도 못해봤다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch160,박미진은 내일 부를 노래 가사에 헷갈리니까 절루 간다고 했다.,Benar,,1.0
+kobart_unit_cek,ch160,지수원은 내가 특정 부분을 보는 걸 봤다고 했다.,Benar,,1.0
+kobart_unit_cek,ch170,설효림은 학교 끝나고 친구들이랑 오락실에 갔다가 칼국수를 먹었다고 했다.,Benar,,1.0
+kobart_unit_cek,ch170,설효림이 군대 간다고 시간 내서 외식 시켜주는데 뭐냐고 묻자 설효림은 사춘기 왔는지 물었다.,Benar,,1.0
+kobart_unit_cek,ch170,설민수는 설효림이랑 살면 친구관계 끔찍하게 생각하는 애도 아니고 평생 할거 내가 다 했으니 그만둘 생각도 없었다고 말했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_cek,ch170,설효림에게 설효림은 엄마랑 뭔일 있는지 모르니 말 좀 그따위로 하지 말라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch170,설효림이 다 때려 뿌리라고 하자 지수원은 밥맛있게 먹고 왔다고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_cek,ch185,설효림과 이리나는 과자 먹고 있으면서 뭔 과자를 또 샀다.,Salah,Tokoh tertukar,0.0
+kobart_unit_cek,ch185,설효림: 너네 어머니 김치전 진짜 맛있다.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch185,김진경은 요시키가 정답이었다며 대화할 주제를 찾았고 오인호: 넌 노래방에 있으니까.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch185,김진경: 아무리 얘라도 자기 관심사 얘기하는 건 좋아한다.,Benar,Salinan dialog,1.0
+kobart_unit_cek,ch185,누군가는 민증을 위조해서라도 가져오라고 했다.,Benar,,1.0
+kobart_unit_cek,ch185,누군가는 단속 뜨면 말해주니 당황하지 말고 비상구로 나가라고 했다.,Benar,,1.0
+kobart_unit_cek,ch195,우범준은 양아치 짓인 거 인정할테니 사과를 하라고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_cek,ch195,지수원은 낼 수 있는 용기의 최대치를 넘은 상태였다.,Benar,,1.0
+kobart_unit_cek,ch195,안시후는 형이 무서워 사실대로 말할 수 없었다고 했다.,Benar,,1.0
+kobart_unit_cek,ch195,임용진은 ᄌᄇ년아 여기 오지 말고 니네 동네ᄉᄀ ᄁ들이나 괴롭힌다며 히죽거리지 말라고 했다.,Benar,,1.0
+kobart_unit_cek,ch210,박동은 이리나에게 딸기맛에 대해 하지 말라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch210,중딩 동창 중에 남자인 친구 많은 애 있는데 물어봐 달라는 김 씨에게 박 씨는 핑크빛 학창 시절이구나 하고 대답했다.,Salah,Nama tidak dikenal,0.0
+kobart_unit_cek,ch210,누군가는 2학년에 강력이라는 오빠가 너무 잘생겼다고 고백했다.,Benar,,1.0
+kobart_unit_cek,ch210,한성옥은 미니홈피 구경이나 하는 정도였는데 가까이서 마주쳤다.,Benar,,1.0
+kobart_unit_cek,ch210,한성옥은 장난꾸러기 같았던 예전과는 달리 분위기가 달라졌다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch210,한성옥은 너무 내 스타일 노래만 담겨있는데 빌려줄게.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_cek,ch210,박동은 주고 싶을 때 줘.,Benar,,1.0
+kobart_unit_cek,ch210,한성옥: 그냥 돌려주는 것뿐이니까.,Benar,,1.0
+kobart_unit_multi,ch020,오인증호: 사랑은 그마아아아 안!,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi,ch020,오인호의 사랑이 그마고 안아요?,Tak bermakna,,0.0
+kobart_unit_multi,ch020,지수원은 설효림을 좋아하는줄 아는 양진수에게 찝찝할 뻔 했는데 양진수가 언제부터냐고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch020,박동(속마음)은 설효한테 바빠 보여주기 위해 지수원 데이트를 갔는데 같이 놀러온 것도 아니며 견제의 대상도 아닌 허점이 생겼다고 했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi,ch020,지수원은 설효림에게 고백을 한다고 하니 양진수는 좋겠다며 중딩 때부터 친구였다는 게 부럽다고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch020,지원은 늦었다며 미안해 했다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi,ch020,김인섭은 니 아가리에서 나는 술 냄새는 어떻게 설명할래?,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch030,누군가는 공부에 전념 하라는 말과 같이 공부하는 장면을 한 번도 못 봤다고 말했다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch030,"임용진: 야리나 떼러 가자고 박동: 꿈꿨냐, ᄊ아?",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch030,설효림은 강 존심을 죽이고 싶지 않고 니가 개쪽을 준 게 누군데 니가 더 삐져버렸다는 이리나에게 미안하다고 말했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi,ch030,설효림에게 양진수는 내가 뭘 그렇게 잘못한 거냐며 쪽이란 쪽은 다 당하고 있다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch040,양진수는 내가 뭔 말을 하던 니가 왜 발끈하고 ᄌᄅ이냐며 개 찌질이 ᄉᄁ가라고 했다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch040,양진수는 무슨 짓을 했냐며 상어이빨 새키가를 말했다고 말했다.,Tak bermakna,,0.0
+kobart_unit_multi,ch040,성희준은 니들은 왜 부탁하지도 않은 자리를 만들어서 일을 키우냐며 니가 틀린 말을 했단 건 아니라고 했다.,Benar,,1.0
+kobart_unit_multi,ch040,조우리가 철규 오빠랑 싸운 건 아닌지 조우리의 물음에 성희준은 싸운 게 아니라며 사람 걱정되게 하기 때문이라고 답했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch050,양진수에게 부모가 괜찮다고 하셨는지 물었다.,Benar,,1.0
+kobart_unit_multi,ch050,양진수는 거짓말한 것이 없다고 했다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch050,양진수가 자퇴를 하자 김 씨는 크윽하며 크윽고 했다.,Tak bermakna,,0.0
+kobart_unit_multi,ch050,김지성: 점심시간이군.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch050,17년 인생 제일 불편한 한 시간이었다.지수원: 넌 어떻게 식단을 다 외우고 있어?,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch050,양진수는 철규가 연락이 안 된다며 철규를 친구로 생각했는지 물었다.,Benar,,1.0
+kobart_unit_multi,ch050,양진수: 내 학교생활은 이제 볼 것도 없다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch050,양진수(속마음): 억울해.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch050,이리나: 박동이랑 뭐 쌩깠어?,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch050,"설효림, 양진수에게 고백을 하지 말아야 했는지 묻던 중 양진수는 사과를 해야 했는지 물었다.",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch050,"지수원은 양진 설마 집에 가냐며 배불러 죽겠네, 2탄 빨리 그려 ᄉ꺄~라고 했다.",Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch050,양진수를 분노하게 만든 건지수원: 자길 돌아보지 않는 친구들도지수원(속마음): 자신이 있어야 할 자리를 빼악은,Sebagian salah,Lainnya,0.5
+kobart_unit_multi,ch058,이리나는 생일선물로 향수를 좋아하겠지?,Benar,,1.0
+kobart_unit_multi,ch058,이리나: 얼마 없는 용돈 모아서 산 건데 알긴 할까 몰라~,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch058,하이안은 담배가 나빴다며 끊지 못하겠다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch058,김광운은 하이안에게 피우지 말라고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi,ch058,하이안은 어지러운 하이안에게 피우고 싶으면 피우라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch058,하이안은 오빠가 좋아하는 거라 참게 하고 싶지 않다고 했다.,Benar,,1.0
+kobart_unit_multi,ch058,지수원은 수원의 매너와 달리 매너가 아니며 잘났다.,Tak bermakna,,0.0
+kobart_unit_multi,ch058,지수원은 남자 새키 교복 유진고네가 키스하러 왔다고 하니 지리는 어떡하니?,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch063,하이안은 가발이 벗겨져서 맨 앞자리에 앉은 애 책상에 떨어졌다고 했다.,Benar,,1.0
+kobart_unit_multi,ch063,이리나는 보오오옹~♡라는 비명의 가사와는 상관없이 삼촌 천사시당을 찾아갔다고 말했다.,Tak bermakna,,0.0
+kobart_unit_multi,ch063,이리나가 너무 맛있어 하며 맛있어 하자 김광운이  쓰레기야 하며 쓰레기야 하고 말했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_multi,ch063,지수원은 오늘 급식 맛있냐는 질문에 맛없는 거라 매점가서 때웠다고 답했다.,Benar,,1.0
+kobart_unit_multi,ch063,홍애라: 모카빵 인기 많아서 다 떨어진다고 한다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch063,설효림: 저번부터 ᄌᄂ 쓰발 쓰발 거리네...,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch068,김광운은 연락 그만한다는 말에 가슴이 내려앉은 걸 생각하면 안된다고 했다.,Benar,,1.0
+kobart_unit_multi,ch068,설효림은 컨디션이 안 좋다며 냅두라고 했다.,Benar,,1.0
+kobart_unit_multi,ch068,지수원은 설효림이 상태 안 좋아 보이던데 개도랑 완전 빡쳤다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch068,지수원은 설효림한테 괜히 얘기해서 일이 커진 건 아닐까 싶다고 했다.,Benar,,1.0
+kobart_unit_multi,ch068,지수원에서 박동이는 지민이의 번혼을 알았다.,Tak bermakna,,0.0
+kobart_unit_multi,ch073,지수원은 설효림이 들이대어 들이댄다면 그땐 난니 편이니 힘내라고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch073,"설효림, 이리나는 김진경에게 이것들이 빠져가지고 쌈박질이나 하고 있다고 말했다.",Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch073,설효림은 체력장이 된거 같다고 하니 이리나는 같이 가자고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch073,박동이는 함께 집을 갈 수 있는 사람은 친구 이리나라고 말했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi,ch073,박동구는 이나리가 배가 빡쳐있는 줄 알고 밥 좀 줘라는 것을 알고 잔인한 새캬라고 욕설을 하며 야단을 냈다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi,ch076,지수원은 좋아하는 여자애와 함게 놀러 갈 수 있다는 것에 대해 난복 받은 놈이다.,Benar,,1.0
+kobart_unit_multi,ch076,오노의 희생으로 인한 여행의 대장을 제외한 이나리는 어려워할 필요 없다.,Tak bermakna,,0.0
+kobart_unit_multi,ch076,이리나: 야 잠만 우리 화장실 좀~!,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch076,이리나 : 아금방 갔다 올거야!,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch076,설효림: 역사적인 날인데 사진 좀 찍을까.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch076,이리나는 지수원이라 지나가 저새키 무슨 일이냐며 저새끼의 답을 기다린다고 했다.,Tak bermakna,,0.0
+kobart_unit_multi,ch080,이리나가 내 옆에 앉은 게 처음이냐는 질문에 박동은 그럴리가 없다고 답했다.,Benar,,1.0
+kobart_unit_multi,ch080,지수원은 술은 어른에게 배워야 하며 술은 올바르게 취하는 법을 알아야 한다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch080,지수원은 너 술 먹었다고 난리를 치더니 취했다며 한모금을 마셨다.,Benar,,1.0
+kobart_unit_multi,ch080,설효림: 너어무 좋다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch084,설민수는 설효림에게 혜영이네 지금 생파 중이라는데 거기나 낄 것 같다고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch084,"이리나는 설효, 형이 뭐라셔?",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch084,설효림: 지금 집에 온대..,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch084,설효림이 기차를 타도 설민수보다 무조건 늦는다고 하자 이리나는 기차가 없을 수도 있으니 어쩔 수 없다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch084,설효림은 집에 있어 봐야 테레비나 보고 있을텐데 너네는 짐 챙겼어 하면서 짐 챙기면 그냥 다 가야 한다며 남아 놀고 있다 한다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch084,설효림에게 이리나는 친구들이랑 여행 갔다 왔다며 그만두라고 했다.,Benar,,1.0
+kobart_unit_multi,ch087,김인섭은 개학식에 갔다가 반장 인원체크를 하니 귀찮다고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch087,방학기간 실업계는 등교 안 하는걸 보며 배 많이 아팠을텐데 방학 때 집에서 쉬게 해줘요~ 방학이라고 두발검사 소홀했다지만 교직 지키는 녀석들이 이렇게 없나요?,Sebagian salah,Lainnya,0.5
+kobart_unit_multi,ch087,빨리 슈시를 내보내 달라고!,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch087,홍애라: 눈부신 외모에 화려한 의상을 입고 무대에 올랐다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch087,홍애라: 슈시가 갑자기 서프라이즈- 하면서 두발검사를 했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_multi,ch087,홍애라: 걸리면 귀밑 3cm가 걸리니 어딜 도망가냐며 아까 담배피던 ᄉᄁ 맞다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch092,이리나가 생일 선물이라며 선물이라며 장난을 치니 설효림이 너넨 없어 선물이라며 기뻐했고 지수원은 용돈이 없어 내년에는 줄게 있다며 남잔 준비 안했냐고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch092,"설효림: 얼빵이가 뭘 좀 아네, 박동: 노골적인 가수 선정이군",Benar,Salinan dialog,1.0
+kobart_unit_multi,ch092,설효림과 지수원은 애들이 다 어디갔는지 물었다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch092,설효림은 짠 것처럼 다 나갔다고 답했다.,Benar,,1.0
+kobart_unit_multi,ch092,설효림에게 지원은 담백하게 주자고 했다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi,ch092,설효림은 설효림에게 너무 행복해서 강을 갈라 했는데 안 갈꺼라는 박동의 말에 한 두 시간만 더 놀아야 한다며 너도 잘 놀고 싶냐며 당구장을 갔다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch102,홍애라: 도 학교 안 다니는 사람들이다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch102,홍애라: 이 오빠 의외로 이런 사람들이랑 어울리는구나.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch102,"누군가: 인형은 뭐야, 내 선물인가?",Benar,Salinan dialog,1.0
+kobart_unit_multi,ch102,"홍애라: 접어라니까 아아~ 접어, 접으라구..",Benar,Salinan dialog,1.0
+kobart_unit_multi,ch102,홍애라 : 인기 ᄌᄂ 많으면서 접으라고요.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch102,"누군가: 니 빠가냐 최기량의 질문에 개 여우야, 이럴거면 끼 부리는 거 보여줄라고 했다.",Benar,Salinan dialog,1.0
+kobart_unit_multi,ch102,최기량의 눈이 꽤 이쁘다고 하자 최기량은 눈이 싸나운데 좋다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch102,김 씨는 너무 늦게 들어왔다며 시끄러워했고 최 씨는 버스 태워 보냈다고 말했다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi,ch112,설효림이 아는거 아무것도 없다고 하자 설효림은 아는거 쥐뿔도 없으면서 열받아 있다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch112,지수원은 너 잘났으니 알아서 해 보라는 지씨의 말에 너 잘난 줄 알고 너도 잘났으니까 괜찮다고 답했다.,Tak bermakna,,0.0
+kobart_unit_multi,ch112,이리나는 멍충이래 ᄏᄏᄏ이리나: 다시 생각해도 웃겨~,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch112,설효림에게 이나리가 약을 질러서 개에게 화를 냈겠냐며 장난식으로 한 것도 아니고 설효림이 너무 예민하지 않았냐고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch112,지수원은 망하고 자실게 있는 사이였냐며 강 친구일 뿐이라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch112,지수원은 전교 1등을 위해 싸움 1등처럼 굴지 말라고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch122,지수원은 개가 돈 빌리고 다닐거 갈진 않은데 돈이 없다고 했다.,Benar,,1.0
+kobart_unit_multi,ch122,설효림에게 돈 빌려주라는 지원의 말에 설효림은 너한테 빌릴 거냐며 돈 없다며 시..,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi,ch122,설효림은 저녁을 제대로 먹었고 전 재산은 초딩이라 말했다.,Tak bermakna,,0.0
+kobart_unit_multi,ch122,설효림: 2시에 계란 하나도 팔지 않았다고 했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi,ch122,설효림의 말대로 가출한지 몇 시간밖에 안됐다고 했다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch122,설재림: 가출하지 않은지 몇 시간이 안 됐다.,Salah,Lainnya,0.0
+kobart_unit_multi,ch122,설효림(속마음)은 식혜가 왜 맛있어 보이지 않냐며 먹고 싶다고 했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_multi,ch122,설효림에게 냄새 때문에 욕먹는다고 하자 설효림이 냄새땜에 사준거니까 잘 먹을게라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch130,지수는 잘 그리는 거 같아서 잘 그릴 것이라 생각했는데 그림을 못 그렸다고 한다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch130,이리나는 박동에게 편지 써오라고 했다며 싫다고 떼쓰는 걸 억지로 했다.,Benar,,1.0
+kobart_unit_multi,ch130,이리나는 매부리코 새키에 대해 길게 썼다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi,ch130,설효림이 얼빵이 증사라고 하자 이리나는 지수원의 초딩 그 자체였다며 웃겼다.,Benar,,1.0
+kobart_unit_multi,ch130,"지수원은 원수지, 원수지의 이름이 원수지인지 물었고 원수지는 우연이라고 답했다.",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch135,이리나는 원수리가 화장실 갔었는지 물었고 원수리는 건들지 말아야겠다고 했다.,Salah,Nama tidak dikenal,0.0
+kobart_unit_multi,ch135,지수는 지수가 너네가 얘기한게 맞는거 같다는 지수의 말에 나좋아하는 것을 존중한다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch135,지수원은 인섭이 말대로 하는 게 맞는지 물었다.,Benar,,1.0
+kobart_unit_multi,ch135,원수지는 원수지에게 번호 좀 알려주라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch135,설효림이 매점에 갔다 오냐 묻자 지수원은 갔다 오는 길이라고 답했다.,Benar,,1.0
+kobart_unit_multi,ch135,설효림에게지수원은 넘어지겠다며 시끄러워했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch139,원수지는 열일곱이었지만 인생에서 가장 떨렸던 그날은 비가 오는 날이었다.,Benar,,1.0
+kobart_unit_multi,ch139,원수지는 짝사랑한테 고백하는 날이라서 꿈에 나왔다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch139,홍애라에게 고백할거면 치마 좀 접어서 올리고 치마를 접어서 올리라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch139,원수지는 원수지에게 이쁘다는 것을 알곤 있지만 예쁘장한 건 알곤 있었지만 이상하지 않아 안 꾸미고 다니며 안경을 썼다.,Tak bermakna,,0.0
+kobart_unit_multi,ch143,지수원에 대한 이나리의 충격에 대해 지수원은 여자 애랑 커플이 되어 있으면 충격이라는 반응을 보였다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch143,설효림에게 고백할 때 좋아하는 것은 그림 때문에 혼날 때도 좋아했고 혼날 때 좋아했던 것이라 설효림이 추운데 설효림을 어떻게 생각하는지 알아도 설효림은 별로 없다,Sebagian salah,Lainnya,0.5
+kobart_unit_multi,ch143,설효림: 우..울어?지수원: 진짜로 왜 갑자기 울었는지 설효림이 묻자지수원은 진짜로 울었다고 답했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi,ch143,설효림과 지수원은 매점에 가본적이 없다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi,ch143,설효림이 학교 와 본적이 없다고 하자 지수원은 배고프다고 했다.,Benar,,1.0
+kobart_unit_multi,ch150,김 씨는 새키가 지금 이 타이밍에 나한테 구라를 치고 있다고 했다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi,ch150,지수원은 방학동안 큰 키를 가져 반장이 된 것에 대해 알고 있는지 묻는 질문에 학교 반장보다 한참 큰 수치라 답했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi,ch150,지수원은 방학 동안 한 번을 못 봤냐며 오노랑 또 같은 반이라며 넌 더 크다고 했다.,Benar,,1.0
+kobart_unit_multi,ch150,설효림은 얼빵이 체육복에 대해 묻는 지수를 보며 안 쪽팔리냐며 입지 말라고 했다.,Benar,,1.0
+kobart_unit_multi,ch150,누군가는 겜방 쪼금만 하고 갈테니 빌려준 3천원이나 먼저 갚으라고 했다.,Benar,,1.0
+kobart_unit_multi,ch150,누군가 김지은 머리 문은 거 봤냐며 진짜 귀여운 거 같다고 했다.,Benar,,1.0
+kobart_unit_multi,ch160,누군가는 우리 학교는 급식 빼놓고 다 쓰레기라고 했다.,Benar,,1.0
+kobart_unit_multi,ch160,설효림과 이리나는 커플옷을 입는 날이 오다니 상상도 못해봤다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch160,박미진은 내일 부를 노래 가사에 헷갈리니까 절루 간다고 했다.,Benar,,1.0
+kobart_unit_multi,ch160,"설효림, 지수원에게 사진 가져오라는 설효림의 말에 지수원은 사진 좀 가지고 와달라고 하였다.",Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi,ch160,지수원은 내가 특정 부분을 보는 걸 봤다고 했다.,Benar,,1.0
+kobart_unit_multi,ch160,강혁이 애인이랑 뽀뽀하는 것을 싫어하는 사람이 어딨냐 묻자 강혁은 여자치고 무뚝뚝한 편이라고 말했다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch170,설효림은 학교 끝나고 친구들이랑 오락실에 갔다가 칼국수를 먹었다고 했다.,Benar,,1.0
+kobart_unit_multi,ch170,설효림이 군대 간다고 시간 내서 외식 시켜주는데 뭐냐고 묻자 설효림은 사춘기 왔는지 물었다.,Benar,,1.0
+kobart_unit_multi,ch170,설민수는 설효림이랑 살면 친구관계 끔찍하게 생각하는 애도 아니고 평생 할거 내가 다 했으니 그만둘 생각도 없었다고 말했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_multi,ch170,설효림에게 설효림은 엄마랑 뭔일 있는지 모르니 말 좀 그따위로 하지 말라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch170,설효림이 다 때려 뿌리라고 하자 지수원은 밥맛있게 먹고 왔다고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi,ch185,설효림과 이리나는 과자 먹고 있으면서 뭔 과자를 또 샀다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi,ch185,설효림: 너네 어머니 김치전 진짜 맛있다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch185,김진경은 요시키가 정답이었다며 대화할 주제를 찾았고 오인호: 넌 노래방에 있으니까.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch185,김진경: 아무리 얘라도 자기 관심사 얘기하는 건 좋아한다.,Benar,Salinan dialog,1.0
+kobart_unit_multi,ch185,누군가는 민증을 위조해서라도 가져오라고 했다.,Benar,,1.0
+kobart_unit_multi,ch185,누군가는 단속 뜨면 말해주니 당황하지 말고 비상구로 나가라고 했다.,Benar,,1.0
+kobart_unit_multi,ch195,우범준은 양아치 짓인 거 인정할테니 사과를 하라고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi,ch195,지수원은 낼 수 있는 용기의 최대치를 넘은 상태였다.,Benar,,1.0
+kobart_unit_multi,ch195,안시후는 형이 무서워 사실대로 말할 수 없었다고 했다.,Benar,,1.0
+kobart_unit_multi,ch195,임용진은 나의 후배에게 복수라도 하겠다는 것이냐며 사과를 했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi,ch195,임용진은 ᄌᄇ년아 여기 오지 말고 니네 동네ᄉᄀ ᄁ들이나 괴롭힌다며 히죽거리지 말라고 했다.,Benar,,1.0
+kobart_unit_multi,ch210,박동은 이리나에게 딸기맛에 대해 하지 말라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch210,중딩 동창 중에 남자인 친구 많은 애 있는데 물어봐 달라는 김 씨에게 박 씨는 핑크빛 학창 시절이구나 하고 대답했다.,Salah,Nama tidak dikenal,0.0
+kobart_unit_multi,ch210,설효림은 비가 살을 빼야 한다고 하니 이리나는 예쁘다고 하였다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi,ch210,누군가는 2학년에 강력이라는 오빠가 너무 잘생겼다고 고백했다.,Benar,,1.0
+kobart_unit_multi,ch210,한성옥은 미니홈피 구경이나 하는 정도였는데 가까이서 마주쳤다.,Benar,,1.0
+kobart_unit_multi,ch210,한성옥은 장난꾸러기 같았던 예전과는 달리 분위기가 달라졌다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch210,한성옥은 너무 내 스타일 노래만 담겨있는데 빌려줄게.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi,ch210,박동은 주고 싶을 때 줘.,Benar,,1.0
+kobart_unit_multi,ch210,한성옥: 그냥 돌려주는 것뿐이니까.,Benar,,1.0
+kobart_unit_multi_nama,ch020,오인증호: 사랑은 그마아아아 안!,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi_nama,ch020,오인호의 사랑이 그마고 안아요?,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch020,지수원은 설효림을 좋아하는줄 아는 양진수에게 찝찝할 뻔 했는데 양진수가 언제부터냐고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch020,박동(속마음)은 설효한테 바빠 보여주기 위해 지수원 데이트를 갔는데 같이 놀러온 것도 아니며 견제의 대상도 아닌 허점이 생겼다고 했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch020,지수원은 설효림에게 고백을 한다고 하니 양진수는 좋겠다며 중딩 때부터 친구였다는 게 부럽다고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch020,지수원은 늦었다고 하자 지현이 뒤늦었다고 했다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi_nama,ch020,김인섭은 니 아가리에서 나는 술 냄새는 어떻게 설명할래?,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch030,누군가는 공부에 전념 하라는 말과 같이 공부하는 장면을 한 번도 못 봤다고 말했다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch030,"임용진: 야리나 떼러 가자고 박동: 꿈꿨냐, ᄊ아?",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch030,설효림은 강 존심을 죽이고 싶지 않고 니가 개쪽을 준 게 누군데 니가 더 삐져버렸다는 이리나에게 미안하다고 말했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch030,설효림에게 양진수는 내가 뭘 그렇게 잘못한 거냐며 쪽이란 쪽은 다 당하고 있다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch040,양진수는 내가 뭔 말을 하던 니가 왜 발끈하고 ᄌᄅ이냐며 개 찌질이 ᄉᄁ가라고 했다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch040,양진수는 무슨 짓을 했냐며 상어이빨 새키가를 말했다고 말했다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch040,성희준은 니들은 왜 부탁하지도 않은 자리를 만들어서 일을 키우냐며 니가 틀린 말을 했단 건 아니라고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch040,조우리가 철규 오빠랑 싸운 건 아닌지 조우리의 물음에 성희준은 싸운 게 아니라며 사람 걱정되게 하기 때문이라고 답했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch050,양진수는 부모님께 거짓말한 적 없다고 말했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi_nama,ch050,김지성: 점심시간이군.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch050,17년 인생 제일 불편한 한 시간이었다.지수원: 넌 어떻게 식단을 다 외우고 있어?,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch050,양진수는 철규가 연락이 안 된다며 철규를 친구로 생각했는지 물었다.,Benar,,1.0
+kobart_unit_multi_nama,ch050,양진수: 내 학교생활은 이제 볼 것도 없다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch050,양진수(속마음): 억울해.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch050,이리나: 박동이랑 뭐 쌩깠어?,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch050,"설효림, 양진수에게 고백을 하지 말아야 했는지 묻던 중 양진수는 사과를 해야 했는지 물었다.",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch050,"지수원은 양진 설마 집에 가냐며 배불러 죽겠네, 2탄 빨리 그려 ᄉ꺄~라고 했다.",Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch050,양진수를 분노하게 만든 건지수원: 자길 돌아보지 않는 친구들도지수원(속마음): 자신이 있어야 할 자리를 빼악은,Sebagian salah,Lainnya,0.5
+kobart_unit_multi_nama,ch058,이리나는 생일선물로 향수를 좋아하겠지?,Benar,,1.0
+kobart_unit_multi_nama,ch058,이리나: 얼마 없는 용돈 모아서 산 건데 알긴 할까 몰라~,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch058,하이안은 담배가 나빴다며 끊지 못하겠다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch058,김광운은 하이안에게 피우지 말라고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi_nama,ch058,하이안은 어지러운 하이안에게 피우고 싶으면 피우라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch058,하이안은 오빠가 좋아하는 거라 참게 하고 싶지 않다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch058,지수원은 수원의 매너와 달리 매너가 아니며 잘났다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch058,지수원은 남자 새키 교복 유진고네가 키스하러 왔다고 하니 지리는 어떡하니?,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch063,하이안은 가발이 벗겨져서 맨 앞자리에 앉은 애 책상에 떨어졌다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch063,이리나는 보오오옹~♡라는 비명의 가사와는 상관없이 삼촌 천사시당을 찾아갔다고 말했다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch063,이리나가 너무 맛있어 하며 맛있어 하자 김광운이  쓰레기야 하며 쓰레기야 하고 말했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_multi_nama,ch063,지수원은 오늘 급식 맛있냐는 질문에 맛없는 거라 매점가서 때웠다고 답했다.,Benar,,1.0
+kobart_unit_multi_nama,ch063,홍애라: 모카빵 인기 많아서 다 떨어진다고 한다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch063,설효림: 저번부터 ᄌᄂ 쓰발 쓰발 거리네...,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch068,김광운은 연락 그만한다는 말에 가슴이 내려앉은 걸 생각하면 안된다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch068,설효림은 컨디션이 안 좋다며 냅두라고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch068,지수원은 설효림이 상태 안 좋아 보이던데 개도랑 완전 빡쳤다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch068,지수원은 설효림한테 괜히 얘기해서 일이 커진 건 아닐까 싶다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch068,지수원에서 박동이는 지민이의 번혼을 알았다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch073,지수원은 설효림이 들이대어 들이댄다면 그땐 난니 편이니 힘내라고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch073,"설효림, 이리나는 김진경에게 이것들이 빠져가지고 쌈박질이나 하고 있다고 말했다.",Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch073,설효림은 체력장이 된거 같다고 하니 이리나는 같이 가자고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch073,박동이는 함께 집을 갈 수 있는 사람은 친구 이리나라고 말했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch073,박동구는 이나리가 배가 빡쳐있는 줄 알고 밥 좀 줘라는 것을 알고 잔인한 새캬라고 욕설을 하며 야단을 냈다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi_nama,ch076,지수원은 좋아하는 여자애와 함게 놀러 갈 수 있다는 것에 대해 난복 받은 놈이다.,Benar,,1.0
+kobart_unit_multi_nama,ch076,오노의 희생으로 인한 여행의 대장을 제외한 이나리는 어려워할 필요 없다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch076,이리나: 야 잠만 우리 화장실 좀~!,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch076,이리나 : 아금방 갔다 올거야!,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch076,설효림: 역사적인 날인데 사진 좀 찍을까.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch076,이리나는 지수원이라 지나가 저새키 무슨 일이냐며 저새끼의 답을 기다린다고 했다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch080,이리나가 내 옆에 앉은 게 처음이냐는 질문에 박동은 그럴리가 없다고 답했다.,Benar,,1.0
+kobart_unit_multi_nama,ch080,지수원은 술은 어른에게 배워야 하며 술은 올바르게 취하는 법을 알아야 한다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch080,지수원은 너 술 먹었다고 난리를 치더니 취했다며 한모금을 마셨다.,Benar,,1.0
+kobart_unit_multi_nama,ch080,설효림: 너어무 좋다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch084,설민수는 설효림에게 혜영이네 지금 생파 중이라는데 거기나 낄 것 같다고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch084,"이리나는 설효, 형이 뭐라셔?",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch084,설효림: 지금 집에 온대..,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch084,설효림이 기차를 타도 설민수보다 무조건 늦는다고 하자 이리나는 기차가 없을 수도 있으니 어쩔 수 없다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch084,설효림은 집에 있어 봐야 테레비나 보고 있을텐데 너네는 짐 챙겼어 하면서 짐 챙기면 그냥 다 가야 한다며 남아 놀고 있다 한다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch084,설효림에게 이리나는 친구들이랑 여행 갔다 왔다며 그만두라고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch087,김인섭은 개학식에 갔다가 반장 인원체크를 하니 귀찮다고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch087,방학기간 실업계는 등교 안 하는걸 보며 배 많이 아팠을텐데 방학 때 집에서 쉬게 해줘요~ 방학이라고 두발검사 소홀했다지만 교직 지키는 녀석들이 이렇게 없나요?,Sebagian salah,Lainnya,0.5
+kobart_unit_multi_nama,ch087,빨리 슈시를 내보내 달라고!,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch087,홍애라: 눈부신 외모에 화려한 의상을 입고 무대에 올랐다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch087,홍애라: 슈시가 갑자기 서프라이즈- 하면서 두발검사를 했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_multi_nama,ch087,홍애라: 걸리면 귀밑 3cm가 걸리니 어딜 도망가냐며 아까 담배피던 ᄉᄁ 맞다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch092,이리나가 생일 선물이라며 선물이라며 장난을 치니 설효림이 너넨 없어 선물이라며 기뻐했고 지수원은 용돈이 없어 내년에는 줄게 있다며 남잔 준비 안했냐고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch092,"설효림: 얼빵이가 뭘 좀 아네, 박동: 노골적인 가수 선정이군",Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch092,설효림과 지수원은 애들이 다 어디갔는지 물었다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch092,설효림은 짠 것처럼 다 나갔다고 답했다.,Benar,,1.0
+kobart_unit_multi_nama,ch092,"설효림, 지수원, 설효림은 옷에도 묻었다고 하였다.",Sebagian salah,Lainnya,0.5
+kobart_unit_multi_nama,ch092,설효림이 집에 갔을 때 가방에는 가방을 담백하게 주었다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch092,지수원은 설효림을 칭찬하였다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch092,설효림의 대답은 담백했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch092,설효림은 설효림에게 너무 행복해서 강을 갈라 했는데 안 갈꺼라는 박동의 말에 한 두 시간만 더 놀아야 한다며 너도 잘 놀고 싶냐며 당구장을 갔다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch102,홍애라: 도 학교 안 다니는 사람들이다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch102,홍애라: 이 오빠 의외로 이런 사람들이랑 어울리는구나.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch102,"누군가: 인형은 뭐야, 내 선물인가?",Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch102,"홍애라: 접어라니까 아아~ 접어, 접으라구..",Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch102,홍애라 : 인기 ᄌᄂ 많으면서 접으라고요.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch102,"누군가: 니 빠가냐 최기량의 질문에 개 여우야, 이럴거면 끼 부리는 거 보여줄라고 했다.",Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch102,최기량의 눈이 꽤 이쁘다고 하자 최기량은 눈이 싸나운데 좋다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch102,최기량이 놀다 늦게 들어와서 늦게 온다고 하며 홍애라에게 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch112,설효림이 아는거 아무것도 없다고 하자 설효림은 아는거 쥐뿔도 없으면서 열받아 있다고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch112,지수원은 너 잘났으니 알아서 해 보라는 지씨의 말에 너 잘난 줄 알고 너도 잘났으니까 괜찮다고 답했다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch112,이리나는 멍충이래 ᄏᄏᄏ이리나: 다시 생각해도 웃겨~,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch112,설효림에게 이나리가 약을 질러서 개에게 화를 냈겠냐며 장난식으로 한 것도 아니고 설효림이 너무 예민하지 않았냐고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch112,지수원은 망하고 자실게 있는 사이였냐며 강 친구일 뿐이라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch112,지수원은 전교 1등을 위해 싸움 1등처럼 굴지 말라고 했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch122,지수원은 개가 돈 빌리고 다닐거 갈진 않은데 돈이 없다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch122,설효림은 돈 빌려달라며 누가 너한테 빌려주든 상관없다며 지수를 믿고 할거라고 하였다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch122,설효림은 저녁을 제대로 먹었고 전 재산은 초딩이라 말했다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch122,설효림: 2시에 계란 하나도 팔지 않았다고 했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch122,설효림의 말대로 가출한지 몇 시간밖에 안됐다고 했다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch122,설재림: 가출하지 않은지 몇 시간이 안 됐다.,Salah,Lainnya,0.0
+kobart_unit_multi_nama,ch122,설효림(속마음)은 식혜가 왜 맛있어 보이지 않냐며 먹고 싶다고 했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_multi_nama,ch122,설효림에게 냄새 때문에 욕먹는다고 하자 설효림이 냄새땜에 사준거니까 잘 먹을게라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch130,지수는 잘 그리는 거 같아서 잘 그릴 것이라 생각했는데 그림을 못 그렸다고 한다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch130,이리나는 박동에게 편지 써오라고 했다며 싫다고 떼쓰는 걸 억지로 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch130,이리나는 매부리코 새키에 대해 길게 썼다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi_nama,ch130,설효림이 얼빵이 증사라고 하자 이리나는 지수원의 초딩 그 자체였다며 웃겼다.,Benar,,1.0
+kobart_unit_multi_nama,ch130,"지수원은 원수지, 원수지의 이름이 원수지인지 물었고 원수지는 우연이라고 답했다.",Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch135,이리나는 원수리가 화장실 갔었는지 물었고 원수리는 건들지 말아야겠다고 했다.,Salah,Nama tidak dikenal,0.0
+kobart_unit_multi_nama,ch135,지수는 지수가 너네가 얘기한게 맞는거 같다는 지수의 말에 나좋아하는 것을 존중한다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch135,지수원은 인섭이 말대로 하는 게 맞는지 물었다.,Benar,,1.0
+kobart_unit_multi_nama,ch135,원수지는 원수지에게 번호 좀 알려주라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch135,설효림이 매점에 갔다 오냐 묻자 지수원은 갔다 오는 길이라고 답했다.,Benar,,1.0
+kobart_unit_multi_nama,ch135,설효림에게지수원은 넘어지겠다며 시끄러워했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch139,원수지는 열일곱이었지만 인생에서 가장 떨렸던 그날은 비가 오는 날이었다.,Benar,,1.0
+kobart_unit_multi_nama,ch139,원수지는 짝사랑한테 고백하는 날이라서 꿈에 나왔다고 말했다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch139,홍애라에게 고백할거면 치마 좀 접어서 올리고 치마를 접어서 올리라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch139,원수지는 원수지에게 이쁘다는 것을 알곤 있지만 예쁘장한 건 알곤 있었지만 이상하지 않아 안 꾸미고 다니며 안경을 썼다.,Tak bermakna,,0.0
+kobart_unit_multi_nama,ch143,지수원에 대한 이나리의 충격에 대해 지수원은 여자 애랑 커플이 되어 있으면 충격이라는 반응을 보였다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch143,설효림에게 고백할 때 좋아하는 것은 그림 때문에 혼날 때도 좋아했고 혼날 때 좋아했던 것이라 설효림이 추운데 설효림을 어떻게 생각하는지 알아도 설효림은 별로 없다,Sebagian salah,Lainnya,0.5
+kobart_unit_multi_nama,ch143,설효림: 우..울어?지수원: 진짜로 왜 갑자기 울었는지 설효림이 묻자지수원은 진짜로 울었다고 답했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi_nama,ch143,설효림과 지수원은 매점에 가본적이 없다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch143,설효림이 학교 와 본적이 없다고 하자 지수원은 배고프다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch150,화투는 마음으로 치는 것이며 절대 상대방의 눈을 보지 말라고 김 군가는 말했다.,Sebagian salah,Nama tidak dikenal,0.5
+kobart_unit_multi_nama,ch150,지수원은 방학동안 큰 키를 가져 반장이 된 것에 대해 알고 있는지 묻는 질문에 학교 반장보다 한참 큰 수치라 답했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch150,지수원은 방학 동안 한 번을 못 봤냐며 오노랑 또 같은 반이라며 넌 더 크다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch150,설효림은 얼빵이 체육복에 대해 묻는 지수를 보며 안 쪽팔리냐며 입지 말라고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch150,누군가는 겜방 쪼금만 하고 갈테니 빌려준 3천원이나 먼저 갚으라고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch150,누군가 김지은 머리 문은 거 봤냐며 진짜 귀여운 거 같다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch160,누군가는 우리 학교는 급식 빼놓고 다 쓰레기라고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch160,설효림과 이리나는 커플옷을 입는 날이 오다니 상상도 못해봤다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch160,박미진은 내일 부를 노래 가사에 헷갈리니까 절루 간다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch160,"설효림, 지수원에게 사진 가져오라는 설효림의 말에 지수원은 사진 좀 가지고 와달라고 하였다.",Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch160,지수원은 내가 특정 부분을 보는 걸 봤다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch160,강혁이 애인이랑 뽀뽀하는 것을 싫어하는 사람이 어딨냐 묻자 강혁은 여자치고 무뚝뚝한 편이라고 말했다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch170,설효림은 학교 끝나고 친구들이랑 오락실에 갔다가 칼국수를 먹었다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch170,설효림이 군대 간다고 시간 내서 외식 시켜주는데 뭐냐고 묻자 설효림은 사춘기 왔는지 물었다.,Benar,,1.0
+kobart_unit_multi_nama,ch170,설민수는 설효림이랑 살면 친구관계 끔찍하게 생각하는 애도 아니고 평생 할거 내가 다 했으니 그만둘 생각도 없었다고 말했다.,Sebagian salah,Lainnya,0.5
+kobart_unit_multi_nama,ch170,설효림에게 설효림은 엄마랑 뭔일 있는지 모르니 말 좀 그따위로 하지 말라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch170,설효림이 다 때려 뿌리라고 하자 지수원은 밥맛있게 먹고 왔다고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi_nama,ch185,설효림과 이리나는 과자 먹고 있으면서 뭔 과자를 또 샀다.,Salah,Tokoh tertukar,0.0
+kobart_unit_multi_nama,ch185,설효림: 너네 어머니 김치전 진짜 맛있다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch185,김진경은 요시키가 정답이었다며 대화할 주제를 찾았고 오인호: 넌 노래방에 있으니까.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch185,김진경: 아무리 얘라도 자기 관심사 얘기하는 건 좋아한다.,Benar,Salinan dialog,1.0
+kobart_unit_multi_nama,ch185,누군가는 민증을 위조해서라도 가져오라고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch185,누군가는 단속 뜨면 말해주니 당황하지 말고 비상구로 나가라고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch195,우범준은 양아치 짓인 거 인정할테니 사과를 하라고 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+kobart_unit_multi_nama,ch195,지수원은 낼 수 있는 용기의 최대치를 넘은 상태였다.,Benar,,1.0
+kobart_unit_multi_nama,ch195,안시후는 형이 무서워 사실대로 말할 수 없었다고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch195,임용진은 나의 후배에게 복수라도 하겠다는 것이냐며 사과를 했다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch195,임용진은 ᄌᄇ년아 여기 오지 말고 니네 동네ᄉᄀ ᄁ들이나 괴롭힌다며 히죽거리지 말라고 했다.,Benar,,1.0
+kobart_unit_multi_nama,ch210,박동은 이리나에게 딸기맛에 대해 하지 말라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch210,설효림은 비가 살을 빼야 한다고 하니 이리나는 예쁘다고 하였다.,Salah,Hubungan/alasan salah,0.0
+kobart_unit_multi_nama,ch210,누군가는 2학년에 강력이라는 오빠가 너무 잘생겼다고 고백했다.,Benar,,1.0
+kobart_unit_multi_nama,ch210,한성옥은 미니홈피 구경이나 하는 정도였는데 가까이서 마주쳤다.,Benar,,1.0
+kobart_unit_multi_nama,ch210,한성옥은 장난꾸러기 같았던 예전과는 달리 분위기가 달라졌다.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch210,한성옥은 너무 내 스타일 노래만 담겨있는데 빌려줄게.,Sebagian salah,Tokoh tertukar,0.5
+kobart_unit_multi_nama,ch210,박동은 주고 싶을 때 줘.,Benar,,1.0
+kobart_unit_multi_nama,ch210,한성옥: 그냥 돌려주는 것뿐이니까.,Benar,,1.0
