@@ -1,0 +1,29 @@
+﻿metode,chapter,kalimat,penilaian,jenis,skor
+textrank,ch075,설효림은 오늘 날씨 짱이다 그치~,Benar,Salinan dialog,1.0
+textrank,ch076,지수원은 좋아하는 여자애와 함게 놀러 갈 수 있다는 것에 대해 난복 받은 놈이다.,Benar,,1.0
+textrank,ch077,설효림은 대답 못할게 뭐가 있겠냐며 박동이 이리나 좋아하는 거 맞는지 물었다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch078,지수원은 너네가 가까워져야 내가 설효림이랑 한마디라도 더 얘기할 건덕지가 생긴다고 말했다.,Benar,,1.0
+textrank,ch079,지수원에 앉아있는 설효림에게 이리나는 지수원이 더럽다고 했다.,Sebagian salah,Lainnya,0.5
+textrank,ch080,지수원은 너 술 먹었다고 난리를 치더니 취했다며 한모금을 마셨다.,Benar,,1.0
+textrank,ch081,김인섭은 니가 제일 많이 먹지 않았냐며 혜원아 쟤 때려주라고 했다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch082,이리나는 이리나리를 좋아한다고 말해놓고 어떻게 나한테 어떻게 이러냐며 눈물을 흘렸다.,Sebagian salah,Nama tidak dikenal,0.5
+textrank,ch083,"설효림은 꿈같아, 시간 가는 게 슬플 정도로 들떠가지고.",Sebagian salah,Lainnya,0.5
+textrank,ch084,설효림에게 이리나는 친구들이랑 여행 갔다 왔다며 그만두라고 했다.,Benar,,1.0
+textrank,ch085,설효림은 아저씨에게 감사하고 다음에 또 놀러오라고 말했다.,Sebagian salah,Tokoh tertukar,0.5
+textrank,ch086,"쓰리형: 너라니, 오빠한테 길잖아.",Tak bermakna,,0.0
+textrank,ch087,방학기간 실업계는 등교 안 하는걸 보며 배 많이 아팠을텐데 방학 때 집에서 쉬게 해줘요~ 방학이라고 두발검사 소홀했다지만 교직 지키는 녀석들이 이렇게 없나요?,Sebagian salah,Lainnya,0.5
+textrank,ch088,강혁이 쓰리형에게 1년은 기른 뒷머리라고 하자 쓰리형은 제 자랑거리는 뒷머리라 했다.,Sebagian salah,Hubungan/alasan salah,0.5
+pemilih,ch075,첫 여름방학은 강제 보충수업을 진행했기 때문에 방학 전과 크게 다를 것이 없었다.,Benar,,1.0
+pemilih,ch076,설효림의 지지는 대단한 건 없으니 기대는 한다고 했다.,Tak bermakna,,0.0
+pemilih,ch077,설효림과 지수원은 인생의 모든 행복을 땡겨쓰고 있다.,Sebagian salah,Tokoh tertukar,0.5
+pemilih,ch078,지수원은 너네가 가까워져야 내가 설효림이랑 한마디라도 더 얘기할 건덕지가 생긴다고 말했다.,Benar,,1.0
+pemilih,ch079,김진경은 이성에게 홀딱 반해버린 순간이기도 했다.,Benar,,1.0
+pemilih,ch080,지수원은 너 술 먹었다고 난리를 치더니 취했다며 한모금을 마셨다.,Benar,,1.0
+pemilih,ch081,한 여학생이 자기 등을 누가 독독 건드리는 느낌을 받고 뒤를 돌아봤다.,Sebagian salah,Lainnya,0.5
+pemilih,ch082,이리나는 이리나리를 좋아한다고 말해놓고 어떻게 나한테 어떻게 이러냐며 눈물을 흘렸다.,Sebagian salah,Nama tidak dikenal,0.5
+pemilih,ch083,설효림과 지수원의 첫 패배가 싫지 않은 김진경이었다.,Salah,Tokoh tertukar,0.0
+pemilih,ch084,하루가 아쉬워 내일 갈테니 다음에 또 봐.,Benar,,1.0
+pemilih,ch085,설효림(속마음)은 불이 왜 켜져있는지 물었고 설효림은 맞다고 답했다.,Tak bermakna,,0.0
+pemilih,ch086,연예인이 몰래 학교로 잠입해 방학식 등으로 위장한 뒤 강당으로 학생들을 불러내 깜짝 콘서트를 진행하는 예능 프로그램이었다.,Benar,,1.0
+pemilih,ch087,홍애라: 슈시가 갑자기 서프라이즈- 하면서 두발검사를 했다.,Sebagian salah,Lainnya,0.5
+pemilih,ch088,강혁이 양아치 ᄉᄁ가 뭐 잘못했냐고 묻자 쓰리형은 머리 좀 길렀다고 양아치가 교복 좀 줄였다고 했다.,Sebagian salah,Tokoh tertukar,0.5
