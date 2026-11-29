@@ -24,7 +24,7 @@ Dibuat untuk proyek kuliah text mining & profil karakter.
 | `acuan/cek_namuwiki.csv` | Pencocokan 43 ringkasan acuan dengan uraian tokoh di namu.wiki (sesuai / sesuai sebagian / tidak dibahas) |
 | `adegan.py` | Memecah chapter menjadi unit adegan (rata-rata 5,4 per chapter, ≤ ±700 token) untuk ringkasan per adegan |
 | `cek_atribusi.py` | Penyaring kalimat abstraktif: buang potongan rusak dan kalimat yang pelakunya tertukar (dipakai `kobart_unit_cek`) |
-| `latih_adegan.py`, `acuan/adegan_latih.csv` | Percobaan fine-tune KoBART per adegan: 163 unit acuan dari 31 chapter latih (ditulis Claude, dengan nomor balon bukti) |
+| `latih_adegan.py`, `acuan/adegan_latih.csv` | Percobaan fine-tune KoBART per adegan: 806 unit acuan dari 151 chapter (163 unit di 31 chapter + 305 unit di 57 chapter, `acuan/rencana_adegan_300.txt`, + 338 unit di 63 chapter, `acuan/rencana_adegan_338.txt`; dipakai juga oleh `latih_t5.py`; ditulis Claude, dengan nomor balon bukti; tidak beririsan dengan 26 chapter uji dan ch001–016) |
 | `penting.py` → `acuan/*penting*.csv` | Label "penting" dari acuan: tiap anak kalimat acuan diselaraskan ke unit adegan dan ke balon buktinya (77 chapter latih saja) |
 | `pemilih.py` | Pemilih balon penting (KR-SBERT + regresi logistik, validasi silang per chapter; model di `model/pemilih/`, tidak di-commit): dipakai untuk memilih kalimat ringkasan arc `kobart_unit_cek` (di arc 2–6 tidak lebih baik dari TextRank), tidak untuk membuang balon |
 | `arc.csv` | Batas arc musim 1 (dari namu.wiki 별이삼샵/회차) |

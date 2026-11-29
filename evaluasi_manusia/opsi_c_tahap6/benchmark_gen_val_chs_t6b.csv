@@ -1,0 +1,8 @@
+﻿generator,seleksi,n,kal_per_unit,lolos_v6b_pct,compound_pct,exact_subj_match_pct,sim_gold,rouge_l_f1,mean_nli_win,ch_nonempty,macro0_proxy,micro_proxy
+T5-v6-Base,v1_rerank_v6b+tau_std,50,0.794,1.0,0.04,0.68,0.6427,0.4662,0.7086,12,0.4757,0.49
+T5-v8-Large-DPO,beam0_clean_v6b+tau_std,48,0.762,1.0,0.0,0.7708,0.6925,0.5117,0.6793,12,0.6174,0.5833
+T5-v9-Colloq-Large,beam0_clean_v6b+tau_std,38,0.603,1.0,0.0,0.8421,0.7243,0.5223,0.6729,12,0.6597,0.6974
+T5-v9L Primary + Cross-Verified Supplement,v9_primary_hybrid,45,0.714,1.0,0.0,0.8444,0.7286,0.5402,0.6914,12,0.6597,0.6889
+Dual-Dialog Consensus (v6+v9L),consensus_balanced,30,0.476,1.0,0.0,0.9,0.69,0.5179,0.763,12,0.684,0.75
+Tri-Gen Consensus (v6+v9L+v8L),consensus_balanced,40,0.635,1.0,0.0,0.9,0.6731,0.5082,0.7628,12,0.6104,0.65
+Tri-Gen Consensus (v6+v9L+v8L),consensus_high_prec,36,0.571,1.0,0.0,0.9167,0.6962,0.5284,0.7546,12,0.6646,0.7083

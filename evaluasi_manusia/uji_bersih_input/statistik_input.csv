@@ -1,0 +1,4 @@
+﻿mode,total_balon_awal,total_baris,baris_per_ch,total_token_kobart,token_per_ch,balon_dibuang,balon_digabung,turun_baris_pct,turun_token_pct
+asli,2030,2030,126.88,25739,1608.69,0,0,0.0,0.0
+bersih_gabung,2030,1248,78.0,21633,1352.06,37,745,38.52,15.95
+bersih_ketat,2030,1235,77.19,20665,1291.56,53,742,39.16,19.71

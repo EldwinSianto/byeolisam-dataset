@@ -1,0 +1,9 @@
+﻿model,mode,n_kalimat,kalimat_per_ch,skor_fakta,skor_fakta_ch,benar_per_ch,benar_bukan_salinan_per_ch,sebagian_pct,salah_pct,tokoh_tertukar_pct,salinan_dialog_pct,format_rusak_pct,saring
+KoBART,asli,60.0,10.0,0.4583,0.4375,3.6667,1.5,0.1833,0.45,0.2,0.35,0.2167,semua
+KoBART,bersih_gabung,53.0,8.8333,0.4245,0.3943,3.1667,1.6667,0.1321,0.5094,0.3208,0.2453,0.1321,semua
+T5-large,asli,60.0,10.0,0.375,0.3767,2.5,2.5,0.25,0.5,0.4833,0.0,0.0,semua
+T5-large,bersih_gabung,57.0,9.5,0.3509,0.3409,2.0,2.0,0.2807,0.5088,0.4737,0.0,0.0,semua
+KoBART,asli,48.0,8.0,0.5729,0.535,3.6667,1.5,0.2292,0.3125,0.1667,0.4375,0.1042,+ cek
+KoBART,bersih_gabung,40.0,6.6667,0.5625,0.535,3.1667,1.6667,0.175,0.35,0.2,0.325,0.075,+ cek
+T5-large,asli,40.0,6.6667,0.45,0.4354,2.1667,2.1667,0.25,0.425,0.35,0.0,0.0,+ cek
+T5-large,bersih_gabung,40.0,6.6667,0.3875,0.3544,1.5,1.5,0.325,0.45,0.375,0.0,0.0,+ cek

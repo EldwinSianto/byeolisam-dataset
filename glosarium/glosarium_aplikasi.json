@@ -1,0 +1,4213 @@
+{
+  "지수원": {
+    "nama_romawi": "Ji Suwon",
+    "kemunculan": {
+      "total_teks": 4585,
+      "jumlah_chapter": 193,
+      "rentang": "ch001..ch217",
+      "persen_pikiran": 34.3
+    },
+    "sifat_otomatis": "Tokoh Sudut Pandang (banyak monolog batin); Peragu / mudah gugup",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "응 [iya / ya (santai)] (93×), 으응 [eh, iya (ragu)] (20×), 아냐 [bukan / nggak kok] (29×), 아 [ah / aduh] (136×), 그림 [gambar] (14×), 헤헤 [hehe (tawa canggung)] (11×), 엥 (10×), 엉 [iya (logat santai)] (30×)",
+    "relasi": [
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 1029,
+        "sikap_utama": "Gugup / Mengagumi (Suka)",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "설효 [Seolhyo (panggilan singkat akrab)] (55×); 너 [kamu (informal)] (54×); 형 [abang (kakak laki-laki)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (4×)",
+        "kata_khas_relasi": "설효림 [Seol Hyorim] (85×), 설효 (53×), 으응 [eh, iya (ragu)] (13×), 좋다 (24×), 오빠 [kakak cowok] (5×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 37
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 136
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 23
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Gugup / Mengagumi (Suka)",
+            "n": 79
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Sungkan / Waspada",
+            "n": 194
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Teman Biasa / Netral",
+            "n": 147
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Peduli / Mendukung",
+            "n": 413
+          }
+        ]
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 531,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (33×); 야 [hei / eh (informal ke sebaya/bawah)] (13×); 친구 [teman (canggung/menyindir)] (8×); 니 [lo / kau (kasar informal)] (5×)",
+        "kata_khas_relasi": "박동 [Park Dong] (40×), 같다 (26×), 많다 (4×), 주다 (10×), 친구 [teman] (10×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 40
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Sungkan / Waspada",
+            "n": 137
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 63
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 39
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 86
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Teman Biasa / Netral",
+            "n": 34
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Menyukai / Hangat",
+            "n": 132
+          }
+        ]
+      },
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 221,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (11×); 니 [lo / kau (kasar informal)] (8×); 친구 [teman (canggung/menyindir)] (7×); 야 [hei / eh (informal ke sebaya/bawah)] (3×)",
+        "kata_khas_relasi": "인섭 (11×), 왜 (15×), 이 (4×), 죽이다 (4×), 줄이다 (5×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 52
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 59
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Teman Biasa / Netral",
+            "n": 10
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 17
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 19
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Teman Biasa / Netral",
+            "n": 17
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 47
+          }
+        ]
+      },
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 180,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (7×); 야 [hei / eh (informal ke sebaya/bawah)] (5×); 친구 [teman (canggung/menyindir)] (2×)",
+        "kata_khas_relasi": "이리나 [Lee Rina] (13×), 리나 (11×), 굳이 (3×), 여 (3×), 안녕 (4×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 27
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Peduli / Mendukung",
+            "n": 14
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 35
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Sungkan / Waspada",
+            "n": 18
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 46
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Menyukai / Hangat",
+            "n": 11
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 29
+          }
+        ]
+      },
+      {
+        "target_kr": "양진수",
+        "target_romawi": "Yang Jinsu",
+        "total_teks": 149,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (3×)",
+        "kata_khas_relasi": "양진수 [Yang Jinsu] (29×), 며칠 (3×), 학교 [sekolah] (4×), 속 (2×), 빵 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 51
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Teman Biasa / Netral",
+            "n": 95
+          }
+        ]
+      },
+      {
+        "target_kr": "이준현",
+        "target_romawi": "Lee Junhyeon",
+        "total_teks": 110,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (7×); 야 [hei / eh (informal ke sebaya/bawah)] (5×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×); 준현아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "야 [hei] (5×), 서울 (2×), 왁스 (2×), 준현 (6×), 바르다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Teman Biasa / Netral",
+            "n": 46
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 28
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 34
+          }
+        ]
+      },
+      {
+        "target_kr": "원수지",
+        "target_romawi": "Won Suji",
+        "total_teks": 104,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (11×); 수지아/야 [panggilan akrab] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (3×); 니 [lo / kau (kasar informal)] (3×)",
+        "kata_khas_relasi": "만화 [komik / manhwa] (4×), 연습장 [buku sketsa] (3×), 다니다 (5×), 많이 (5×), 수지 (8×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김진경",
+        "target_romawi": "Kim Jingyeong",
+        "total_teks": 70,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "진경아/야 [panggilan akrab] (3×); 너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "진경 (14×), 자식 (3×), 충격 (2×), 쓰다 (3×), 선글라스 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 12
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Menyukai / Hangat",
+            "n": 43
+          }
+        ]
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 68,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "너 [kamu (informal)] (3×); 대규아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "대규 (8×), 준비 (3×), 빌리다 (2×), 생기다 (2×), 돈 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 10
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Teman Biasa / Netral",
+            "n": 13
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 41
+          }
+        ]
+      },
+      {
+        "target_kr": "김지성",
+        "target_romawi": "Kim Jiseong",
+        "total_teks": 64,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (6×); 야 [hei / eh (informal ke sebaya/bawah)] (4×)",
+        "kata_khas_relasi": "상상 [khayalan] (3×), 기 (2×), 지성 (2×), 겜방 (2×), 야 [hei] (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 17
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 16
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 20
+          }
+        ]
+      },
+      {
+        "target_kr": "오인호",
+        "target_romawi": "Oh Inho",
+        "total_teks": 56,
+        "sikap_utama": "Menyukai / Hangat",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "오노 [Ono (julukan Oh Inho)] (15×); 너 [kamu (informal)] (5×); 야 [hei / eh (informal ke sebaya/bawah)] (4×)",
+        "kata_khas_relasi": "오노 (16×), 야 [hei] (5×), 미치다 (3×), 읍 (2×), 크 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Menyukai / Hangat",
+            "n": 11
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 26
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Sopan & Peduli",
+            "n": 11
+          }
+        ]
+      },
+      {
+        "target_kr": "마한결",
+        "target_romawi": "Ma Hangyeol",
+        "total_teks": 42,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "너 [kamu (informal)] (2×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "여보세요 (2×), 열 (2×), 마한결 (3×), 화 [amarah] (2×), 왜 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "강혁",
+        "target_romawi": "Kang Hyeok",
+        "total_teks": 33,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "느끼다 (2×), 괜찮다 [tidak apa-apa] (3×), 걸리다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Teman Biasa / Netral",
+            "n": 9
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 15
+          }
+        ]
+      },
+      {
+        "target_kr": "성희준",
+        "target_romawi": "Sung Huijun",
+        "total_teks": 28,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "뽀뽀 (2×), 희준 (3×), 충분히 (2×), 미안 [maaf] (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Peduli / Mendukung",
+            "n": 14
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 10
+          }
+        ]
+      },
+      {
+        "target_kr": "안시후",
+        "target_romawi": "An Sihu",
+        "total_teks": 26,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "보내다 (3×), 이유 (3×), 그만 (2×), 문자 (3×), 이상 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박미진",
+        "target_romawi": "Park Mijin",
+        "total_teks": 25,
+        "sikap_utama": "Menyukai / Hangat",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "아니야 (2×), 떨리다 (2×), 미진 (5×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김광운",
+        "target_romawi": "Kim Gwangun",
+        "total_teks": 23,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "사이 (2×), 사귀다 (2×), 사람 (2×), 왜 (2×), 안 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "정철규",
+        "target_romawi": "Jung Cheolgyu",
+        "total_teks": 18,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "정철규 (6×), 잔 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "최기량",
+        "target_romawi": "Choi Giryang",
+        "total_teks": 16,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "네 (3×), 얼굴 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "최진우",
+        "target_romawi": "Choi Jinu",
+        "total_teks": 16,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "진우 [Jinu] (2×)",
+        "kata_khas_relasi": "짱 (2×), 진우 (4×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김하랑",
+        "target_romawi": "Kim Harang",
+        "total_teks": 14,
+        "sikap_utama": "Menyukai / Hangat",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "항상 (3×), 아주 (2×), 빠르다 (2×), 하랑이 (5×), 김하랑 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "조우리",
+        "target_romawi": "Jo Uri",
+        "total_teks": 13,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "-",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "설효림": {
+    "nama_romawi": "Seol Hyorim",
+    "kemunculan": {
+      "total_teks": 3392,
+      "jumlah_chapter": 175,
+      "rentang": "ch001..ch213",
+      "persen_pikiran": 15.7
+    },
+    "sifat_otomatis": "Gaya bicara seimbang / natural",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "얼빵이 (34×), 오빠 [kakak cowok] (69×), 얼 (21×), 설민수 (19×), 엄마 (30×), 왜 (119×), 멍청 (8×), 오다 (117×)",
+    "relasi": [
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 902,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (62×); 야 [hei / eh (informal ke sebaya/bawah)] (39×); 얼빵이 [si bengong / polos] (33×); 니 [lo / kau (kasar informal)] (20×)",
+        "kata_khas_relasi": "얼빵이 (41×), 얼 (11×), 자다 (10×), 빵 (10×), 자르다 (8×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 23
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 85
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Teman Biasa / Netral",
+            "n": 10
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 72
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 187
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Sungkan / Waspada",
+            "n": 152
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 373
+          }
+        ]
+      },
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 394,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (11×); 너 [kamu (informal)] (10×); 니 [lo / kau (kasar informal)] (9×); 친구 [teman (canggung/menyindir)] (8×)",
+        "kata_khas_relasi": "이리나 [Lee Rina] (15×), 리나 (13×), 저러다 (3×), 손 (3×), 설마 (4×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 35
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 40
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 73
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Sungkan / Waspada",
+            "n": 36
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 91
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 21
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 98
+          }
+        ]
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 203,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (10×); 야 [hei / eh (informal ke sebaya/bawah)] (9×); 니 [lo / kau (kasar informal)] (6×); ㅅㄲ [brengsek / bocah (kasar disensor)] (3×)",
+        "kata_khas_relasi": "박동 [Park Dong] (18×), 같이 (5×), 좋아하다 [suka / menyukai] (5×), 많이 (5×), 여자 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 10
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Menyukai / Hangat",
+            "n": 58
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 18
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 29
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 26
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Teman Biasa / Netral",
+            "n": 28
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 34
+          }
+        ]
+      },
+      {
+        "target_kr": "최기량",
+        "target_romawi": "Choi Giryang",
+        "total_teks": 184,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "오빠 [oppa / kakak laki-laki] (8×); 친구 [teman (canggung/menyindir)] (4×); ㅅㄲ [brengsek / bocah (kasar disensor)] (3×)",
+        "kata_khas_relasi": "오빠 [kakak cowok] (18×), 눈 (7×), 예쁘다 [cantik] (3×), 연락 (3×), 달라지다 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설민수",
+        "target_romawi": "Seol Minsu",
+        "total_teks": 168,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "오빠 [oppa / kakak laki-laki] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (4×); 너 [kamu (informal)] (4×); 니 [lo / kau (kasar informal)] (3×)",
+        "kata_khas_relasi": "설민수 (21×), 이러다 (3×), 아빠 (3×), 쓰레기 (2×), 군대 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Teman Biasa / Netral",
+            "n": 44
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Teman Biasa / Netral",
+            "n": 13
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 32
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 69
+          }
+        ]
+      },
+      {
+        "target_kr": "김진경",
+        "target_romawi": "Kim Jingyeong",
+        "total_teks": 145,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (9×); 야 [hei / eh (informal ke sebaya/bawah)] (5×); 진경아/야 [panggilan akrab] (4×)",
+        "kata_khas_relasi": "진경 (7×), 엥 (2×), 중 (2×), 딩 (2×), 양아치 [preman / berandalan] (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 18
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 13
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 30
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 15
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 33
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 33
+          }
+        ]
+      },
+      {
+        "target_kr": "박미진",
+        "target_romawi": "Park Mijin",
+        "total_teks": 91,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "빡미 [Ppakmi (julukan Park Mijin)] (5×); 야 [hei / eh (informal ke sebaya/bawah)] (5×); 너 [kamu (informal)] (5×)",
+        "kata_khas_relasi": "소개팅 (3×), 빡미 (5×), 자리 (2×), 째다 (2×), 나대다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 33
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 26
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 31
+          }
+        ]
+      },
+      {
+        "target_kr": "양진수",
+        "target_romawi": "Yang Jinsu",
+        "total_teks": 80,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (5×); 너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "양진수 [Yang Jinsu] (17×), 돌다 (2×), 피다 (2×), 안경 (2×), 짜다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 30
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 45
+          }
+        ]
+      },
+      {
+        "target_kr": "설민수's mom",
+        "target_romawi": "Seol Minsu's mom",
+        "total_teks": 60,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "엄마 (11×), 오락실 (2×), 응응 (2×), 꼭 (2×), 올라오다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "홍애라",
+        "target_romawi": "Hong Aera",
+        "total_teks": 59,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (7×); 야 [hei / eh (informal ke sebaya/bawah)] (4×); 너 [kamu (informal)] (4×); 오빠 [oppa / kakak laki-laki] (3×)",
+        "kata_khas_relasi": "싸가지 (3×), 만나다 (2×), 학교 [sekolah] (3×), 홍애라 (2×), 사람 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 29
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 29
+          }
+        ]
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 49,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "이대규 (7×), 대규 (2×), 잘 (5×), 집중 (2×), 빌리다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Peduli / Mendukung",
+            "n": 9
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 24
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 8
+          }
+        ]
+      },
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 16,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "김인섭 [Kim Inseop] (2×), 추다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김지성",
+        "target_romawi": "Kim Jiseong",
+        "total_teks": 15,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "김지성 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "하이안",
+        "target_romawi": "Ha Ian",
+        "total_teks": 15,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (4×)",
+        "kata_khas_relasi": "-",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "박동": {
+    "nama_romawi": "Park Dong",
+    "kemunculan": {
+      "total_teks": 3294,
+      "jumlah_chapter": 171,
+      "rentang": "ch001..ch217",
+      "persen_pikiran": 17.2
+    },
+    "sifat_otomatis": "Kasar / temperamental",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "키 (69×), 신 (48×), 붕 (44×), 새키 (24×), 지수 (16×), 캬 (18×), 새꺄 (15×), 새캬 (14×)",
+    "relasi": [
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 682,
+        "sikap_utama": "Gugup / Mengagumi (Suka)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (36×); 너 [kamu (informal)] (24×); 니 [lo / kau (kasar informal)] (24×); 리나아/야 [panggilan akrab] (9×)",
+        "kata_khas_relasi": "리나 (17×), 이리나 [Lee Rina] (29×), 결혼 (8×), 먹다 (20×), 가다 (57×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 10
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 21
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 94
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 79
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Menyukai / Hangat",
+            "n": 205
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Teman Biasa / Netral",
+            "n": 33
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 240
+          }
+        ]
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 568,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (28×); 너 [kamu (informal)] (21×); 야 [hei / eh (informal ke sebaya/bawah)] (19×); 친구 [teman (canggung/menyindir)] (8×)",
+        "kata_khas_relasi": "지수원 [Ji Suwon] (28×), 지수 (15×), 수원 (9×), 기분 (6×), 만화 [komik / manhwa] (5×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 41
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 120
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Teman Biasa / Netral",
+            "n": 67
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Teman Biasa / Netral",
+            "n": 32
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 93
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Teman Biasa / Netral",
+            "n": 46
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 169
+          }
+        ]
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 259,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "설효 [Seolhyo (panggilan singkat akrab)] (48×); 야 [hei / eh (informal ke sebaya/bawah)] (18×); 너 [kamu (informal)] (10×); 니 [lo / kau (kasar informal)] (7×)",
+        "kata_khas_relasi": "설효 (51×), 설효림 [Seol Hyorim] (7×), 옆 (4×), 굳이 (4×), 하하 (6×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 20
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Sungkan / Waspada",
+            "n": 88
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 24
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 27
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 33
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 28
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 39
+          }
+        ]
+      },
+      {
+        "target_kr": "양진수",
+        "target_romawi": "Yang Jinsu",
+        "total_teks": 220,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (11×); 니 [lo / kau (kasar informal)] (11×); ㅅㄲ [brengsek / bocah (kasar disensor)] (10×); 너 [kamu (informal)] (10×)",
+        "kata_khas_relasi": "양진수 [Yang Jinsu] (17×), 이 (6×), 미안 [maaf] (3×), 꼭 (3×), 짜증 [kesal / jengkel] (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 47
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 173
+          }
+        ]
+      },
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 125,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (7×); 야 [hei / eh (informal ke sebaya/bawah)] (5×); 친구 [teman (canggung/menyindir)] (2×); 너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "물어보다 (3×), 학 (4×), 지랄 (3×), 쩔다 (3×), 찍다 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 28
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 11
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Peduli / Mendukung",
+            "n": 16
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 55
+          }
+        ]
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 125,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (6×); 너 [kamu (informal)] (3×); 니 [lo / kau (kasar informal)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×)",
+        "kata_khas_relasi": "대규 (5×), 그러게 (3×), 상황 (2×), 이대규 (3×), 싸움 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 37
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 15
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 20
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 30
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 20
+          }
+        ]
+      },
+      {
+        "target_kr": "성희준",
+        "target_romawi": "Sung Huijun",
+        "total_teks": 100,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (11×); 야 [hei / eh (informal ke sebaya/bawah)] (5×); ㅅㄲ [brengsek / bocah (kasar disensor)] (4×); 희준아/야 [panggilan akrab] (4×)",
+        "kata_khas_relasi": "희준 (8×), 성희준 (10×), 바로 (2×), 싸우다 (3×), 넘어가다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 46
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 13
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 41
+          }
+        ]
+      },
+      {
+        "target_kr": "김지성",
+        "target_romawi": "Kim Jiseong",
+        "total_teks": 80,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (4×); 니 [lo / kau (kasar informal)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×)",
+        "kata_khas_relasi": "김지성 (6×), 지성 (2×), 닥치다 (2×), 진경 (2×), 당연 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 36
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 14
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 16
+          }
+        ]
+      },
+      {
+        "target_kr": "정철규",
+        "target_romawi": "Jung Cheolgyu",
+        "total_teks": 46,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (3×)",
+        "kata_khas_relasi": "철규 (5×), 정철규 (7×), 그만 (3×), 버 (2×), 잘 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김광운",
+        "target_romawi": "Kim Gwangun",
+        "total_teks": 42,
+        "sikap_utama": "Hormat / Formal",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "형 [abang (kakak laki-laki)] (3×); 야 [hei / eh (informal ke sebaya/bawah)] (3×)",
+        "kata_khas_relasi": "형 [abang / kakak cowok] (5×), 마주치다 (2×), 잘 (4×), 얘기 (3×), 없다 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Hormat / Formal",
+            "n": 17
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Hormat tapi Sungkan / Terintimidasi",
+            "n": 23
+          }
+        ]
+      },
+      {
+        "target_kr": "김진경",
+        "target_romawi": "Kim Jingyeong",
+        "total_teks": 38,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "진경 (3×), 김진경 [Kim Jingyeong] (2×), 그렇게 (2×), 어쩌다 (2×), 하하 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "한성옥",
+        "target_romawi": "Han Seongok",
+        "total_teks": 36,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "주다 (3×), 한성옥 (4×), 먹다 (2×), 없다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "강혁",
+        "target_romawi": "Kang Hyeok",
+        "total_teks": 31,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (2×); 친구 [teman (canggung/menyindir)] (2×); 너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "띠껍 (2×), 반 (2×), 야야 (2×), 지나가다 (2×), 그래 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 10
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 19
+          }
+        ]
+      },
+      {
+        "target_kr": "임용진",
+        "target_romawi": "Lim Yongjin",
+        "total_teks": 26,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "패다 (3×), 잠 (2×), 이 (2×), 생각 [pikiran] (2×), 오다 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Hormat / Formal",
+            "n": 10
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Teman Biasa / Netral",
+            "n": 9
+          }
+        ]
+      },
+      {
+        "target_kr": "오인호",
+        "target_romawi": "Oh Inho",
+        "total_teks": 25,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "오노 [Ono (julukan Oh Inho)] (9×)",
+        "kata_khas_relasi": "오노 (11×), 버스 (2×), 타다 (2×), 아버지 (2×), 좀 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "조우리",
+        "target_romawi": "Jo Uri",
+        "total_teks": 17,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "커플 (2×), 욱 (2×), 친구 [teman] (2×), 우리 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "홍애라",
+        "target_romawi": "Hong Aera",
+        "total_teks": 16,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "찾다 (2×), 똥 (2×), 장난 (2×), 싸다 (2×), 같다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "안시후",
+        "target_romawi": "An Sihu",
+        "total_teks": 15,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "선배 [kakak kelas] (2×), 으 (2×), 대답 (2×), 보이다 (2×), 미치다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박미진",
+        "target_romawi": "Park Mijin",
+        "total_teks": 12,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "박미진 (2×), 쓰다 (2×), 없다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이준현",
+        "target_romawi": "Lee Junhyeon",
+        "total_teks": 12,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "같이 (3×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "이리나": {
+    "nama_romawi": "Lee Rina",
+    "kemunculan": {
+      "total_teks": 2011,
+      "jumlah_chapter": 136,
+      "rentang": "ch004..ch214",
+      "persen_pikiran": 11.0
+    },
+    "sifat_otomatis": "Berapi-api / lantang",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "수원 (37×), 쓰다 (39×), 체육복 (11×), 편지 (14×), 웅 (8×), 생일 (18×), 어떡하다 (16×), 증말 (6×)",
+    "relasi": [
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 606,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (31×); 니 [lo / kau (kasar informal)] (18×); 야 [hei / eh (informal ke sebaya/bawah)] (12×); 친구 [teman (canggung/menyindir)] (6×)",
+        "kata_khas_relasi": "박동 [Park Dong] (24×), 치다 (12×), 편지 (10×), 이쁘다 (8×), 사다 (11×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 15
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 26
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 74
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 60
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 170
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 38
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Peduli / Mendukung",
+            "n": 223
+          }
+        ]
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 421,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "설효 [Seolhyo (panggilan singkat akrab)] (31×); 너 [kamu (informal)] (28×); 야 [hei / eh (informal ke sebaya/bawah)] (12×); 효림아/야 [panggilan akrab] (8×)",
+        "kata_khas_relasi": "설효 (28×), 효림 (12×), 생일 (8×), 맘 (7×), 더 (10×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 38
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 34
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Peduli / Mendukung",
+            "n": 62
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 21
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Peduli / Mendukung",
+            "n": 127
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 16
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Sungkan / Waspada",
+            "n": 123
+          }
+        ]
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 152,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "수원아/야 [panggilan akrab] (20×); 야 [hei / eh (informal ke sebaya/bawah)] (9×); 너 [kamu (informal)] (8×); 얼빵이 [si bengong / polos] (6×)",
+        "kata_khas_relasi": "수원 (28×), 지수원 [Ji Suwon] (19×), 얼빵이 (6×), 별거 (4×), 그림 [gambar] (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Peduli / Mendukung",
+            "n": 24
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 10
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 15
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 21
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 34
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Menyukai / Hangat",
+            "n": 16
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 32
+          }
+        ]
+      },
+      {
+        "target_kr": "김진경",
+        "target_romawi": "Kim Jingyeong",
+        "total_teks": 143,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (12×); 진경아/야 [panggilan akrab] (6×); 야 [hei / eh (informal ke sebaya/bawah)] (4×)",
+        "kata_khas_relasi": "진경 (10×), 없다 (10×), 그치 (3×), 허세 (3×), 버스 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 34
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 27
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 32
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Teman Biasa / Netral",
+            "n": 9
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Hormat tapi Sungkan / Terintimidasi",
+            "n": 16
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 9
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 16
+          }
+        ]
+      },
+      {
+        "target_kr": "김광운",
+        "target_romawi": "Kim Gwangun",
+        "total_teks": 67,
+        "sikap_utama": "Menyukai / Hangat",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (3×); 광운아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "쪽팔리다 (2×), 다행 (2×), 웅 (3×), 예쁘다 [cantik] (3×), 김광운 (4×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박미진",
+        "target_romawi": "Park Mijin",
+        "total_teks": 49,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "빡미 [Ppakmi (julukan Park Mijin)] (4×)",
+        "kata_khas_relasi": "빡미 (4×), 영화 (3×), 없다 (5×), 울다 (2×), 돌리다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 21
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 12
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Peduli / Mendukung",
+            "n": 16
+          }
+        ]
+      },
+      {
+        "target_kr": "양진수",
+        "target_romawi": "Yang Jinsu",
+        "total_teks": 37,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (4×); 너 [kamu (informal)] (4×)",
+        "kata_khas_relasi": "양진수 [Yang Jinsu] (6×), 싸우다 (3×), 고르다 (2×), 같다 (4×), 야 [hei] (4×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 24
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 12
+          }
+        ]
+      },
+      {
+        "target_kr": "하이안",
+        "target_romawi": "Ha Ian",
+        "total_teks": 23,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "빨다 (2×), 빌리다 (3×), 가져오다 (2×), 기다리다 (2×), 체육복 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 16,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "-",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 15,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "김인섭 [Kim Inseop] (2×), 슬프다 (2×), 같다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김지성",
+        "target_romawi": "Kim Jiseong",
+        "total_teks": 12,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "김지성 (3×), 인사 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "김인섭": {
+    "nama_romawi": "Kim Inseop",
+    "kemunculan": {
+      "total_teks": 1027,
+      "jumlah_chapter": 88,
+      "rentang": "ch001..ch217",
+      "persen_pikiran": 10.2
+    },
+    "sifat_otomatis": "Gaya bicara seimbang / natural",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "빡미 (12×), 레골라스 (8×), 설효림 [Seol Hyorim] (16×), 혜원 (5×), 이준현 [Lee Junhyeon] (4×), 역할 (4×), 넘다 (6×), 냄새 (7×)",
+    "relasi": [
+      {
+        "target_kr": "박미진",
+        "target_romawi": "Park Mijin",
+        "total_teks": 226,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "빡미 [Ppakmi (julukan Park Mijin)] (12×); 너 [kamu (informal)] (12×); 니 [lo / kau (kasar informal)] (7×); 야 [hei / eh (informal ke sebaya/bawah)] (4×)",
+        "kata_khas_relasi": "빡미 (13×), 머리 [rambut / kepala] (5×), 키 (4×), 주 (5×), 넘다 (5×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 224,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "너 [kamu (informal)] (17×); 니 [lo / kau (kasar informal)] (11×); 야 [hei / eh (informal ke sebaya/bawah)] (9×); ㅅㄲ [brengsek / bocah (kasar disensor)] (9×)",
+        "kata_khas_relasi": "지수원 [Ji Suwon] (15×), 미치다 (7×), 애 (10×), 친하다 (5×), 이 (6×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 53
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 58
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 19
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 17
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Menyukai / Hangat",
+            "n": 18
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 52
+          }
+        ]
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 105,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (5×); 너 [kamu (informal)] (4×); 니 [lo / kau (kasar informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "박동 [Park Dong] (5×), 여친 (4×), 친구 [teman] (4×), 느낌 (2×), 모르다 (4×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 8
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Teman Biasa / Netral",
+            "n": 26
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 10
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Peduli / Mendukung",
+            "n": 10
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 45
+          }
+        ]
+      },
+      {
+        "target_kr": "이준현",
+        "target_romawi": "Lee Junhyeon",
+        "total_teks": 76,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (6×); 니 [lo / kau (kasar informal)] (3×); 야 [hei / eh (informal ke sebaya/bawah)] (2×); 너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "엉 [iya (logat santai)] (4×), 피다 (4×), 손 (2×), 담배 [rokok] (3×), 끊다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 27
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 13
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Peduli / Mendukung",
+            "n": 36
+          }
+        ]
+      },
+      {
+        "target_kr": "송세나",
+        "target_romawi": "Song Sena",
+        "total_teks": 46,
+        "sikap_utama": "Menyukai / Hangat",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "레골라스 (8×), 고백 (2×), 내리다 (2×), 송세나 (5×), 알다 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 37,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "설효 [Seolhyo (panggilan singkat akrab)] (15×); 너 [kamu (informal)] (3×); 효림아/야 [panggilan akrab] (3×); 야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "설효림 [Seol Hyorim] (17×), 알다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 26,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "이리나 [Lee Rina] (2×), 관심 (2×), 꿀 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "오인호",
+        "target_romawi": "Oh Inho",
+        "total_teks": 23,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "오노 [Ono (julukan Oh Inho)] (9×); 야 [hei / eh (informal ke sebaya/bawah)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (3×)",
+        "kata_khas_relasi": "오노 (10×), 죽이다 (2×), 하아 [hahh (menghela napas)] (2×), 운동 (2×), 끄 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 21,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "-",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김진경",
+        "target_romawi": "Kim Jingyeong",
+        "total_teks": 16,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (2×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "김진경 [Kim Jingyeong] (3×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "양진수": {
+    "nama_romawi": "Yang Jinsu",
+    "kemunculan": {
+      "total_teks": 916,
+      "jumlah_chapter": 52,
+      "rentang": "ch001..ch205",
+      "persen_pikiran": 22.8
+    },
+    "sifat_otomatis": "Tokoh Sudut Pandang (banyak monolog batin); Kasar / temperamental; Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "이 (12×), 아 [ah / aduh] (56×), 자퇴 (7×), 설효 (17×), 철규 (7×), 펴다 (4×), 어이 (4×), 설효림 [Seol Hyorim] (11×)",
+    "relasi": [
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 207,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (16×); ㅅㄲ [brengsek / bocah (kasar disensor)] (13×); 니 [lo / kau (kasar informal)] (10×); 너 [kamu (informal)] (4×)",
+        "kata_khas_relasi": "박동 [Park Dong] (12×), 하다 (32×), 가다 (14×), 빨리 (3×), 왜 (13×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 46
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 161
+          }
+        ]
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 93,
+        "sikap_utama": "Gugup / Mengagumi (Suka)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "설효 [Seolhyo (panggilan singkat akrab)] (28×); 너 [kamu (informal)] (6×); 야 [hei / eh (informal ke sebaya/bawah)] (4×); 형님 [abang / bos (sopan-akrab)] (2×)",
+        "kata_khas_relasi": "설효 (18×), 설효림 [Seol Hyorim] (12×), 화 [amarah] (4×), 효림 (3×), 좋아하다 [suka / menyukai] (5×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Menyukai / Hangat",
+            "n": 33
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Gugup / Mengagumi (Suka)",
+            "n": 57
+          }
+        ]
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 92,
+        "sikap_utama": "Menyukai / Hangat",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (8×); 너 [kamu (informal)] (6×); 니 [lo / kau (kasar informal)] (4×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×)",
+        "kata_khas_relasi": "지수원 [Ji Suwon] (14×), 수원 (7×), 줄이다 (4×), 끝나다 (2×), 여튼 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 39
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Menyukai / Hangat",
+            "n": 51
+          }
+        ]
+      },
+      {
+        "target_kr": "정철규",
+        "target_romawi": "Jung Cheolgyu",
+        "total_teks": 56,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (3×); 철규아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "철규 (6×), 아냐 [bukan / nggak kok] (3×), 정철규 (2×), 그냥 [cuma / gitu aja] (3×), 하하 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 42,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (6×); ㅅㄲ [brengsek / bocah (kasar disensor)] (3×)",
+        "kata_khas_relasi": "오다 (6×), 애 (2×), 어어 (2×), 일루 (2×), 먹다 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 27
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Teman Biasa / Netral",
+            "n": 15
+          }
+        ]
+      },
+      {
+        "target_kr": "성희준",
+        "target_romawi": "Sung Huijun",
+        "total_teks": 37,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "성희준 (4×), 무시 (3×), 싸우다 (2×), 희준 (2×), 놀다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김지성",
+        "target_romawi": "Kim Jiseong",
+        "total_teks": 29,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "쓰다 (2×), 김지성 (2×), 되다 (5×), 그냥 [cuma / gitu aja] (2×), 있다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "임용진",
+        "target_romawi": "Lim Yongjin",
+        "total_teks": 16,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "펴다 (2×), 걱정 [khawatir] (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 15,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "친구 [teman (canggung/menyindir)] (2×)",
+        "kata_khas_relasi": "아직 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설민수",
+        "target_romawi": "Seol Minsu",
+        "total_teks": 13,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "형 [abang (kakak laki-laki)] (2×)",
+        "kata_khas_relasi": "죄송 (3×), 형 [abang / kakak cowok] (2×), 가다 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "김진경": {
+    "nama_romawi": "Kim Jingyeong",
+    "kemunculan": {
+      "total_teks": 707,
+      "jumlah_chapter": 101,
+      "rentang": "ch004..ch213",
+      "persen_pikiran": 19.7
+    },
+    "sifat_otomatis": "Halus / jarang memaki; Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "오인호 [Oh Inho] (8×), 밍키 (5×), 리나 (11×), 산책 (3×), 빛 (3×), 김지성 (5×), 핑크 (3×), 강아지 (3×)",
+    "relasi": [
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 133,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "설효 [Seolhyo (panggilan singkat akrab)] (9×); 너 [kamu (informal)] (5×); 오빠 [oppa / kakak laki-laki] (3×); 효림아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "설효 (9×), 오빠 [kakak cowok] (6×), 미치다 (4×), 하다 (18×), 효림 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 21
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 11
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 24
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 15
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 36
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 21
+          }
+        ]
+      },
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 102,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "리나 (10×), 가다 (10×), 놀다 (3×), 사다 (3×), 어제 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 17
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 18
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 22
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 9
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 19
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Sopan & Peduli",
+            "n": 13
+          }
+        ]
+      },
+      {
+        "target_kr": "오인호",
+        "target_romawi": "Oh Inho",
+        "total_teks": 67,
+        "sikap_utama": "Gugup / Mengagumi (Suka)",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (6×)",
+        "kata_khas_relasi": "오인호 [Oh Inho] (11×), 이름 (2×), 힘들다 (2×), 크 (2×), 오 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 21
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Gugup / Mengagumi (Suka)",
+            "n": 43
+          }
+        ]
+      },
+      {
+        "target_kr": "박미진",
+        "target_romawi": "Park Mijin",
+        "total_teks": 62,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "빡미 [Ppakmi (julukan Park Mijin)] (6×); 너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "빡미 (7×), 친구 [teman] (2×), 나오다 (3×), 이대로 (2×), 졸업 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 62,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "수원아/야 [panggilan akrab] (7×); 너 [kamu (informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "수원 (9×), 지수원 [Ji Suwon] (5×), 빠지다 (2×), 힘 (2×), 야 [hei] (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 13
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Peduli / Mendukung",
+            "n": 32
+          }
+        ]
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 27,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "박동 [Park Dong] (5×), 그냥 [cuma / gitu aja] (2×), 학교 [sekolah] (2×), 말 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 26,
+        "sikap_utama": "Gugup / Mengagumi (Suka)",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "이대규 (2×), 왜 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 12,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "있다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "신수정",
+        "target_romawi": "Shin Sujeong",
+        "total_teks": 12,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "없다 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "박미진": {
+    "nama_romawi": "Park Mijin",
+    "kemunculan": {
+      "total_teks": 701,
+      "jumlah_chapter": 50,
+      "rentang": "ch068..ch217",
+      "persen_pikiran": 16.0
+    },
+    "sifat_otomatis": "Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "세나 (22×), 섭섭 (6×), 섭섭이 (6×), 남자 (13×), 여리다 (3×), 등신 (5×), 금연 (4×), 지수원 [Ji Suwon] (12×)",
+    "relasi": [
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 195,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "너 [kamu (informal)] (9×); ㅅㄲ [brengsek / bocah (kasar disensor)] (7×); 니 [lo / kau (kasar informal)] (7×); 야 [hei / eh (informal ke sebaya/bawah)] (4×)",
+        "kata_khas_relasi": "섭섭 (5×), 등신 (5×), 김인섭 [Kim Inseop] (5×), 주다 (5×), 궁금 (4×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 96,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (8×); 설효 [Seolhyo (panggilan singkat akrab)] (7×); 야 [hei / eh (informal ke sebaya/bawah)] (6×)",
+        "kata_khas_relasi": "설효 (7×), 학교 [sekolah] (4×), 남친 (5×), 못 (4×), 금연 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 36
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 24
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 31
+          }
+        ]
+      },
+      {
+        "target_kr": "김진경",
+        "target_romawi": "Kim Jingyeong",
+        "total_teks": 59,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "진경아/야 [panggilan akrab] (3×); 야 [hei / eh (informal ke sebaya/bawah)] (2×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "진경 (4×), 날 (3×), 앞 (2×), 손 (2×), 물어보다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "송세나",
+        "target_romawi": "Song Sena",
+        "total_teks": 43,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (2×); 세나아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "세나 (16×), 먹다 (2×), 기다리다 (2×), 들이대다 (2×), 개 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 41,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "찍다 (4×), 그치 (2×), 잘생기다 (3×), 먹다 (2×), 연습 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 12
+          },
+          {
+            "arc": "원수지 등장",
+            "sampai_chapter": "ch144",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 9
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 20
+          }
+        ]
+      },
+      {
+        "target_kr": "권혁주",
+        "target_romawi": "Kwon Hyeokju",
+        "total_teks": 37,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "원래 (2×), 약속 (2×), 괜찮다 [tidak apa-apa] (3×), 응 [iya / ya (santai)] (2×), 오다 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 28,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "수원아/야 [panggilan akrab] (3×); 너 [kamu (informal)] (2×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "지수원 [Ji Suwon] (12×), 학 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 12
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 10
+          }
+        ]
+      },
+      {
+        "target_kr": "신수정",
+        "target_romawi": "Shin Sujeong",
+        "total_teks": 19,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "설 (2×), 좀 (2×), 안 (4×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 13,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "-",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 12,
+        "sikap_utama": "Suka Menggoda / Menekan Kasar",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "박동 [Park Dong] (2×), 망하다 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "최기량": {
+    "nama_romawi": "Choi Giryang",
+    "kemunculan": {
+      "total_teks": 635,
+      "jumlah_chapter": 26,
+      "rentang": "ch065..ch121",
+      "persen_pikiran": 13.9
+    },
+    "sifat_otomatis": "Halus / jarang memaki",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "효림 (28×), 애라 (7×), 설레다 (5×), 누나 [kakak cewek] (8×), 바람 (7×), 광운 (4×), 대화 (6×), 시험 (5×)",
+    "relasi": [
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 253,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "효림아/야 [panggilan akrab] (19×); 너 [kamu (informal)] (16×); 친구 [teman (canggung/menyindir)] (8×); 야 [hei / eh (informal ke sebaya/bawah)] (3×)",
+        "kata_khas_relasi": "효림 (33×), 사다 (7×), 잠깐 (7×), 시험 (5×), 누나 [kakak cewek] (4×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "홍애라",
+        "target_romawi": "Hong Aera",
+        "total_teks": 67,
+        "sikap_utama": "Menyukai / Hangat",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (7×); 애라아/야 [panggilan akrab] (4×); 친구 [teman (canggung/menyindir)] (3×)",
+        "kata_khas_relasi": "애라 (5×), 어어 (4×), 생일 (2×), 잠 (2×), 동생 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김광운",
+        "target_romawi": "Kim Gwangun",
+        "total_teks": 34,
+        "sikap_utama": "Sopan & Peduli",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "너 [kamu (informal)] (2×); 광운아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "늦다 (2×), 아 [ah / aduh] (3×), 여친 (2×), 광운 (2×), 아니 [nggak / bukan] (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설민수",
+        "target_romawi": "Seol Minsu",
+        "total_teks": 24,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "악 (3×), 네 (2×), 아악 (2×), 맞다 (2×), 죄송 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 18,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "너 [kamu (informal)] (5×)",
+        "kata_khas_relasi": "수원 (8×), 형 [abang / kakak cowok] (2×), 놀다 (2×), 일단 (2×), 이름 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "홍애라": {
+    "nama_romawi": "Hong Aera",
+    "kemunculan": {
+      "total_teks": 561,
+      "jumlah_chapter": 30,
+      "rentang": "ch057..ch179",
+      "persen_pikiran": 32.1
+    },
+    "sifat_otomatis": "Tokoh Sudut Pandang (banyak monolog batin); Peragu / mudah gugup; Kasar / temperamental; Berapi-api / lantang",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "발 (12×), 오빠 [kakak cowok] (18×), 금연 (4×), 담배 [rokok] (9×), 안경 (4×), 인기 (3×), 빌리다 (5×), 불 (3×)",
+    "relasi": [
+      {
+        "target_kr": "최기량",
+        "target_romawi": "Choi Giryang",
+        "total_teks": 84,
+        "sikap_utama": "Gugup / Mengagumi (Suka)",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "아아 (3×), 그냥 [cuma / gitu aja] (3×), 으응 [eh, iya (ragu)] (2×), 울다 (2×), 끝 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 66,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "너 [kamu (informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (3×); 니 [lo / kau (kasar informal)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×)",
+        "kata_khas_relasi": "설효림 [Seol Hyorim] (5×), 뭐 (5×), 없다 (5×), 만나다 (2×), 윽 [ukh (kaget/tertekan)] (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 24
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 41
+          }
+        ]
+      },
+      {
+        "target_kr": "하이안",
+        "target_romawi": "Ha Ian",
+        "total_teks": 46,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×)",
+        "kata_khas_relasi": "옷 (2×), 다니다 (3×), 안 (6×), 나다 (4×), 이상 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Teman Biasa / Netral",
+            "n": 31
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 8
+          }
+        ]
+      },
+      {
+        "target_kr": "원수지",
+        "target_romawi": "Won Suji",
+        "total_teks": 33,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (6×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "쓰다 (4×), 고백 (3×), 안경 (4×), 꿈 (2×), 원수지 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "쓰리형",
+        "target_romawi": "Sseurihyeong",
+        "total_teks": 28,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "있다 (2×), 자퇴 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 27,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "이대규 (2×), 끅 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 15,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (2×); 너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "박동 [Park Dong] (2×), 잠 (2×), 주다 (2×), 불 (2×), 좀 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "설민수": {
+    "nama_romawi": "Seol Minsu",
+    "kemunculan": {
+      "total_teks": 521,
+      "jumlah_chapter": 32,
+      "rentang": "ch012..ch178",
+      "persen_pikiran": 19.2
+    },
+    "sifat_otomatis": "Gaya bicara seimbang / natural",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "엄마 (16×), 살다 (10×), 아빠 (8×), 따로 (4×), 설효림 [Seol Hyorim] (10×), 나가다 (11×), 편의점 (4×), 비키다 (4×)",
+    "relasi": [
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 140,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "설효 [Seolhyo (panggilan singkat akrab)] (10×); 야 [hei / eh (informal ke sebaya/bawah)] (7×); ㅅㄲ [brengsek / bocah (kasar disensor)] (5×); 니 [lo / kau (kasar informal)] (4×)",
+        "kata_khas_relasi": "설효림 [Seol Hyorim] (10×), 먹다 (11×), 남자 (5×), 뒤지다 (4×), 처먹다 (4×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 10
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Teman Biasa / Netral",
+            "n": 39
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 8
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Sungkan / Waspada",
+            "n": 19
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Peduli / Mendukung",
+            "n": 62
+          }
+        ]
+      },
+      {
+        "target_kr": "설민수's mom",
+        "target_romawi": "Seol Minsu's mom",
+        "total_teks": 51,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "친구 [teman (canggung/menyindir)] (3×)",
+        "kata_khas_relasi": "없다 (5×), 서로 (2×), 좋다 (2×), 친구 [teman] (3×), 보다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "최기량",
+        "target_romawi": "Choi Giryang",
+        "total_teks": 16,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "대화 (3×), 왜 (2×), 끼 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "성희준": {
+    "nama_romawi": "Sung Huijun",
+    "kemunculan": {
+      "total_teks": 513,
+      "jumlah_chapter": 35,
+      "rentang": "ch019..ch207",
+      "persen_pikiran": 11.7
+    },
+    "sifat_otomatis": "Kasar / temperamental",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "형 [abang / kakak cowok] (29×), 창범 (10×), 마한결 (7×), 싸우다 (15×), 철규 (6×), 계단 (3×), 패다 (8×), 삥 (3×)",
+    "relasi": [
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 89,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (4×); 형 [abang (kakak laki-laki)] (3×); 야 [hei / eh (informal ke sebaya/bawah)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (3×)",
+        "kata_khas_relasi": "엉 [iya (logat santai)] (5×), 잘 (6×), 박동 [Park Dong] (3×), 학교 [sekolah] (4×), 바로 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Sungkan / Waspada",
+            "n": 37
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 16
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 36
+          }
+        ]
+      },
+      {
+        "target_kr": "정철규",
+        "target_romawi": "Jung Cheolgyu",
+        "total_teks": 70,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (5×); 니 [lo / kau (kasar informal)] (5×); 너 [kamu (informal)] (4×)",
+        "kata_khas_relasi": "철규 (13×), 없다 (4×), 일어나다 (3×), 애 (8×), 크다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이창범",
+        "target_romawi": "Lee Changbeom",
+        "total_teks": 42,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "창범아/야 [panggilan akrab] (10×); 형 [abang (kakak laki-laki)] (9×); 친구 [teman (canggung/menyindir)] (2×)",
+        "kata_khas_relasi": "형 [abang / kakak cowok] (18×), 창범 (10×), 네 (4×), 그냥 [cuma / gitu aja] (3×), 나서다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "양진수",
+        "target_romawi": "Yang Jinsu",
+        "total_teks": 38,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (4×); 친구 [teman (canggung/menyindir)] (3×); 니 [lo / kau (kasar informal)] (3×); 진수아/야 [panggilan akrab] (3×)",
+        "kata_khas_relasi": "발 (3×), 기분 (2×), 딩 (2×), 빡 (2×), 진수 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "조우리",
+        "target_romawi": "Jo Uri",
+        "total_teks": 35,
+        "sikap_utama": "Suka Menggoda / Menekan Kasar",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (3×); 친구 [teman (canggung/menyindir)] (2×); 너 [kamu (informal)] (2×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "우리 (3×), 고백 (2×), 응 [iya / ya (santai)] (2×), 조용히 (2×), 있다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 21
+          },
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 10
+          }
+        ]
+      },
+      {
+        "target_kr": "마한결",
+        "target_romawi": "Ma Hangyeol",
+        "total_teks": 28,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "너 [kamu (informal)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×); 한결아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "마한결 (7×), 사과 (2×), 한결 (2×), 가다 (4×), 어제 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 22,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (3×); 너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "오케이 (2×), 그냥 [cuma / gitu aja] (2×), 있다 (2×), 가다 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "우범준",
+        "target_romawi": "Woo Beomjun",
+        "total_teks": 16,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "먹다 (2×), 짱 (2×), 들어가다 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "이대규": {
+    "nama_romawi": "Lee Daegyu",
+    "kemunculan": {
+      "total_teks": 460,
+      "jumlah_chapter": 86,
+      "rentang": "ch012..ch216",
+      "persen_pikiran": 8.3
+    },
+    "sifat_otomatis": "Gaya bicara seimbang / natural",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "인섭 (6×), 설효 (15×), 수원 (13×), 희준 (4×), 오노 (7×), 그만 (8×), 훨씬 (3×), 임마 (5×)",
+    "relasi": [
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 104,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (8×); 야 [hei / eh (informal ke sebaya/bawah)] (6×); 니 [lo / kau (kasar informal)] (5×); 친구 [teman (canggung/menyindir)] (3×)",
+        "kata_khas_relasi": "박동 [Park Dong] (10×), 왜 (9×), 되다 (8×), 야자 (2×), 짱 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Teman Biasa / Netral",
+            "n": 38
+          },
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 11
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 24
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 20
+          }
+        ]
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 67,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "너 [kamu (informal)] (6×); 수원아/야 [panggilan akrab] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (3×); 친구 [teman (canggung/menyindir)] (2×)",
+        "kata_khas_relasi": "수원 (12×), 일 (3×), 그러다 (2×), 앞 (2×), 때리다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Hormat tapi Sungkan / Terintimidasi",
+            "n": 9
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 36
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 9
+          }
+        ]
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 55,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "설효 [Seolhyo (panggilan singkat akrab)] (15×); 너 [kamu (informal)] (6×)",
+        "kata_khas_relasi": "설효 (16×), 어쩌다 (2×), 내다 (2×), 기분 (2×), 잘 (5×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "여름방학",
+            "sampai_chapter": "ch088",
+            "sikap": "Teman Biasa / Netral",
+            "n": 8
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 32
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 9
+          }
+        ]
+      },
+      {
+        "target_kr": "김지성",
+        "target_romawi": "Kim Jiseong",
+        "total_teks": 41,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (5×); 임마 [hei bocah / brengsek akrab (kasar santai)] (2×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×); 너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "비키다 (2×), 지성 (2×), 방 (2×), 진짜 [beneran / sungguh] (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 16
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 11
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Peduli / Mendukung",
+            "n": 8
+          }
+        ]
+      },
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 23,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (2×); 너 [kamu (informal)] (2×); 인섭아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "인섭 (6×), 그만 (4×), 김인섭 [Kim Inseop] (2×), 좋다 (2×), 보다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김진경",
+        "target_romawi": "Kim Jingyeong",
+        "total_teks": 19,
+        "sikap_utama": "Suka Menggoda / Menekan Kasar",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (3×)",
+        "kata_khas_relasi": "진경 (3×), 어 [eh / iya] (2×), 있다 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 19,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "이리나 [Lee Rina] (5×), 더 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "홍애라",
+        "target_romawi": "Hong Aera",
+        "total_teks": 17,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "라이터 (2×), 걸리다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "오인호",
+        "target_romawi": "Oh Inho",
+        "total_teks": 12,
+        "sikap_utama": "Sopan & Peduli",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "오노 [Ono (julukan Oh Inho)] (7×); 너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "오노 (7×), 와 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "김광운": {
+    "nama_romawi": "Kim Gwangun",
+    "kemunculan": {
+      "total_teks": 418,
+      "jumlah_chapter": 31,
+      "rentang": "ch056..ch214",
+      "persen_pikiran": 20.3
+    },
+    "sifat_otomatis": "Tokoh Sudut Pandang (banyak monolog batin); Peragu / mudah gugup",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "리나 (12×), 읽다 (6×), 기량 (5×), 이안 (4×), 효림 (10×), 연락 (6×), 피우다 (4×), 편지 (5×)",
+    "relasi": [
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 85,
+        "sikap_utama": "Menyukai / Hangat",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "친구 [teman (canggung/menyindir)] (3×); 니 [lo / kau (kasar informal)] (3×); 리나아/야 [panggilan akrab] (3×)",
+        "kata_khas_relasi": "리나 (20×), 읽다 (5×), 이리나 [Lee Rina] (3×), 이제 (3×), 여보 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "하이안",
+        "target_romawi": "Ha Ian",
+        "total_teks": 81,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "이안아/야 [panggilan akrab] (4×)",
+        "kata_khas_relasi": "어 [eh / iya] (6×), 피우다 (3×), 다 (4×), 이안 (4×), 저번 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 34,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "너 [kamu (informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (3×)",
+        "kata_khas_relasi": "주다 (2×), 마지막 (2×), 야 [hei] (2×), 맞다 (2×), 그래 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "이리나 결별",
+            "sampai_chapter": "ch074",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 8
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Sopan & Peduli",
+            "n": 25
+          }
+        ]
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 30,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (3×)",
+        "kata_khas_relasi": "수원 (5×), 죽다 (2×), 역 (3×), 생각 [pikiran] (3×), 불안 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "최기량",
+        "target_romawi": "Choi Giryang",
+        "total_teks": 26,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "여자 (2×), 기량 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 12,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "효림 (4×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "마한결": {
+    "nama_romawi": "Ma Hangyeol",
+    "kemunculan": {
+      "total_teks": 388,
+      "jumlah_chapter": 21,
+      "rentang": "ch180..ch204",
+      "persen_pikiran": 8.8
+    },
+    "sifat_otomatis": "Kasar / temperamental; Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "죽이다 (9×), 창범 (5×), 범준 (4×), 우범준 (4×), 쪼다 (3×), 인정 (4×), 발 (6×), 불쌍 (3×)",
+    "relasi": [
+      {
+        "target_kr": "우범준",
+        "target_romawi": "Woo Beomjun",
+        "total_teks": 68,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (6×); 니 [lo / kau (kasar informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (2×); 범준아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "재밌다 [seru / lucu] (3×), 처 (2×), 범준 (4×), 우범준 (4×), 잡히다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 37,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (3×); 너 [kamu (informal)] (3×); 니 [lo / kau (kasar informal)] (3×)",
+        "kata_khas_relasi": "닥치다 (2×), 사귀다 (2×), 까다 (2×), 야 [hei] (3×), 안 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이창범",
+        "target_romawi": "Lee Changbeom",
+        "total_teks": 36,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "형 [abang (kakak laki-laki)] (5×); 창범아/야 [panggilan akrab] (4×)",
+        "kata_khas_relasi": "형 [abang / kakak cowok] (11×), 창범 (7×), 네 (4×), 왜 (4×), 치다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "안시후",
+        "target_romawi": "An Sihu",
+        "total_teks": 22,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (3×)",
+        "kata_khas_relasi": "말다 (2×), 부르다 (2×), 새 (2×), 오다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "성희준",
+        "target_romawi": "Sung Huijun",
+        "total_teks": 21,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×); 희준아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "뭐 (2×), 성희준 (2×), 놓다 (2×), 아무리 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "임용진",
+        "target_romawi": "Lim Yongjin",
+        "total_teks": 20,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "-",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "이준현": {
+    "nama_romawi": "Lee Junhyeon",
+    "kemunculan": {
+      "total_teks": 369,
+      "jumlah_chapter": 31,
+      "rentang": "ch001..ch164",
+      "persen_pikiran": 12.2
+    },
+    "sifat_otomatis": "Kasar / temperamental",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "오노 (10×), 끊다 (4×), 인섭 (4×), 김인섭 [Kim Inseop] (4×), 가르치다 (3×), 꺄 (6×), 입장 (3×), 별로 (4×)",
+    "relasi": [
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 100,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (6×); ㅅㄲ [brengsek / bocah (kasar disensor)] (6×); 너 [kamu (informal)] (6×); 수원아/야 [panggilan akrab] (4×)",
+        "kata_khas_relasi": "수원 (5×), 미안 [maaf] (4×), 지수원 [Ji Suwon] (4×), 손 (3×), 있다 (12×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 37
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus tapi Peduli (Tsundere / Campur)",
+            "n": 34
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 28
+          }
+        ]
+      },
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 77,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (9×); ㅅㄲ [brengsek / bocah (kasar disensor)] (6×); 너 [kamu (informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (3×)",
+        "kata_khas_relasi": "피다 (6×), 김인섭 [Kim Inseop] (4×), 느낌 (2×), 끊다 (3×), 인섭 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 33
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 10
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Peduli / Mendukung",
+            "n": 34
+          }
+        ]
+      },
+      {
+        "target_kr": "오인호",
+        "target_romawi": "Oh Inho",
+        "total_teks": 32,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "오노 [Ono (julukan Oh Inho)] (9×); 야 [hei / eh (informal ke sebaya/bawah)] (4×); 너 [kamu (informal)] (4×)",
+        "kata_khas_relasi": "오노 (9×), 자다 (2×), 나다 (2×), 가다 (9×), 방 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 13
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 14
+          }
+        ]
+      }
+    ]
+  },
+  "안시후": {
+    "nama_romawi": "An Sihu",
+    "kemunculan": {
+      "total_teks": 345,
+      "jumlah_chapter": 19,
+      "rentang": "ch148..ch214",
+      "persen_pikiran": 25.2
+    },
+    "sifat_otomatis": "Tokoh Sudut Pandang (banyak monolog batin); Sopan & menjaga etika; Peragu / mudah gugup; Berapi-api / lantang",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "형 [abang / kakak cowok] (26×), 죄송 (5×), 손제호 (3×), 후회 (3×), 상황 (3×), 윽 [ukh (kaget/tertekan)] (4×), 구달 (3×), 예 (4×)",
+    "relasi": [
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 36,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "형 [abang (kakak laki-laki)] (3×)",
+        "kata_khas_relasi": "상황 (2×), 빵 (2×), 수원 (2×), 허세 (2×), 일 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "마한결",
+        "target_romawi": "Ma Hangyeol",
+        "total_teks": 27,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "손제호 (2×), 안 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 19,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "때리다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "정현성",
+        "target_romawi": "Jung Hyeonseong",
+        "total_teks": 18,
+        "sikap_utama": "Suka Menggoda / Menekan Kasar",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "찍다 (2×), 이쁘다 (2×), 있다 (5×), 보다 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "정철규": {
+    "nama_romawi": "Jung Cheolgyu",
+    "kemunculan": {
+      "total_teks": 335,
+      "jumlah_chapter": 16,
+      "rentang": "ch006..ch049",
+      "persen_pikiran": 6.3
+    },
+    "sifat_otomatis": "Kasar / temperamental; Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "들 (8×), 찢다 (3×), 국 (4×), 진 (4×), 풀다 (6×), 깝 (4×), 양진 (3×), 얼른 (5×)",
+    "relasi": [
+      {
+        "target_kr": "양진수",
+        "target_romawi": "Yang Jinsu",
+        "total_teks": 69,
+        "sikap_utama": "Suka Menggoda / Menekan Kasar",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (8×); 야 [hei / eh (informal ke sebaya/bawah)] (2×); 너 [kamu (informal)] (2×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "학교 [sekolah] (6×), 진 (4×), 같다 (5×), 양진수 [Yang Jinsu] (3×), 가다 (6×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "성희준",
+        "target_romawi": "Sung Huijun",
+        "total_teks": 42,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (5×); 니 [lo / kau (kasar informal)] (4×); 너 [kamu (informal)] (3×); 야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "치다 (4×), 성희준 (4×), 깝 (3×), 희준 (2×), 얘기 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 32,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (3×); 너 [kamu (informal)] (3×); 니 [lo / kau (kasar informal)] (3×); 야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "전화 (2×), 동네 (2×), 잘 (2×), 알다 (2×), 가 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김지성",
+        "target_romawi": "Kim Jiseong",
+        "total_teks": 13,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "-",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "원수지": {
+    "nama_romawi": "Won Suji",
+    "kemunculan": {
+      "total_teks": 322,
+      "jumlah_chapter": 19,
+      "rentang": "ch127..ch165",
+      "persen_pikiran": 13.7
+    },
+    "sifat_otomatis": "Peragu / mudah gugup; Halus / jarang memaki; Berapi-api / lantang",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "응 [iya / ya (santai)] (23×), 연습장 [buku sketsa] (4×), 으응 [eh, iya (ragu)] (7×), 그리다 (8×), 여 (3×), 수원 (8×), 하하 (4×), 앗 (3×)",
+    "relasi": [
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 107,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "수원아/야 [panggilan akrab] (7×); 너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "수원 (9×), 그리다 (6×), 보다 (9×), 안녕 (3×), 응 [iya / ya (santai)] (12×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "홍애라",
+        "target_romawi": "Hong Aera",
+        "total_teks": 24,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "눈 (2×), 어 [eh / iya] (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "김지성": {
+    "nama_romawi": "Kim Jiseong",
+    "kemunculan": {
+      "total_teks": 280,
+      "jumlah_chapter": 66,
+      "rentang": "ch019..ch201",
+      "persen_pikiran": 8.6
+    },
+    "sifat_otomatis": "Kasar / temperamental; Berapi-api / lantang",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "지수 (4×), 진 (3×), 박동 [Park Dong] (8×), 날 (4×), 죽이다 (4×), 계속 (4×), 캬 (3×), 양진수 [Yang Jinsu] (4×)",
+    "relasi": [
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 56,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (3×); 너 [kamu (informal)] (3×); 니 [lo / kau (kasar informal)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×)",
+        "kata_khas_relasi": "수원 (4×), 지수 (4×), 씨 (2×), 빨리 (2×), 그리다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Teman Biasa / Netral",
+            "n": 11
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 14
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Sungkan / Waspada",
+            "n": 21
+          }
+        ]
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 54,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (4×)",
+        "kata_khas_relasi": "박동 [Park Dong] (7×), 제일 (2×), 자다 (2×), 많이 (2×), 시간 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 20
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Teman Biasa / Netral",
+            "n": 15
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 14
+          }
+        ]
+      },
+      {
+        "target_kr": "이대규",
+        "target_romawi": "Lee Daegyu",
+        "total_teks": 45,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (3×)",
+        "kata_khas_relasi": "느낌 (2×), 커플 (2×), 모르다 (2×), 그래 (2×), 쓰다 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 16
+          },
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Tertekan / Kesal Diam-diam",
+            "n": 11
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 10
+          }
+        ]
+      },
+      {
+        "target_kr": "양진수",
+        "target_romawi": "Yang Jinsu",
+        "total_teks": 21,
+        "sikap_utama": "Suka Menggoda / Menekan Kasar",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "ㅅㄲ [brengsek / bocah (kasar disensor)] (4×)",
+        "kata_khas_relasi": "양진수 [Yang Jinsu] (3×), 미치다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 16,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "아프다 (2×), 설효 (2×), 다니다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 12,
+        "sikap_utama": "Suka Menggoda / Menekan Kasar",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "이리나 [Lee Rina] (2×), 애 (2×), 고백 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "이창범": {
+    "nama_romawi": "Lee Changbeom",
+    "kemunculan": {
+      "total_teks": 260,
+      "jumlah_chapter": 14,
+      "rentang": "ch046..ch205",
+      "persen_pikiran": 0.0
+    },
+    "sifat_otomatis": "Kasar / temperamental",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "마한결 (11×), 학년 (8×), 최진우 [Choi Jinu] (5×), 가오 (4×), 싸가지 (5×), 빡빡 (3×), 후배 (5×), 상 (5×)",
+    "relasi": [
+      {
+        "target_kr": "마한결",
+        "target_romawi": "Ma Hangyeol",
+        "total_teks": 46,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "한결아/야 [panggilan akrab] (8×); 너 [kamu (informal)] (5×); 니 [lo / kau (kasar informal)] (3×); ㅅㄲ [brengsek / bocah (kasar disensor)] (2×)",
+        "kata_khas_relasi": "마한결 (11×), 억울 (3×), 제대로 (2×), 앉다 (2×), 시비 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "성희준",
+        "target_romawi": "Sung Huijun",
+        "total_teks": 43,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (8×); ㅅㄲ [brengsek / bocah (kasar disensor)] (5×); 친구 [teman (canggung/menyindir)] (5×); 너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "성희준 (5×), 친구 [teman] (5×), 데이트 (2×), 구라 (2×), 이쁘다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "최진우",
+        "target_romawi": "Choi Jinu",
+        "total_teks": 27,
+        "sikap_utama": "Tertekan / Kesal Diam-diam",
+        "register_id": "Senior/Lebih Tinggi -> Sopan ('aku/gue - kamu/dik')",
+        "panggilan_khas": "진우 [Jinu] (6×); ㅅㄲ [brengsek / bocah (kasar disensor)] (4×); 니 [lo / kau (kasar informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "최진우 [Choi Jinu] (5×), 까다 (2×), 애 (2×), 함 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김다슬",
+        "target_romawi": "Kim Daseul",
+        "total_teks": 19,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "가다 (5×), 되다 (3×), 김다슬 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "임용진",
+        "target_romawi": "Lim Yongjin",
+        "total_teks": 13,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "새끼 [brengsek / bangsat (kasar)] (2×)",
+        "kata_khas_relasi": "크다 (2×), 들리다 (2×), 새끼 (2×), 안 (4×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "임용진": {
+    "nama_romawi": "Lim Yongjin",
+    "kemunculan": {
+      "total_teks": 213,
+      "jumlah_chapter": 36,
+      "rentang": "ch006..ch211",
+      "persen_pikiran": 1.4
+    },
+    "sifat_otomatis": "Kasar / temperamental; Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "지루 (6×), 자퇴 (5×), 철규 (5×), 진우 (4×), 학교 [sekolah] (12×), 패다 (6×), 정철규 (3×), 상관 (3×)",
+    "relasi": [
+      {
+        "target_kr": "강혁",
+        "target_romawi": "Kang Hyeok",
+        "total_teks": 40,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (5×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "지루 (6×), 지금 (3×), 매점 [kantin kecil / koperasi] (2×), 빨리 (2×), 야자 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 11
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 11
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 10
+          }
+        ]
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 25,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (4×); 친구 [teman (canggung/menyindir)] (2×)",
+        "kata_khas_relasi": "박동 [Park Dong] (7×), 끼 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "양진수",
+        "target_romawi": "Yang Jinsu",
+        "total_teks": 16,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (3×)",
+        "kata_khas_relasi": "자르다 (2×), 땡큐 (2×), 있다 (2×), 양진수 [Yang Jinsu] (2×), 안 (5×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "마한결",
+        "target_romawi": "Ma Hangyeol",
+        "total_teks": 15,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "사과 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "강혁": {
+    "nama_romawi": "Kang Hyeok",
+    "kemunculan": {
+      "total_teks": 195,
+      "jumlah_chapter": 36,
+      "rentang": "ch006..ch205",
+      "persen_pikiran": 1.0
+    },
+    "sifat_otomatis": "Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "진우 (7×), 주인공 (4×), 수원 (11×), 시후 (3×), 지루 (3×), 내일 (4×), 지내다 (4×), 냄새 (3×)",
+    "relasi": [
+      {
+        "target_kr": "임용진",
+        "target_romawi": "Lim Yongjin",
+        "total_teks": 40,
+        "sikap_utama": "Suka Menggoda / Menekan Kasar",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (4×); 너 [kamu (informal)] (4×); ㅅㄲ [brengsek / bocah (kasar disensor)] (3×)",
+        "kata_khas_relasi": "지루 (3×), 남 (2×), 주인공 (3×), 어쩌다 (2×), 주먹 (2×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "짝사랑 시작",
+            "sampai_chapter": "ch016",
+            "sikap": "Suka Menggoda / Menekan Kasar",
+            "n": 14
+          },
+          {
+            "arc": "양진수와의 갈등",
+            "sampai_chapter": "ch055",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 12
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Ketus / Bermusuhan",
+            "n": 10
+          }
+        ]
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 33,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "수원아/야 [panggilan akrab] (8×); 친구 [teman (canggung/menyindir)] (2×); 너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "수원 (11×), 생일 (3×), 뽀 (2×), 오케이 (2×), 되다 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 22,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (3×)",
+        "kata_khas_relasi": "담배 [rokok] (2×), 만화 [komik / manhwa] (2×), 박동 [Park Dong] (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "하이안": {
+    "nama_romawi": "Ha Ian",
+    "kemunculan": {
+      "total_teks": 193,
+      "jumlah_chapter": 24,
+      "rentang": "ch057..ch214",
+      "persen_pikiran": 3.1
+    },
+    "sifat_otomatis": "Peragu / mudah gugup; Halus / jarang memaki",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "오빠 [kakak cowok] (18×), 응 [iya / ya (santai)] (21×), 콜록 (3×), 연락 (4×), 좋다 (9×), 여친 (4×), 담배 [rokok] (4×), 으응 [eh, iya (ragu)] (3×)",
+    "relasi": [
+      {
+        "target_kr": "김광운",
+        "target_romawi": "Kim Gwangun",
+        "total_teks": 73,
+        "sikap_utama": "Sopan & Peduli",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "오빠 [oppa / kakak laki-laki] (5×); 친구 [teman (canggung/menyindir)] (2×)",
+        "kata_khas_relasi": "오빠 [kakak cowok] (11×), 여친 (4×), 미안 [maaf] (3×), 콜록 (3×), 집 (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "홍애라",
+        "target_romawi": "Hong Aera",
+        "total_teks": 31,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "약속 (2×), 음 (2×), 딱히 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이리나",
+        "target_romawi": "Lee Rina",
+        "total_teks": 17,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "먹다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 14,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (2×); 효림아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "효림 (2×), 말 (3×), 어 [eh / iya] (3×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "오인호": {
+    "nama_romawi": "Oh Inho",
+    "kemunculan": {
+      "total_teks": 158,
+      "jumlah_chapter": 40,
+      "rentang": "ch002..ch185",
+      "persen_pikiran": 17.7
+    },
+    "sifat_otomatis": "Gaya bicara seimbang / natural",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "운동 (5×), 요시키 (3×), 더 (10×), 하다 (24×), 되다 (8×), 나오다 (3×), 생각 [pikiran] (3×), 없다 (5×)",
+    "relasi": [
+      {
+        "target_kr": "김진경",
+        "target_romawi": "Kim Jingyeong",
+        "total_teks": 45,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "더 (7×), 노래 (3×), 다시 (2×), 요시키 (3×), 잠재력 (3×)",
+        "evolusi_per_arc": [
+          {
+            "arc": "최기량 등장",
+            "sampai_chapter": "ch127",
+            "sikap": "Akrab & Suka Bercanda",
+            "n": 11
+          },
+          {
+            "arc": "시즌 2 / Musim 2",
+            "sampai_chapter": "ch217",
+            "sikap": "Teman Biasa / Netral",
+            "n": 32
+          }
+        ]
+      },
+      {
+        "target_kr": "지수원",
+        "target_romawi": "Ji Suwon",
+        "total_teks": 26,
+        "sikap_utama": "Ketus tapi Peduli (Tsundere / Campur)",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "저질 (2×), 킹오브 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "이준현",
+        "target_romawi": "Lee Junhyeon",
+        "total_teks": 23,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "자르다 (2×), 쓰다 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 17,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Sopan ('aku - kamu')",
+        "panggilan_khas": "친구 [teman (canggung/menyindir)] (3×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "친구 [teman] (3×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 15,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "공부 (2×), 끄응 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "설민수's mom": {
+    "nama_romawi": "Seol Minsu's mom",
+    "kemunculan": {
+      "total_teks": 141,
+      "jumlah_chapter": 10,
+      "rentang": "ch168..ch182",
+      "persen_pikiran": 0.7
+    },
+    "sifat_otomatis": "Halus / jarang memaki",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "엄마 (15×), 아들 (6×), 시간 (9×), 가족 (3×), 민수 (5×), 날 (5×), 주말 (4×), 이번 (4×)",
+    "relasi": [
+      {
+        "target_kr": "설효림",
+        "target_romawi": "Seol Hyorim",
+        "total_teks": 64,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "오빠 [oppa / kakak laki-laki] (2×); 너 [kamu (informal)] (2×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "시간 (7×), 림 (7×), 효림 (4×), 얼른 (3×), 오빠 [kakak cowok] (4×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "설민수",
+        "target_romawi": "Seol Minsu",
+        "total_teks": 47,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (7×); 야 [hei / eh (informal ke sebaya/bawah)] (2×); 민수아/야 [panggilan akrab] (2×)",
+        "kata_khas_relasi": "민수 (5×), 늦다 (2×), 데리다 (2×), 저녁 (2×), 으응 [eh, iya (ragu)] (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "우범준": {
+    "nama_romawi": "Woo Beomjun",
+    "kemunculan": {
+      "total_teks": 89,
+      "jumlah_chapter": 10,
+      "rentang": "ch183..ch204",
+      "persen_pikiran": 0.0
+    },
+    "sifat_otomatis": "Gaya bicara seimbang / natural",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "짓 (3×), 보내다 (3×), 일 (6×), 그만 (4×), 생각 [pikiran] (5×), 없다 (6×), 형 [abang / kakak cowok] (3×), 안 (10×)",
+    "relasi": [
+      {
+        "target_kr": "마한결",
+        "target_romawi": "Ma Hangyeol",
+        "total_teks": 42,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (6×); 니 [lo / kau (kasar informal)] (3×)",
+        "kata_khas_relasi": "야 [hei] (6×), 보내다 (3×), 그러게 (2×), 진정 (2×), 사과 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "성희준",
+        "target_romawi": "Sung Huijun",
+        "total_teks": 16,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "성희준 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "한성옥": {
+    "nama_romawi": "Han Seongok",
+    "kemunculan": {
+      "total_teks": 88,
+      "jumlah_chapter": 7,
+      "rentang": "ch208..ch217",
+      "persen_pikiran": 47.7
+    },
+    "sifat_otomatis": "Tokoh Sudut Pandang (banyak monolog batin); Peragu / mudah gugup; Halus / jarang memaki",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "그대로 (4×), 오빠 [kakak cowok] (4×), 응 [iya / ya (santai)] (5×), 있다 (5×), 좋다 (3×), 그냥 [cuma / gitu aja] (3×), 하다 (4×), 가다 (3×)",
+    "relasi": [
+      {
+        "target_kr": "박동",
+        "target_romawi": "Park Dong",
+        "total_teks": 25,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "바로 (2×), 응 [iya / ya (santai)] (3×), 발견 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "송세나": {
+    "nama_romawi": "Song Sena",
+    "kemunculan": {
+      "total_teks": 76,
+      "jumlah_chapter": 10,
+      "rentang": "ch158..ch217",
+      "persen_pikiran": 1.3
+    },
+    "sifat_otomatis": "Halus / jarang memaki; Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "김인섭 [Kim Inseop] (4×), 빡미 (4×), 웃기다 (4×), 어울리다 (3×), 응 [iya / ya (santai)] (6×), 아냐 [bukan / nggak kok] (3×), 같다 (4×), 먹다 (3×)",
+    "relasi": [
+      {
+        "target_kr": "김인섭",
+        "target_romawi": "Kim Inseop",
+        "total_teks": 29,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (4×); 야 [hei / eh (informal ke sebaya/bawah)] (2×)",
+        "kata_khas_relasi": "김인섭 [Kim Inseop] (4×), 어울리다 (3×), 진정 (2×), 야아 (2×), 섭섭이 (2×)",
+        "evolusi_per_arc": []
+      },
+      {
+        "target_kr": "박미진",
+        "target_romawi": "Park Mijin",
+        "total_teks": 26,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "빡미 [Ppakmi (julukan Park Mijin)] (4×); 너 [kamu (informal)] (2×)",
+        "kata_khas_relasi": "빡미 (4×), 다행 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "쓰리형": {
+    "nama_romawi": "Sseurihyeong",
+    "kemunculan": {
+      "total_teks": 67,
+      "jumlah_chapter": 3,
+      "rentang": "ch086..ch088",
+      "persen_pikiran": 1.5
+    },
+    "sifat_otomatis": "Sopan & menjaga etika",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "자르다 (5×), 길다 (3×), 양아치 [preman / berandalan] (3×), 머리 [rambut / kepala] (5×), 주다 (3×), 학교 [sekolah] (3×), 같다 (3×), 야 [hei] (3×)",
+    "relasi": [
+      {
+        "target_kr": "홍애라",
+        "target_romawi": "Hong Aera",
+        "total_teks": 27,
+        "sikap_utama": "Sungkan / Waspada",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (3×)",
+        "kata_khas_relasi": "주다 (3×), 담배 [rokok] (2×), 피다 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "권혁주": {
+    "nama_romawi": "Kwon Hyeokju",
+    "kemunculan": {
+      "total_teks": 63,
+      "jumlah_chapter": 4,
+      "rentang": "ch209..ch215",
+      "persen_pikiran": 22.2
+    },
+    "sifat_otomatis": "Tokoh Sudut Pandang (banyak monolog batin); Halus / jarang memaki; Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "용인 (3×), 머리 [rambut / kepala] (5×), 으응 [eh, iya (ragu)] (3×), 괜찮다 [tidak apa-apa] (4×), 오늘 (3×), 애 (3×), 보다 (4×), 하다 (9×)",
+    "relasi": [
+      {
+        "target_kr": "박미진",
+        "target_romawi": "Park Mijin",
+        "total_teks": 40,
+        "sikap_utama": "Akrab & Suka Bercanda",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "너 [kamu (informal)] (3×)",
+        "kata_khas_relasi": "으응 [eh, iya (ragu)] (3×), 멋있다 (2×), 목소리 (2×), 미진 (2×), 괜찮다 [tidak apa-apa] (4×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "최진우": {
+    "nama_romawi": "Choi Jinu",
+    "kemunculan": {
+      "total_teks": 61,
+      "jumlah_chapter": 20,
+      "rentang": "ch006..ch205",
+      "persen_pikiran": 0.0
+    },
+    "sifat_otomatis": "Sopan & menjaga etika; Halus / jarang memaki",
+    "gaya_bahasa_id": "Sopan / menghormati ('saya - Kak/Bapak/Ibu')",
+    "kata_khas": "무조건 (3×), 여보세요 (3×), 반 (4×), 보다 (7×), 오다 (7×), 다니다 (3×), 잘 (3×), 가다 (5×)",
+    "relasi": [
+      {
+        "target_kr": "이창범",
+        "target_romawi": "Lee Changbeom",
+        "total_teks": 17,
+        "sikap_utama": "Hormat tapi Sungkan / Terintimidasi",
+        "register_id": "Hormat -> Akrab/Senior ('saya - Kak/Senior')",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "여보세요 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "조우리": {
+    "nama_romawi": "Jo Uri",
+    "kemunculan": {
+      "total_teks": 58,
+      "jumlah_chapter": 13,
+      "rentang": "ch019..ch171",
+      "persen_pikiran": 3.4
+    },
+    "sifat_otomatis": "Sopan & menjaga etika",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "오빠 [kakak cowok] (23×), 괜찮다 [tidak apa-apa] (3×), 맞다 (5×), 보다 (5×), 아 [ah / aduh] (4×)",
+    "relasi": [
+      {
+        "target_kr": "성희준",
+        "target_romawi": "Sung Huijun",
+        "total_teks": 34,
+        "sikap_utama": "Gugup / Mengagumi (Suka)",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "오빠 [oppa / kakak laki-laki] (6×)",
+        "kata_khas_relasi": "엄청 (2×), 전화 (2×), 걱정 [khawatir] (2×), 멋있다 (3×), 놀다 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "김다슬": {
+    "nama_romawi": "Kim Daseul",
+    "kemunculan": {
+      "total_teks": 51,
+      "jumlah_chapter": 7,
+      "rentang": "ch196..ch205",
+      "persen_pikiran": 7.8
+    },
+    "sifat_otomatis": "Gaya bicara seimbang / natural",
+    "gaya_bahasa_id": "Santai akrab sebaya ('aku - kamu' / 'gue - lo' ringan)",
+    "kata_khas": "등신 (3×), 같다 (5×), 되다 (3×), 진짜 [beneran / sungguh] (3×), 알다 (3×), 야 [hei] (3×), 가다 (4×), 안 (3×)",
+    "relasi": [
+      {
+        "target_kr": "이창범",
+        "target_romawi": "Lee Changbeom",
+        "total_teks": 24,
+        "sikap_utama": "Teman Biasa / Netral",
+        "register_id": "Santai Akrab ('aku - kamu' / 'gue - lo' ringan)",
+        "panggilan_khas": "야 [hei / eh (informal ke sebaya/bawah)] (2×); 니 [lo / kau (kasar informal)] (2×)",
+        "kata_khas_relasi": "바 (2×), 학년 (2×), 이창범 (2×), 싸우다 (2×), 치다 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "신수정": {
+    "nama_romawi": "Shin Sujeong",
+    "kemunculan": {
+      "total_teks": 50,
+      "jumlah_chapter": 10,
+      "rentang": "ch071..ch165",
+      "persen_pikiran": 2.0
+    },
+    "sifat_otomatis": "Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "정도 (3×), 키 (3×), 애 (4×), 말 (4×), 좀 (3×), 있다 (3×), 알다 (3×), 아 [ah / aduh] (3×)",
+    "relasi": [
+      {
+        "target_kr": "박미진",
+        "target_romawi": "Park Mijin",
+        "total_teks": 22,
+        "sikap_utama": "Peduli / Mendukung",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "애 (4×), 니 (2×)",
+        "evolusi_per_arc": []
+      }
+    ]
+  },
+  "정현성": {
+    "nama_romawi": "Jung Hyeonseong",
+    "kemunculan": {
+      "total_teks": 37,
+      "jumlah_chapter": 4,
+      "rentang": "ch148..ch214",
+      "persen_pikiran": 0.0
+    },
+    "sifat_otomatis": "Sopan & menjaga etika; Kasar / temperamental; Ekspresif & suka bercanda",
+    "gaya_bahasa_id": "Kasar / blak-blakan ('gue - lo')",
+    "kata_khas": "야자 (3×), 형 [abang / kakak cowok] (6×), 맞다 (4×), 아 [ah / aduh] (5×), 하다 (3×)",
+    "relasi": [
+      {
+        "target_kr": "안시후",
+        "target_romawi": "An Sihu",
+        "total_teks": 16,
+        "sikap_utama": "Ketus / Bermusuhan",
+        "register_id": "Kasar / Ketus ('gue - lo' keras)",
+        "panggilan_khas": "-",
+        "kata_khas_relasi": "-",
+        "evolusi_per_arc": []
+      }
+    ]
+  }
+}

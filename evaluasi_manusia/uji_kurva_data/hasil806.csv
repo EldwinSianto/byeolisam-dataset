@@ -1,0 +1,4 @@
+﻿n_unit,seed,epoch_terbaik,loss_val,kalimat_per_ch,lolos_per_ch,terverifikasi_per_ch,lolos_dr_yg_dicek,sim_kal,uji_kalimat_per_ch,uji_lolos_per_ch,uji_terverifikasi_per_ch,uji_lolos_dr_yg_dicek
+781,0,2,1.3902,9.4375,6.25,4.9375,0.627,0.0958,9.1154,6.0769,5.2692,0.6343
+781,1,2,1.36,8.0,5.0625,4.5,0.6154,0.094,7.5385,5.1538,4.3846,0.6514
+781,2,2,1.3987,8.8125,5.8125,5.0,0.6349,0.1031,8.2692,5.5,4.9231,0.64

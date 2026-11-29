@@ -1,0 +1,67 @@
+﻿id,chapter,is_anchor,sumber
+ch146-Q01,ch146,1,anchor::ch146-T10
+ch146-Q02,ch146,1,anchor::ch146-T06
+ch146-Q03,ch146,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch146-Q04,ch146,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch164-Q01,ch164,1,anchor::ch164-T02
+ch164-Q02,ch164,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch164-Q03,ch164,1,anchor::ch164-T14
+ch164-Q04,ch164,1,anchor::ch164-T04
+ch164-Q05,ch164,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch164-Q06,ch164,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch169-Q01,ch169,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch169-Q02,ch169,1,anchor::ch169-T05
+ch169-Q03,ch169,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch171-Q01,ch171,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch171-Q02,ch171,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch171-Q03,ch171,1,anchor::ch171-T02
+ch173-Q01,ch173,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch173-Q02,ch173,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch173-Q03,ch173,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch173-Q04,ch173,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch173-Q05,ch173,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch173-Q06,ch173,1,anchor::ch173-T08
+ch176-Q01,ch176,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch176-Q02,ch176,1,anchor::ch176-T02
+ch176-Q03,ch176,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal)
+ch176-Q04,ch176,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch176-Q05,ch176,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal)
+ch176-Q06,ch176,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch176-Q07,ch176,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch176-Q08,ch176,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch182-Q01,ch182,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch182-Q02,ch182,1,anchor::ch182-T03
+ch184-Q01,ch184,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch184-Q02,ch184,1,anchor::ch184-T08
+ch184-Q03,ch184,1,anchor::ch184-T05
+ch184-Q04,ch184,1,anchor::ch184-T14
+ch189-Q01,ch189,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch189-Q02,ch189,1,anchor::ch189-T05
+ch189-Q03,ch189,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch189-Q04,ch189,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch189-Q05,ch189,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch189-Q06,ch189,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal)
+ch191-Q01,ch191,1,anchor::ch191-T01
+ch191-Q02,ch191,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch196-Q01,ch196,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch196-Q02,ch196,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch196-Q03,ch196,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch196-Q04,ch196,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch203-Q01,ch203,1,anchor::ch203-T05
+ch203-Q02,ch203,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch203-Q03,ch203,1,anchor::ch203-T08
+ch207-Q01,ch207,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch207-Q02,ch207,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch207-Q03,ch207,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch207-Q04,ch207,1,anchor::ch207-T09
+ch207-Q05,ch207,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch211-Q01,ch211,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch211-Q02,ch211,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch211-Q03,ch211,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch211-Q04,ch211,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal)
+ch211-Q05,ch211,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch211-Q06,ch211,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch216-Q01,ch216,0,T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida)
+ch216-Q02,ch216,0,Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced);T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal);T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida);Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision)
+ch216-Q03,ch216,1,anchor::ch216-T06
+ch216-Q04,ch216,1,anchor::ch216-T07

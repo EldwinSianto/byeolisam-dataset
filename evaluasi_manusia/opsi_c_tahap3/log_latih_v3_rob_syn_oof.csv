@@ -1,0 +1,7 @@
+﻿epoch,backbone,loss_train,auc_uji_ns,auc_uji_ben,auc_uji_v5_ns,auc_uji_v5_ben,auc_oof_val,combo,detik,saved
+1,Huffon/klue-roberta-base-nli,0.7639,0.5231,0.5377,0.5266,0.5242,0.9452,0.6323,324.8,True
+2,Huffon/klue-roberta-base-nli,0.6789,0.533,0.5202,0.4958,0.4686,0.429,0.5038,319.5,False
+3,Huffon/klue-roberta-base-nli,0.6095,0.6478,0.6888,0.6335,0.6671,1.0,0.7461,329.9,True
+4,Huffon/klue-roberta-base-nli,0.5128,0.6534,0.7903,0.6011,0.7463,0.9871,0.7711,330.9,True
+5,Huffon/klue-roberta-base-nli,0.4217,0.6518,0.7809,0.6246,0.738,0.9855,0.7675,326.0,False
+6,Huffon/klue-roberta-base-nli,0.3759,0.6465,0.7872,0.6126,0.7456,0.9806,0.7652,329.5,False

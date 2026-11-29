@@ -1,0 +1,5 @@
+﻿generator,seleksi,units,n,kal_per_unit,lolos_v5_pct,compound_pct,has_ilhaeng_pct,exact_subj_match_pct,sim_gold,rouge_l_f1,mean_v3_ens_foc,mean_v4_win,mean_v4_ens_3
+T5-v6-Base,beam0,63,137,2.175,0.7007,0.0292,0.0219,0.5839,0.6261,0.4341,0.5178,0.4871,0.501
+T5-v6-Base,v4_rerank,63,136,2.159,0.7574,0.0221,0.0147,0.5809,0.6145,0.4293,0.5263,0.5074,0.5164
+T5-v7-Large,beam0,63,104,1.651,0.7308,0.0,0.0,0.5577,0.6661,0.4714,0.5628,0.5363,0.5433
+T5-v7-Large,v4_rerank,63,99,1.571,0.7879,0.0,0.0101,0.6162,0.6829,0.4887,0.5753,0.57,0.5665

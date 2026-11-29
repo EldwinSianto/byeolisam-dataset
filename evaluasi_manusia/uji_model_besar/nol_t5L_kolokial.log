@@ -1,0 +1,4 @@
+W1116 18:27:17.546000 27444 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 32117.38it/s]
+{'model': 't5L_kolokial', 'base': 'traintogpb/pko-t5-large-kor-for-colloquial-summarization-finetuned', 'fine_tune': False, 'seed': -1, 'kalimat_per_ch': 27.3125, 'lolos_per_ch': 15.9375, 'terverifikasi_per_ch': 7.375, 'lolos_dr_yg_dicek': 0.596, 'sim_kal': 0.1011, 'uji_kalimat_per_ch': 26.3846, 'uji_lolos_per_ch': 16.3462, 'uji_terverifikasi_per_ch': 8.1923, 'uji_lolos_dr_yg_dicek': 0.632, 'uji_sim_kal': 0.1171, 'ringkasan': 't5L_kolokial_dasar'}

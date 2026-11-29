@@ -1,0 +1,25 @@
+﻿pipeline,unit,pos,penilaian,skor,jenis,v4_win,v5_win,kalimat,catatan
+T5-v6 + v3 (Tahap 3 Fokus),2,1,Benar,1.0,,0.8429,0.7526,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+T5-v6 + v3 (Tahap 3 Fokus),3,0,Sebagian salah,0.5,Tokoh tertukar,0.1743,0.38,설민수는 초등학교 5학년 때부터 부모님이 매일 집에 있었다고 속으로 회상한다.,초5 때부터 매일 집에 있었던 건 부모님 모두가 아니라 실직/무기력해진 '아빠'뿐이며 엄마는 계속 일하느라 바빴음
+T5-v6 + v3 (Tahap 3 Fokus),4,0,Salah,0.0,Tokoh tertukar,0.3447,0.3281,설민수는 상대 중학생에게 얍쌥을 그만 쓰라고 말한다.,"얍쌥이를 그만 쓰라고 말한 쪽은 상대 중학생 측이고, 설민수는 꼬우면 너희도 쓰라고 응수한 쪽임"
+T5-v6 + v3 (Tahap 3 Fokus),4,1,Benar,1.0,,0.6395,0.6783,아이들은 서로 욕을 한다.,오락실 게임 중 상대 아이들과 설민수가 거칠게 욕설을 주고받는 대사 일치
+T5-v6 + v3 (Tahap 3 Fokus),5,0,Sebagian salah,0.5,Tokoh tertukar,0.7348,0.6998,설민수는 친구들에게 시비를 건다.,설민수가 시비를 걸고 때린 대상은 본인의 '친구들'이 아니라 마음에 안 드는 녀석들이나 허세 부리던 상대임
+T5-v6 + v4 [no_fb] (Tahap 4 verif),1,0,Benar,1.0,,0.8472,0.7751,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+T5-v6 + v4 [no_fb] (Tahap 4 verif),2,1,Benar,1.0,,0.8429,0.7526,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+T5-v6 + v4 [no_fb] (Tahap 4 verif),4,1,Benar,1.0,,0.6395,0.6783,아이들은 서로 욕을 한다.,오락실 게임 중 상대 아이들과 설민수가 거칠게 욕설을 주고받는 대사 일치
+T5-v6 + v4 [no_fb] (Tahap 4 verif),5,0,Sebagian salah,0.5,Tokoh tertukar,0.7348,0.6998,설민수는 친구들에게 시비를 건다.,설민수가 시비를 걸고 때린 대상은 본인의 '친구들'이 아니라 마음에 안 드는 녀석들이나 허세 부리던 상대임
+T5-v6 + v4 [no_fb] (Tahap 4 verif),5,1,Benar,1.0,,0.6455,0.5618,설민수 아빠와 설효림은 설민수의 싸움을 말리려 한다.,설민수 아빠와 설효림이 각 장면에서 설민수에게 싸우지 말라고 말리는 내용 일치
+T5-v7L + v4 + floor (Tahap 4 penuh),1,0,Benar,1.0,,0.7275,0.6332,설효림은 지수원에게 아빠가 안 계시고 설민수와 둘이 사는 집에 대해 말한다.,"Pada panel 0-10 설효림 menceritakan kepada 지수원 bahwa ayahnya sudah tiada (""우리 집은 아빠 안 계셔"") dan ia tinggal berdua dengan 설민수 (""그래서 설민수랑 둘이 사는 거야"")."
+T5-v7L + v4 + floor (Tahap 4 penuh),2,0,Salah,0.0,Kejadian dikarang,0.6321,0.6864,지수원은 설효림의 말을 속으로 떠올린다.,"Pada panel 13-14 지수원 hanya bereaksi dalam hati saat mendengarkan langsung ucapan 설효림 (""덤덤히 말하는 내용들에... 슬픔이 담겨있어서""), bukan teringat kembali ucapannya."
+T5-v7L + v4 + floor (Tahap 4 penuh),3,0,Sebagian salah,0.5,Tokoh tertukar,0.6888,0.5515,설민수는 부모님이 집에 있는 것이 좋다고 속으로 생각한다.,"Pada panel 35-36 yang berada di rumah dan membuat 설민수 merasa senang hanyalah ayahnya (""아빠는 매일 집에만 있었다"", ""아빠라도 집에 있게 되니 걱정은 됐지만 좋았다""), bukan kedua orang tuanya (""부모님"")."
+T5-v7L + v4 + floor (Tahap 4 penuh),5,0,Benar,1.0,,0.6427,0.5763,설민수 아빠는 설민수에게 앞으로 싸움을 하지 말라고 말한다.,"Pada panel 68 ayah 설민수 berkata kepada 설민수 ""앞으론 절대 그러지 마 알았지? 사이좋게 지내야지."""
+T5-v8L-DPO MBR + v5 + floor,1,0,Benar,1.0,,0.7318,0.6795,설효림은 지수원에게 집에 아빠가 안 계셔서 설민수와 둘이 살고 있다고 설명한다.,"Pada panel 0-10 설효림 menjelaskan kepada 지수원 bahwa ayahnya tidak ada sehingga ibunya sibuk bekerja dan ia tinggal berdua dengan 설민수 (""우리 집은 아빠 안 계셔"", ""그래서 설민수랑 둘이 사는 거야"")."
+T5-v8L-DPO MBR + v5 + floor,3,1,Salah,0.0,Tokoh tertukar,0.463,0.6017,설효림은 설민수에게 김치볶음밥을 해 달라고 부탁한다.,"Pada panel 39-40 설효림 meminta ayahnya membuatkan nasi goreng kimchi (""엄마 말고 꼭 아빠가 해줘야 돼!""), bukan meminta 설민수."
+T5-v8L-DPO MBR + v5 + floor,4,0,Salah,0.0,Kejadian dikarang,0.7509,0.559,설민수는 아이들에게 지도를 쓰지 말라고 말한다.,"Pada panel 53 설민수 berkata kepada temannya ""ㅈ같으면 지도 쓰라고 해"" (menyuruh lawan ikut memakai trik curang ""자기도 쓰라고""), bukan melarang anak-anak memakai peta."
+T5-v8L-DPO MBR + v5 + floor,4,1,Benar,1.0,,0.4678,0.5626,아이들은 설민수에게 소리친다.,"Pada panel 56, 62, dan 66 anak-anak berteriak kepada 설민수 (""누가 미친 이효리 고르래!!"", ""니 일루 나와, 씨댕아."", ""저 ㅆㅂ 감히 형을 때려!?"")."
+T5-v8L-DPO MBR + v5 + floor,5,0,Benar,1.0,,0.6626,0.6228,설민수 아빠는 설민수에게 앞으로 싸움을 하지 말라고 경고한다.,"Pada panel 68 ayah 설민수 berkata kepada 설민수 ""요즘 왜 이리 쌈박질을 해. 앞으론 절대 그러지 마 알았지?""."
+T5-v8L-DPO MBR + v5 [no_fb],1,0,Benar,1.0,,0.7318,0.6795,설효림은 지수원에게 집에 아빠가 안 계셔서 설민수와 둘이 살고 있다고 설명한다.,"Pada panel 0-10 설효림 menjelaskan kepada 지수원 bahwa ayahnya tidak ada sehingga ibunya sibuk bekerja dan ia tinggal berdua dengan 설민수 (""우리 집은 아빠 안 계셔"", ""그래서 설민수랑 둘이 사는 거야"")."
+T5-v8L-DPO MBR + v5 [no_fb],3,1,Salah,0.0,Tokoh tertukar,0.463,0.6017,설효림은 설민수에게 김치볶음밥을 해 달라고 부탁한다.,"Pada panel 39-40 설효림 meminta ayahnya membuatkan nasi goreng kimchi (""엄마 말고 꼭 아빠가 해줘야 돼!""), bukan meminta 설민수."
+T5-v8L-DPO MBR + v5 [no_fb],4,0,Salah,0.0,Kejadian dikarang,0.7509,0.559,설민수는 아이들에게 지도를 쓰지 말라고 말한다.,"Pada panel 53 설민수 berkata kepada temannya ""ㅈ같으면 지도 쓰라고 해"" (menyuruh lawan ikut memakai trik curang ""자기도 쓰라고""), bukan melarang anak-anak memakai peta."
+T5-v8L-DPO MBR + v5 [no_fb],4,1,Benar,1.0,,0.4678,0.5626,아이들은 설민수에게 소리친다.,"Pada panel 56, 62, dan 66 anak-anak berteriak kepada 설민수 (""누가 미친 이효리 고르래!!"", ""니 일루 나와, 씨댕아."", ""저 ㅆㅂ 감히 형을 때려!?"")."
+T5-v8L-DPO MBR + v5 [no_fb],5,0,Benar,1.0,,0.6626,0.6228,설민수 아빠는 설민수에게 앞으로 싸움을 하지 말라고 경고한다.,"Pada panel 68 ayah 설민수 berkata kepada 설민수 ""요즘 왜 이리 쌈박질을 해. 앞으론 절대 그러지 마 알았지?""."

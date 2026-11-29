@@ -1,0 +1,29 @@
+W1116 12:36:45.102000 21408 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 34426.34it/s]
+Loading weights:   0%|          | 0/260 [00:00<?, ?it/s]Loading weights:  26%|##6       | 68/260 [00:00<00:00, 678.22it/s]Loading weights:  52%|#####2    | 136/260 [00:00<00:00, 609.27it/s]Loading weights:  79%|#######9  | 206/260 [00:00<00:00, 643.88it/s]Loading weights: 100%|##########| 260/260 [00:00<00:00, 605.77it/s]
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  12%|#2        | 35/282 [00:00<00:00, 347.02it/s]Loading weights:  32%|###1      | 90/282 [00:00<00:00, 461.24it/s]Loading weights:  49%|####8     | 137/282 [00:00<00:00, 450.79it/s]Loading weights:  65%|######4   | 183/282 [00:00<00:00, 407.00it/s]Loading weights:  80%|########  | 227/282 [00:00<00:00, 290.91it/s]Loading weights:  93%|#########2| 261/282 [00:00<00:00, 253.66it/s]Loading weights: 100%|##########| 282/282 [00:00<00:00, 331.20it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 24000.53it/s]
+unit & skor pemilih siap: 138 unit
+{'generator': 'kobart', 'kondisi': 'penuh', 'balon_dipakai': 1.0, 'kalimat_per_ch': 7.038461538461538, 'lolos_per_ch': 4.576923076923077, 'terverifikasi_per_ch': 3.6538461538461537, 'bisa_dicek_per_ch': 5.846153846153846, 'lolos_dr_yg_dicek': 0.625}
+{'generator': 'kobart', 'kondisi': 'pemilih50', 'balon_dipakai': 0.51, 'kalimat_per_ch': 7.384615384615385, 'lolos_per_ch': 5.653846153846154, 'terverifikasi_per_ch': 4.423076923076923, 'bisa_dicek_per_ch': 5.884615384615385, 'lolos_dr_yg_dicek': 0.7516339869281046}
+{'generator': 'kobart', 'kondisi': 'acak50', 'balon_dipakai': 0.51, 'kalimat_per_ch': 7.3076923076923075, 'lolos_per_ch': 5.230769230769231, 'terverifikasi_per_ch': 4.115384615384615, 'bisa_dicek_per_ch': 5.884615384615385, 'lolos_dr_yg_dicek': 0.6993464052287581}
+{'generator': 'kobart', 'kondisi': 'pemilih30', 'balon_dipakai': 0.321, 'kalimat_per_ch': 7.038461538461538, 'lolos_per_ch': 5.8076923076923075, 'terverifikasi_per_ch': 4.153846153846154, 'bisa_dicek_per_ch': 5.269230769230769, 'lolos_dr_yg_dicek': 0.7883211678832117}
+{'generator': 'kobart', 'kondisi': 'acak30', 'balon_dipakai': 0.321, 'kalimat_per_ch': 7.230769230769231, 'lolos_per_ch': 5.269230769230769, 'terverifikasi_per_ch': 4.1923076923076925, 'bisa_dicek_per_ch': 5.615384615384615, 'lolos_dr_yg_dicek': 0.7465753424657534}
+{'generator': 't5ft806', 'kondisi': 'penuh', 'balon_dipakai': 1.0, 'kalimat_per_ch': 9.115384615384615, 'lolos_per_ch': 6.076923076923077, 'terverifikasi_per_ch': 5.269230769230769, 'bisa_dicek_per_ch': 8.307692307692308, 'lolos_dr_yg_dicek': 0.6342592592592593}
+{'generator': 't5ft806', 'kondisi': 'pemilih50', 'balon_dipakai': 0.51, 'kalimat_per_ch': 7.884615384615385, 'lolos_per_ch': 5.538461538461538, 'terverifikasi_per_ch': 4.538461538461538, 'bisa_dicek_per_ch': 6.884615384615385, 'lolos_dr_yg_dicek': 0.659217877094972}
+{'generator': 't5ft806', 'kondisi': 'acak50', 'balon_dipakai': 0.51, 'kalimat_per_ch': 7.346153846153846, 'lolos_per_ch': 5.038461538461538, 'terverifikasi_per_ch': 4.3076923076923075, 'bisa_dicek_per_ch': 6.615384615384615, 'lolos_dr_yg_dicek': 0.6511627906976745}
+{'generator': 't5ft806', 'kondisi': 'pemilih30', 'balon_dipakai': 0.321, 'kalimat_per_ch': 6.884615384615385, 'lolos_per_ch': 4.884615384615385, 'terverifikasi_per_ch': 4.423076923076923, 'bisa_dicek_per_ch': 6.423076923076923, 'lolos_dr_yg_dicek': 0.688622754491018}
+{'generator': 't5ft806', 'kondisi': 'acak30', 'balon_dipakai': 0.321, 'kalimat_per_ch': 6.576923076923077, 'lolos_per_ch': 4.615384615384615, 'terverifikasi_per_ch': 4.115384615384615, 'bisa_dicek_per_ch': 6.076923076923077, 'lolos_dr_yg_dicek': 0.6772151898734177}
+  generator    kondisi  balon_dipakai  kalimat_per_ch  lolos_per_ch  terverifikasi_per_ch  bisa_dicek_per_ch  lolos_dr_yg_dicek
+0    kobart      penuh          1.000           7.038         4.577                 3.654              5.846              0.625
+1    kobart  pemilih50          0.510           7.385         5.654                 4.423              5.885              0.752
+2    kobart     acak50          0.510           7.308         5.231                 4.115              5.885              0.699
+3    kobart  pemilih30          0.321           7.038         5.808                 4.154              5.269              0.788
+4    kobart     acak30          0.321           7.231         5.269                 4.192              5.615              0.747
+5   t5ft806      penuh          1.000           9.115         6.077                 5.269              8.308              0.634
+6   t5ft806  pemilih50          0.510           7.885         5.538                 4.538              6.885              0.659
+7   t5ft806     acak50          0.510           7.346         5.038                 4.308              6.615              0.651
+8   t5ft806  pemilih30          0.321           6.885         4.885                 4.423              6.423              0.689
+9   t5ft806     acak30          0.321           6.577         4.615                 4.115              6.077              0.677

@@ -1,0 +1,21 @@
+﻿dataset,subset,model,n,auc_bs_full,auc_all_full,auc_bs_cl,auc_all_cl,auc_all_blend
+buta_bc2,semua 4 metode + cek (N=171),v1_roberta,171,0.7932,0.7347,0.7989,0.7392,0.7492
+buta_bc2,semua 4 metode + cek (N=171),v2_roberta,171,0.7847,0.776,0.7726,0.7848,0.7822
+buta_bc2,semua 4 metode + cek (N=171),v2_mdeberta,171,0.7721,0.7703,0.7788,0.7688,0.7688
+buta_bc2,semua 4 metode + cek (N=171),v2_ensemble,171,0.7999,0.7926,0.799,0.7963,0.7928
+buta_bc2,t5_bc_beam + cek (N=42),v1_roberta,42,0.8209,0.7494,0.8102,0.7659,0.7765
+buta_bc2,t5_bc_beam + cek (N=42),v2_roberta,42,0.8824,0.7776,0.8663,0.8271,0.8306
+buta_bc2,t5_bc_beam + cek (N=42),v2_mdeberta,42,0.8021,0.7518,0.7807,0.78,0.7753
+buta_bc2,t5_bc_beam + cek (N=42),v2_ensemble,42,0.8824,0.7929,0.8663,0.8235,0.8188
+buta_bc3,semua 3 varian + saring_v3 (N=114),v1_roberta,114,0.7608,0.7826,0.7451,0.7746,0.782
+buta_bc3,semua 3 varian + saring_v3 (N=114),v2_roberta,114,0.7677,0.7428,0.7803,0.8006,0.7812
+buta_bc3,semua 3 varian + saring_v3 (N=114),v2_mdeberta,114,0.7915,0.7787,0.7884,0.8134,0.7995
+buta_bc3,semua 3 varian + saring_v3 (N=114),v2_ensemble,114,0.7918,0.7923,0.7975,0.824,0.8092
+buta_bc3,t5_bc_v3_beam0 + saring_v3 (N=35),v1_roberta,35,0.9125,0.9167,0.8792,0.8933,0.9067
+buta_bc3,t5_bc_v3_beam0 + saring_v3 (N=35),v2_roberta,35,0.8542,0.7867,0.8125,0.8233,0.8233
+buta_bc3,t5_bc_v3_beam0 + saring_v3 (N=35),v2_mdeberta,35,0.8667,0.8133,0.825,0.8367,0.84
+buta_bc3,t5_bc_v3_beam0 + saring_v3 (N=35),v2_ensemble,35,0.8833,0.8067,0.85,0.8367,0.8333
+buta_bc,t5_bc_beam + cek (N=42),v1_roberta,42,0.8471,0.84,0.7882,0.7882,0.8094
+buta_bc,t5_bc_beam + cek (N=42),v2_roberta,42,0.8147,0.8235,0.7735,0.8318,0.8494
+buta_bc,t5_bc_beam + cek (N=42),v2_mdeberta,42,0.7941,0.7859,0.7412,0.7812,0.7953
+buta_bc,t5_bc_beam + cek (N=42),v2_ensemble,42,0.8235,0.8424,0.7824,0.8306,0.8447

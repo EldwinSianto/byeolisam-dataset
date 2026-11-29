@@ -1,0 +1,33 @@
+﻿kelompok,saring_a,saring_b,ukuran,n_ch,rata_a,rata_b,selisih,ci_bawah,ci_atas,menang_a,kalah_a,seri,p_wilcoxon,p_holm
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v1(0.97)+fb2,skor_fakta,15,0.7163,0.6515,0.0648,-0.1032,0.2391,7,7,1,0.47,0.94
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v1(0.97)+fb2,benar_per_ch,15,2.6,1.8,0.8,-0.1333,1.7333,8,3,4,0.1497,0.2995
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v1(0.97)+fb2,salah_pct,15,0.223,0.1919,0.0311,-0.1627,0.206,7,5,3,0.6094,1.0
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v1(0.97)+fb2,tokoh_tertukar_pct,15,0.1504,0.2568,-0.1065,-0.2258,0.0108,3,7,5,0.1389,0.2778
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v1(0.97)+fb2,skor_fakta,15,0.7496,0.6515,0.0981,-0.0708,0.2744,8,6,1,0.2716,0.8148
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v1(0.97)+fb2,benar_per_ch,15,2.6,1.8,0.8,-0.2,1.7333,8,3,4,0.1497,0.2995
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v1(0.97)+fb2,salah_pct,15,0.1896,0.1919,-0.0023,-0.1767,0.1727,6,6,3,0.8442,1.0
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v1(0.97)+fb2,tokoh_tertukar_pct,15,0.117,0.2568,-0.1398,-0.2384,-0.0412,2,8,5,0.0282,0.0846
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_strict),+ rag_strict,skor_fakta,9,0.7954,0.787,0.0083,-0.1667,0.1713,4,3,2,0.9844,0.9844
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_strict),+ rag_strict,benar_per_ch,15,2.0667,0.9333,1.1333,0.3333,2.0,9,2,4,0.0222,0.0666
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_strict),+ rag_strict,salah_pct,9,0.1194,0.0741,0.0454,-0.0676,0.1843,2,2,5,0.625,1.0
+t5_ver_vs_control,+ v5 + pos<=1 + no_ilhaeng + v5(tau_strict),+ rag_strict,tokoh_tertukar_pct,9,0.0556,0.0648,-0.0093,-0.0833,0.0741,1,2,6,1.0,1.0
+t5_ver_vs_t2,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v5+v1(0.97)+fb2,skor_fakta,15,0.7163,0.641,0.0753,-0.0989,0.2278,10,3,2,0.2942,0.3951
+t5_ver_vs_t2,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v5+v1(0.97)+fb2,benar_per_ch,15,2.6,2.0,0.6,0.0,1.2667,6,3,6,0.1029,0.2057
+t5_ver_vs_t2,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v5+v1(0.97)+fb2,salah_pct,15,0.223,0.2773,-0.0543,-0.2056,0.1013,3,7,5,0.3832,0.4903
+t5_ver_vs_t2,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v5+v1(0.97)+fb2,tokoh_tertukar_pct,15,0.1504,0.2813,-0.1309,-0.2798,0.0158,3,9,3,0.1153,0.1175
+t5_ver_vs_t2,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5+v1(0.97)+fb2,skor_fakta,15,0.7496,0.641,0.1087,-0.0735,0.2711,11,3,1,0.1976,0.3951
+t5_ver_vs_t2,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5+v1(0.97)+fb2,benar_per_ch,15,2.6,2.0,0.6,0.0,1.2667,6,3,6,0.1029,0.2057
+t5_ver_vs_t2,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5+v1(0.97)+fb2,salah_pct,15,0.1896,0.2773,-0.0877,-0.2511,0.0958,3,8,4,0.2452,0.4903
+t5_ver_vs_t2,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5+v1(0.97)+fb2,tokoh_tertukar_pct,15,0.117,0.2813,-0.1642,-0.2945,-0.0256,2,10,3,0.0588,0.1175
+t5_ver_vs_t3,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v5 + pos<=1 + no_ilhaeng + v3(tau_std)+fb2,skor_fakta,15,0.7163,0.6402,0.0761,-0.0739,0.2156,7,4,4,0.2132,0.2132
+t5_ver_vs_t3,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v5 + pos<=1 + no_ilhaeng + v3(tau_std)+fb2,benar_per_ch,15,2.6,2.2,0.4,-0.1333,0.9333,6,3,6,0.1408,0.2815
+t5_ver_vs_t3,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v5 + pos<=1 + no_ilhaeng + v3(tau_std)+fb2,salah_pct,15,0.223,0.3084,-0.0854,-0.2198,0.0656,2,9,4,0.0997,0.0997
+t5_ver_vs_t3,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,+ v5 + pos<=1 + no_ilhaeng + v3(tau_std)+fb2,tokoh_tertukar_pct,15,0.1504,0.2517,-0.1014,-0.2169,0.0142,3,6,6,0.0847,0.0847
+t5_ver_vs_t3,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5 + pos<=1 + no_ilhaeng + v3(tau_std)+fb2,skor_fakta,15,0.7496,0.6402,0.1095,-0.0399,0.2434,8,3,4,0.091,0.182
+t5_ver_vs_t3,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5 + pos<=1 + no_ilhaeng + v3(tau_std)+fb2,benar_per_ch,15,2.6,2.2,0.4,-0.1333,0.9333,6,3,6,0.1408,0.2815
+t5_ver_vs_t3,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5 + pos<=1 + no_ilhaeng + v3(tau_std)+fb2,salah_pct,15,0.1896,0.3084,-0.1188,-0.2454,0.029,1,10,4,0.0407,0.0813
+t5_ver_vs_t3,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5 + pos<=1 + no_ilhaeng + v3(tau_std)+fb2,tokoh_tertukar_pct,15,0.117,0.2517,-0.1347,-0.2458,-0.0169,2,7,6,0.0422,0.0843
+t5_ver_vs_t4,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5 + pos<=1 + no_ilhaeng + v4(tau_std) [no_fb],skor_fakta,15,0.7496,0.728,0.0216,-0.0295,0.0789,4,4,7,0.4838,0.4838
+t5_ver_vs_t4,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5 + pos<=1 + no_ilhaeng + v4(tau_std) [no_fb],benar_per_ch,15,2.6,2.6667,-0.0667,-0.3333,0.2,2,3,10,0.6547,0.6547
+t5_ver_vs_t4,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5 + pos<=1 + no_ilhaeng + v4(tau_std) [no_fb],salah_pct,15,0.1896,0.2142,-0.0246,-0.0825,0.0311,2,4,9,0.2476,0.2476
+t5_ver_vs_t4,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],+ v5 + pos<=1 + no_ilhaeng + v4(tau_std) [no_fb],tokoh_tertukar_pct,15,0.117,0.1304,-0.0133,-0.0656,0.0333,2,2,11,0.4652,0.4652

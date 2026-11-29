@@ -1,0 +1,4 @@
+W1116 17:28:01.639000 33888 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 32632.20it/s]
+{'model': 't5base', 'base': 'dudcjs2779/dialogue-summarization-T5', 'fine_tune': False, 'seed': -1, 'kalimat_per_ch': 12.375, 'lolos_per_ch': 10.5625, 'terverifikasi_per_ch': 3.0625, 'lolos_dr_yg_dicek': 0.6712, 'sim_kal': 0.1104, 'uji_kalimat_per_ch': 12.7692, 'uji_lolos_per_ch': 10.6154, 'uji_terverifikasi_per_ch': 3.2692, 'uji_lolos_dr_yg_dicek': 0.6115, 'uji_sim_kal': 0.1459, 'ringkasan': 't5base_dasar'}

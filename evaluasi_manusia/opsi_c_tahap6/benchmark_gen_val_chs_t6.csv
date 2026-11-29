@@ -1,0 +1,6 @@
+﻿generator,seleksi,n,kal_per_unit,lolos_v6_pct,compound_pct,exact_subj_match_pct,sim_gold,rouge_l_f1,mean_v5_win,mean_v6_win,bal_n,bal_zero_ch,bal_macro_sim,bal_macro_subj
+T5-v6-Base,beam0_6b,139,2.206,0.6403,0.0288,0.5683,0.6231,0.4338,0.4577,0.4463,25,0,0.6422,0.7639
+T5-v6-Base,v6_rerank_6b,134,2.127,0.6866,0.0299,0.5746,0.6115,0.4335,0.4764,0.4645,28,0,0.641,0.7569
+T5-v8-Large-DPO,mbr_12b_v5,95,1.508,0.8526,0.0105,0.6632,0.6783,0.4712,0.5736,0.5549,30,0,0.7363,0.8681
+T5-v8-Large-DPO,mbr_12b_split_v6,75,1.19,1.0,0.0,0.6533,0.6709,0.4641,0.6008,0.5806,29,0,0.7346,0.8889
+Cross-Gen 18b (v8L+v6),cross18_mbr_split_v6,83,1.317,1.0,0.0,0.6265,0.6565,0.4561,0.6099,0.5874,33,0,0.722,0.7778

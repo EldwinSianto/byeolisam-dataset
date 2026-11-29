@@ -1,0 +1,65 @@
+﻿subset,n,pos,target,verifikator,roc_auc,ci_bawah,ci_atas,pr_auc
+t2_semua_206,206,65,Benar (vs Sebagian/Salah),v1_unit,0.6996,0.6181,0.7769,0.4824
+t2_semua_206,206,65,Benar (vs Sebagian/Salah),v3_rob_focused,0.7321,0.6608,0.8006,0.4886
+t2_semua_206,206,65,Benar (vs Sebagian/Salah),v4_bge_m3,0.7927,0.7222,0.8592,0.6808
+t2_semua_206,206,65,Benar (vs Sebagian/Salah),v5_super_ens,0.8046,0.7366,0.8682,0.6882
+t2_semua_206,206,65,Benar (vs Sebagian/Salah),v6_mdeb_2m7,0.7424,0.6698,0.8111,0.5758
+t2_semua_206,206,65,Benar (vs Sebagian/Salah),v6_orth_ens,0.8014,0.734,0.8657,0.6699
+t2_semua_206,206,65,Benar (vs Sebagian/Salah),v6_hybrid_ens,0.8005,0.733,0.865,0.6718
+t2_semua_206,206,65,Benar (vs Sebagian/Salah),v6_super_ens,0.7997,0.7318,0.8645,0.6748
+t2_semua_206,206,91,Non-Salah (skor>=0.5 vs Salah),v1_unit,0.704,0.63,0.7728,0.5904
+t2_semua_206,206,91,Non-Salah (skor>=0.5 vs Salah),v3_rob_focused,0.6766,0.603,0.7492,0.5858
+t2_semua_206,206,91,Non-Salah (skor>=0.5 vs Salah),v4_bge_m3,0.7523,0.683,0.8188,0.7265
+t2_semua_206,206,91,Non-Salah (skor>=0.5 vs Salah),v5_super_ens,0.7711,0.7038,0.8364,0.7423
+t2_semua_206,206,91,Non-Salah (skor>=0.5 vs Salah),v6_mdeb_2m7,0.7057,0.6348,0.7759,0.6544
+t2_semua_206,206,91,Non-Salah (skor>=0.5 vs Salah),v6_orth_ens,0.7584,0.6901,0.8247,0.7179
+t2_semua_206,206,91,Non-Salah (skor>=0.5 vs Salah),v6_hybrid_ens,0.7644,0.6967,0.8304,0.7265
+t2_semua_206,206,91,Non-Salah (skor>=0.5 vs Salah),v6_super_ens,0.7659,0.6989,0.832,0.7315
+t2_lolos_v5,160,61,Benar (vs Sebagian/Salah),v1_unit,0.6744,0.5857,0.7623,0.5259
+t2_lolos_v5,160,61,Benar (vs Sebagian/Salah),v3_rob_focused,0.718,0.6387,0.7963,0.5449
+t2_lolos_v5,160,61,Benar (vs Sebagian/Salah),v4_bge_m3,0.793,0.7189,0.8613,0.7256
+t2_lolos_v5,160,61,Benar (vs Sebagian/Salah),v5_super_ens,0.802,0.7304,0.8692,0.7238
+t2_lolos_v5,160,61,Benar (vs Sebagian/Salah),v6_mdeb_2m7,0.7178,0.6381,0.7964,0.5993
+t2_lolos_v5,160,61,Benar (vs Sebagian/Salah),v6_orth_ens,0.7922,0.722,0.8608,0.6995
+t2_lolos_v5,160,61,Benar (vs Sebagian/Salah),v6_hybrid_ens,0.7962,0.724,0.8638,0.7044
+t2_lolos_v5,160,61,Benar (vs Sebagian/Salah),v6_super_ens,0.795,0.7224,0.863,0.7076
+t2_lolos_v5,160,86,Non-Salah (skor>=0.5 vs Salah),v1_unit,0.6631,0.5774,0.7464,0.6412
+t2_lolos_v5,160,86,Non-Salah (skor>=0.5 vs Salah),v3_rob_focused,0.6625,0.5769,0.75,0.66
+t2_lolos_v5,160,86,Non-Salah (skor>=0.5 vs Salah),v4_bge_m3,0.7464,0.6662,0.8202,0.7805
+t2_lolos_v5,160,86,Non-Salah (skor>=0.5 vs Salah),v5_super_ens,0.7612,0.6841,0.8363,0.7858
+t2_lolos_v5,160,86,Non-Salah (skor>=0.5 vs Salah),v6_mdeb_2m7,0.6576,0.5716,0.7428,0.6851
+t2_lolos_v5,160,86,Non-Salah (skor>=0.5 vs Salah),v6_orth_ens,0.7359,0.6557,0.8141,0.7545
+t2_lolos_v5,160,86,Non-Salah (skor>=0.5 vs Salah),v6_hybrid_ens,0.7494,0.6717,0.8259,0.7673
+t2_lolos_v5,160,86,Non-Salah (skor>=0.5 vs Salah),v6_super_ens,0.7509,0.6735,0.8277,0.7726
+t2_lolos_v6,139,53,Benar (vs Sebagian/Salah),v1_unit,0.6679,0.5719,0.763,0.5334
+t2_lolos_v6,139,53,Benar (vs Sebagian/Salah),v3_rob_focused,0.7157,0.6281,0.7977,0.5599
+t2_lolos_v6,139,53,Benar (vs Sebagian/Salah),v4_bge_m3,0.7867,0.705,0.8593,0.7139
+t2_lolos_v6,139,53,Benar (vs Sebagian/Salah),v5_super_ens,0.7854,0.7026,0.8611,0.706
+t2_lolos_v6,139,53,Benar (vs Sebagian/Salah),v6_mdeb_2m7,0.7115,0.6228,0.7991,0.602
+t2_lolos_v6,139,53,Benar (vs Sebagian/Salah),v6_orth_ens,0.7799,0.6967,0.8554,0.6942
+t2_lolos_v6,139,53,Benar (vs Sebagian/Salah),v6_hybrid_ens,0.7802,0.6977,0.8565,0.6925
+t2_lolos_v6,139,53,Benar (vs Sebagian/Salah),v6_super_ens,0.7775,0.6946,0.8545,0.6931
+t2_lolos_v6,139,74,Non-Salah (skor>=0.5 vs Salah),v1_unit,0.652,0.5563,0.7397,0.6457
+t2_lolos_v6,139,74,Non-Salah (skor>=0.5 vs Salah),v3_rob_focused,0.6665,0.5735,0.7576,0.6717
+t2_lolos_v6,139,74,Non-Salah (skor>=0.5 vs Salah),v4_bge_m3,0.7678,0.6834,0.8446,0.7888
+t2_lolos_v6,139,74,Non-Salah (skor>=0.5 vs Salah),v5_super_ens,0.7686,0.6837,0.8454,0.7803
+t2_lolos_v6,139,74,Non-Salah (skor>=0.5 vs Salah),v6_mdeb_2m7,0.6796,0.5892,0.7654,0.6944
+t2_lolos_v6,139,74,Non-Salah (skor>=0.5 vs Salah),v6_orth_ens,0.7484,0.6625,0.8259,0.7582
+t2_lolos_v6,139,74,Non-Salah (skor>=0.5 vs Salah),v6_hybrid_ens,0.7595,0.6739,0.8365,0.767
+t2_lolos_v6,139,74,Non-Salah (skor>=0.5 vs Salah),v6_super_ens,0.7603,0.6748,0.8374,0.7708
+ctrl_v3_102,102,37,Benar (vs Sebagian/Salah),v1_unit,0.5994,0.4895,0.7036,0.413
+ctrl_v3_102,102,37,Benar (vs Sebagian/Salah),v3_rob_focused,0.6711,0.559,0.7771,0.5243
+ctrl_v3_102,102,37,Benar (vs Sebagian/Salah),v4_bge_m3,0.763,0.6641,0.8528,0.6665
+ctrl_v3_102,102,37,Benar (vs Sebagian/Salah),v5_super_ens,0.8299,0.7448,0.9057,0.7047
+ctrl_v3_102,102,37,Benar (vs Sebagian/Salah),v6_mdeb_2m7,0.79,0.6894,0.8776,0.6659
+ctrl_v3_102,102,37,Benar (vs Sebagian/Salah),v6_orth_ens,0.81,0.7197,0.8866,0.6783
+ctrl_v3_102,102,37,Benar (vs Sebagian/Salah),v6_hybrid_ens,0.8391,0.7541,0.9129,0.7204
+ctrl_v3_102,102,37,Benar (vs Sebagian/Salah),v6_super_ens,0.8403,0.7562,0.9135,0.7212
+ctrl_v3_102,102,73,Non-Salah (skor>=0.5 vs Salah),v1_unit,0.6826,0.5615,0.7951,0.8307
+ctrl_v3_102,102,73,Non-Salah (skor>=0.5 vs Salah),v3_rob_focused,0.589,0.4519,0.7252,0.7401
+ctrl_v3_102,102,73,Non-Salah (skor>=0.5 vs Salah),v4_bge_m3,0.6608,0.5386,0.7813,0.8149
+ctrl_v3_102,102,73,Non-Salah (skor>=0.5 vs Salah),v5_super_ens,0.7251,0.6081,0.8349,0.8307
+ctrl_v3_102,102,73,Non-Salah (skor>=0.5 vs Salah),v6_mdeb_2m7,0.7156,0.604,0.8224,0.839
+ctrl_v3_102,102,73,Non-Salah (skor>=0.5 vs Salah),v6_orth_ens,0.6915,0.5716,0.8088,0.8141
+ctrl_v3_102,102,73,Non-Salah (skor>=0.5 vs Salah),v6_hybrid_ens,0.7312,0.6192,0.8384,0.8393
+ctrl_v3_102,102,73,Non-Salah (skor>=0.5 vs Salah),v6_super_ens,0.7369,0.6247,0.8437,0.841

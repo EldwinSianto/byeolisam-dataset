@@ -1,0 +1,11 @@
+﻿metode,saring,n,kal_per_ch,zero_ch,skor_fakta,skor_fakta_ch,benar_per_ch,benar_pct,salah_pct,tokoh_tertukar_pct
+control_v3_rerank,+ v1(0.97)+fb2,60,4.0,0,0.625,0.6515,1.8,0.45,0.2,0.25
+control_v3_rerank,+ rag_strict,25,1.67,4,0.74,0.7955,0.9333,0.56,0.08,0.08
+v6_atomik_v1rerank,+ v5+v1(0.97)+fb2,57,3.8,0,0.5965,0.641,2.0,0.5263,0.3333,0.3158
+v6_atomik_v1rerank,+ v5 + pos<=1 + no_ilhaeng + v3(tau_std)+fb2,53,3.53,0,0.6792,0.6402,2.2,0.6226,0.2642,0.2453
+v6_atomik_v1rerank,+ v5 + pos<=1 + no_ilhaeng + v4(tau_std) [no_fb],62,4.13,0,0.7177,0.728,2.6667,0.6452,0.2097,0.129
+v6_atomik_v1rerank,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std) [no_fb],59,3.93,0,0.7373,0.7496,2.6,0.661,0.1864,0.1186
+v6_atomik_v1rerank,+ v5 + pos<=1 + no_ilhaeng + v5(tau_std)+floor,60,4.0,0,0.725,0.7163,2.6,0.65,0.2,0.1333
+v6_atomik_v1rerank,+ v5 + pos<=1 + no_ilhaeng + v5(tau_high),48,3.2,1,0.75,0.705,2.1333,0.6667,0.1667,0.1042
+v6_atomik_v1rerank,+ v5 + pos<=1 + no_ilhaeng + v5(tau_strict),43,2.87,3,0.8023,0.8049,2.0667,0.7209,0.1163,0.093
+v6_atomik_v1rerank,+ v5 + v5_and_v1,34,2.27,1,0.7647,0.7857,1.6,0.7059,0.1765,0.1765

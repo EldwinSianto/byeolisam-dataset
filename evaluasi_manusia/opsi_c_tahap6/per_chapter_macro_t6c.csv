@@ -1,0 +1,226 @@
+﻿pipeline,chapter,n,skor_mean,benar_n,salah_n
+Control v3 (+v1+fb2),ch146,4,1.0,4,0
+Control v3 (+v1+fb2),ch164,7,0.7143,4,1
+Control v3 (+v1+fb2),ch169,4,0.125,0,3
+Control v3 (+v1+fb2),ch171,4,0.75,2,0
+Control v3 (+v1+fb2),ch173,2,1.0,2,0
+Control v3 (+v1+fb2),ch176,6,0.6667,2,0
+Control v3 (+v1+fb2),ch182,2,0.75,1,0
+Control v3 (+v1+fb2),ch184,3,0.8333,2,0
+Control v3 (+v1+fb2),ch189,5,0.6,2,1
+Control v3 (+v1+fb2),ch191,2,0.5,1,1
+Control v3 (+v1+fb2),ch196,6,0.3333,1,3
+Control v3 (+v1+fb2),ch203,2,0.5,1,1
+Control v3 (+v1+fb2),ch207,3,1.0,3,0
+Control v3 (+v1+fb2),ch211,7,0.5,2,2
+Control v3 (+v1+fb2),ch216,3,0.5,0,0
+T5-v6 + v1 (Tahap 2),ch146,2,0.75,1,0
+T5-v6 + v1 (Tahap 2),ch164,4,0.5,2,2
+T5-v6 + v1 (Tahap 2),ch169,2,0.75,1,0
+T5-v6 + v1 (Tahap 2),ch171,3,0.6667,2,1
+T5-v6 + v1 (Tahap 2),ch173,2,0.75,1,0
+T5-v6 + v1 (Tahap 2),ch176,5,0.8,4,1
+T5-v6 + v1 (Tahap 2),ch182,2,1.0,2,0
+T5-v6 + v1 (Tahap 2),ch184,4,0.75,2,0
+T5-v6 + v1 (Tahap 2),ch189,6,0.5,3,3
+T5-v6 + v1 (Tahap 2),ch191,5,0.6,3,2
+T5-v6 + v1 (Tahap 2),ch196,6,0.25,1,4
+T5-v6 + v1 (Tahap 2),ch203,2,1.0,2,0
+T5-v6 + v1 (Tahap 2),ch207,3,0.3333,1,2
+T5-v6 + v1 (Tahap 2),ch211,7,0.7143,4,1
+T5-v6 + v1 (Tahap 2),ch216,4,0.25,1,3
+T5-v6 + v3 (Tahap 3 Fokus),ch146,2,0.5,1,1
+T5-v6 + v3 (Tahap 3 Fokus),ch164,3,0.6667,2,1
+T5-v6 + v3 (Tahap 3 Fokus),ch169,3,0.8333,2,0
+T5-v6 + v3 (Tahap 3 Fokus),ch171,3,0.6667,2,1
+T5-v6 + v3 (Tahap 3 Fokus),ch173,5,0.6,2,1
+T5-v6 + v3 (Tahap 3 Fokus),ch176,6,0.6667,4,2
+T5-v6 + v3 (Tahap 3 Fokus),ch182,3,0.5,1,1
+T5-v6 + v3 (Tahap 3 Fokus),ch184,3,0.8333,2,0
+T5-v6 + v3 (Tahap 3 Fokus),ch189,5,0.8,4,1
+T5-v6 + v3 (Tahap 3 Fokus),ch191,3,1.0,3,0
+T5-v6 + v3 (Tahap 3 Fokus),ch196,4,0.75,3,1
+T5-v6 + v3 (Tahap 3 Fokus),ch203,2,1.0,2,0
+T5-v6 + v3 (Tahap 3 Fokus),ch207,2,0.0,0,2
+T5-v6 + v3 (Tahap 3 Fokus),ch211,7,0.7857,5,1
+T5-v6 + v3 (Tahap 3 Fokus),ch216,2,0.0,0,2
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch146,6,0.5,2,2
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch164,1,1.0,1,0
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch169,4,1.0,4,0
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch171,1,1.0,1,0
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch173,5,0.9,4,0
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch176,5,0.8,4,1
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch182,3,0.5,1,1
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch184,4,0.875,3,0
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch189,4,0.75,3,1
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch191,5,0.8,4,1
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch196,7,0.6429,4,2
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch203,4,0.375,1,2
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch207,2,0.5,1,1
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch211,9,0.7778,6,1
+T5-v6 + v4 [no_fb] (Tahap 4 verif),ch216,2,0.5,1,1
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch146,6,0.5,2,2
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch164,1,1.0,1,0
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch169,5,0.9,4,0
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch171,2,1.0,2,0
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch173,5,0.9,4,0
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch176,5,0.8,4,1
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch182,3,0.5,1,1
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch184,3,0.8333,2,0
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch189,3,1.0,3,0
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch191,3,1.0,3,0
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch196,5,0.7,3,1
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch203,3,0.3333,1,2
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch207,3,0.6667,2,1
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch211,9,0.7778,6,1
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),ch216,3,0.3333,1,2
+T5-v7L + v4 + floor (Tahap 4 penuh),ch146,4,0.5,1,1
+T5-v7L + v4 + floor (Tahap 4 penuh),ch164,4,0.875,3,0
+T5-v7L + v4 + floor (Tahap 4 penuh),ch169,3,1.0,3,0
+T5-v7L + v4 + floor (Tahap 4 penuh),ch171,5,0.5,2,2
+T5-v7L + v4 + floor (Tahap 4 penuh),ch173,4,0.625,2,1
+T5-v7L + v4 + floor (Tahap 4 penuh),ch176,6,0.5833,3,2
+T5-v7L + v4 + floor (Tahap 4 penuh),ch182,6,0.75,4,1
+T5-v7L + v4 + floor (Tahap 4 penuh),ch184,3,0.1667,0,2
+T5-v7L + v4 + floor (Tahap 4 penuh),ch189,6,0.4167,2,3
+T5-v7L + v4 + floor (Tahap 4 penuh),ch191,6,0.6667,3,1
+T5-v7L + v4 + floor (Tahap 4 penuh),ch196,8,0.5625,3,2
+T5-v7L + v4 + floor (Tahap 4 penuh),ch203,3,0.1667,0,2
+T5-v7L + v4 + floor (Tahap 4 penuh),ch207,5,0.4,2,3
+T5-v7L + v4 + floor (Tahap 4 penuh),ch211,5,0.6,3,2
+T5-v7L + v4 + floor (Tahap 4 penuh),ch216,2,1.0,2,0
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch146,6,0.75,4,1
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch164,7,0.8571,6,1
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch169,5,0.7,3,1
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch171,5,0.3,1,3
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch173,5,0.6,3,2
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch176,8,0.6875,5,2
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch182,6,0.75,4,1
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch184,6,0.4167,2,3
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch189,6,0.6667,4,2
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch191,6,0.75,4,1
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch196,10,0.6,4,2
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch203,3,0.8333,2,0
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch207,3,0.6667,2,1
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch211,5,0.4,1,2
+T5-v8L-DPO MBR + v5 [no_fb] (Tahap 5),ch216,2,0.75,1,0
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch146,4,0.75,3,1
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch164,4,1.0,4,0
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch169,5,0.7,3,1
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch171,2,0.75,1,0
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch173,1,1.0,1,0
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch176,7,0.7857,5,1
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch182,3,0.5,1,1
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch184,2,0.25,0,1
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch189,6,0.6667,4,2
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch191,4,0.75,3,1
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch196,7,0.7143,4,1
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch203,2,1.0,2,0
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch207,3,0.6667,2,1
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch211,5,0.4,1,2
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),ch216,1,0.5,0,0
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch146,2,0.25,0,1
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch164,4,1.0,4,0
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch169,2,0.5,1,1
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch171,2,0.25,0,1
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch173,1,1.0,1,0
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch176,5,0.9,4,0
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch182,2,0.75,1,0
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch184,1,0.5,0,0
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch189,3,1.0,3,0
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch191,3,1.0,3,0
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch196,5,0.8,4,1
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch203,1,1.0,1,0
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch207,2,0.5,1,1
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch211,5,0.5,2,2
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),ch216,2,0.75,1,0
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch146,5,0.6,1,0
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch164,1,1.0,1,0
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch169,3,1.0,3,0
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch171,1,1.0,1,0
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch173,5,0.8,4,1
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch176,4,0.625,2,1
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch182,1,1.0,1,0
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch184,1,1.0,1,0
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch189,4,0.75,3,1
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch191,2,1.0,2,0
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch196,6,0.8333,5,1
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch203,3,0.3333,1,2
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch207,3,0.6667,2,1
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch211,6,0.75,4,1
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),ch216,1,0.5,0,0
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch146,7,0.5,2,2
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch164,1,1.0,1,0
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch169,5,0.9,4,0
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch171,2,1.0,2,0
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch173,4,0.875,3,0
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch176,5,0.8,4,1
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch182,3,0.5,1,1
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch184,3,0.8333,2,0
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch189,3,1.0,3,0
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch191,3,1.0,3,0
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch196,5,0.7,3,1
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch203,2,0.5,1,1
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch207,3,0.6667,2,1
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch211,9,0.7778,6,1
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),ch216,3,0.3333,1,2
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch146,5,0.6,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch164,2,1.0,2,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch169,3,1.0,3,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch171,1,1.0,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch173,5,0.8,4,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch176,4,0.625,2,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch182,1,1.0,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch184,1,1.0,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch189,4,0.75,3,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch191,2,1.0,2,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch196,5,0.8,4,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch203,2,0.5,1,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch207,3,0.6667,2,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch211,5,0.8,4,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),ch216,1,0.5,0,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch146,5,0.6,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch164,1,1.0,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch169,3,1.0,3,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch171,1,0.0,0,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch173,3,1.0,3,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch176,4,0.625,2,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch182,1,0.0,0,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch184,1,1.0,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch189,3,1.0,3,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch191,2,1.0,2,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch196,6,0.8333,5,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch203,2,0.5,1,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch207,3,0.6667,2,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch211,5,0.8,4,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),ch216,1,0.5,0,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch146,5,0.6,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch164,1,1.0,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch169,3,1.0,3,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch171,1,0.0,0,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch173,2,1.0,2,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch176,4,0.625,2,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch182,1,0.0,0,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch184,1,1.0,1,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch189,3,1.0,3,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch191,2,1.0,2,0
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch196,5,0.8,4,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch203,2,0.5,1,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch207,3,0.6667,2,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch211,5,0.8,4,1
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),ch216,1,0.5,0,0
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch146,5,0.4,0,1
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch164,1,1.0,1,0
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch169,4,1.0,4,0
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch171,2,0.75,1,0
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch173,3,1.0,3,0
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch176,5,0.7,3,1
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch182,1,0.0,0,1
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch184,1,1.0,1,0
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch189,3,1.0,3,0
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch191,3,1.0,3,0
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch196,5,0.8,4,1
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch203,2,0.5,1,1
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch207,4,0.75,3,1
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch211,5,0.7,3,1
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),ch216,1,0.5,0,0

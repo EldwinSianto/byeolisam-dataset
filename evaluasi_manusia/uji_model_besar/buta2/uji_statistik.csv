@@ -1,0 +1,25 @@
+﻿kelompok,saring_a,metode_a,saring_b,metode_b,ukuran,n_ch,rata_a,rata_b,selisih,ci_bawah,ci_atas,menang_a,kalah_a,seri,p_wilcoxon,p_holm
+dalam_semua,semua,KoBART per adegan,semua,T5-large,skor_fakta,26,0.4001,0.3668,0.0334,-0.0465,0.1136,11,13,2,0.5296,1.0
+dalam_semua,semua,KoBART per adegan,semua,T5-large,benar_per_ch,26,1.8846,1.6154,0.2692,-0.3462,0.9615,10,9,7,0.493,1.0
+dalam_semua,semua,KoBART per adegan,semua,T5-large,benar_bukan_salinan_per_ch,26,0.7308,1.6154,-0.8846,-1.3462,-0.4615,2,15,9,0.0015,0.0044
+dalam_semua,semua,KoBART per adegan,semua,T5 base,skor_fakta,26,0.4001,0.3546,0.0455,-0.0366,0.1349,16,9,1,0.2699,0.8098
+dalam_semua,semua,KoBART per adegan,semua,T5 base,benar_per_ch,26,1.8846,1.5769,0.3077,-0.4615,1.1538,10,10,6,0.7313,1.0
+dalam_semua,semua,KoBART per adegan,semua,T5 base,benar_bukan_salinan_per_ch,26,0.7308,1.5769,-0.8462,-1.4231,-0.2692,4,14,8,0.0101,0.0201
+dalam_semua,semua,T5-large,semua,T5 base,skor_fakta,26,0.3668,0.3546,0.0122,-0.0649,0.0836,14,11,1,0.6571,1.0
+dalam_semua,semua,T5-large,semua,T5 base,benar_per_ch,26,1.6154,1.5769,0.0385,-0.6154,0.6538,12,9,5,0.7899,1.0
+dalam_semua,semua,T5-large,semua,T5 base,benar_bukan_salinan_per_ch,26,1.6154,1.5769,0.0385,-0.6154,0.6538,12,9,5,0.7899,0.7899
+dalam_+ cek,+ cek,KoBART per adegan,+ cek,T5-large,skor_fakta,26,0.5183,0.3917,0.1266,0.0299,0.2267,19,5,2,0.0157,0.0472
+dalam_+ cek,+ cek,KoBART per adegan,+ cek,T5-large,benar_per_ch,26,1.6154,1.2692,0.3462,-0.1154,0.8077,10,5,11,0.1713,0.514
+dalam_+ cek,+ cek,KoBART per adegan,+ cek,T5-large,benar_bukan_salinan_per_ch,26,0.6923,1.2692,-0.5769,-0.9231,-0.2308,3,13,10,0.007,0.0211
+dalam_+ cek,+ cek,KoBART per adegan,+ cek,T5 base,skor_fakta,26,0.5183,0.4264,0.0919,-0.0063,0.1958,13,10,3,0.1068,0.2136
+dalam_+ cek,+ cek,KoBART per adegan,+ cek,T5 base,benar_per_ch,26,1.6154,1.4231,0.1923,-0.4615,0.8846,10,11,5,0.7338,1.0
+dalam_+ cek,+ cek,KoBART per adegan,+ cek,T5 base,benar_bukan_salinan_per_ch,26,0.6923,1.4231,-0.7308,-1.3077,-0.1923,4,13,9,0.0177,0.0354
+dalam_+ cek,+ cek,T5-large,+ cek,T5 base,skor_fakta,26,0.3917,0.4264,-0.0347,-0.1157,0.0424,10,13,3,0.584,0.584
+dalam_+ cek,+ cek,T5-large,+ cek,T5 base,benar_per_ch,26,1.2692,1.4231,-0.1538,-0.7308,0.3846,8,10,8,0.6716,1.0
+dalam_+ cek,+ cek,T5-large,+ cek,T5 base,benar_bukan_salinan_per_ch,26,1.2692,1.4231,-0.1538,-0.6923,0.3846,8,10,8,0.6716,0.6716
+silang_metode2_vs_t5_semua,+ cek,KoBART per adegan,semua,T5-large,skor_fakta,26,0.5183,0.3668,0.1515,0.05,0.2497,19,6,1,0.0063,0.0111
+silang_metode2_vs_t5_semua,+ cek,KoBART per adegan,semua,T5-large,benar_per_ch,26,1.6154,1.6154,0.0,-0.5769,0.5769,9,10,7,0.9507,1.0
+silang_metode2_vs_t5_semua,+ cek,KoBART per adegan,semua,T5-large,benar_bukan_salinan_per_ch,26,0.6923,1.6154,-0.9231,-1.3462,-0.5,2,16,8,0.001,0.002
+silang_metode2_vs_t5_semua,+ cek,KoBART per adegan,semua,T5 base,skor_fakta,26,0.5183,0.3546,0.1637,0.056,0.2657,20,5,1,0.0056,0.0111
+silang_metode2_vs_t5_semua,+ cek,KoBART per adegan,semua,T5 base,benar_per_ch,26,1.6154,1.5769,0.0385,-0.6154,0.7308,9,11,6,0.8932,1.0
+silang_metode2_vs_t5_semua,+ cek,KoBART per adegan,semua,T5 base,benar_bukan_salinan_per_ch,26,0.6923,1.5769,-0.8846,-1.4625,-0.3462,4,14,8,0.0079,0.0079

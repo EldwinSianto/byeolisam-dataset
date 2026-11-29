@@ -1,0 +1,28 @@
+﻿pipeline,unit,pos,gen,penilaian,skor,jenis,s_nli,s_comp,s_agree,kalimat,catatan
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),1,0,,Benar,1.0,,0.8002,0.0,0.0,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),2,1,,Benar,1.0,,0.7852,0.0,0.0,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),4,1,,Benar,1.0,,0.6665,0.0,0.0,아이들은 서로 욕을 한다.,오락실 게임 중 상대 아이들과 설민수가 거칠게 욕설을 주고받는 대사 일치
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),5,0,,Sebagian salah,0.5,Tokoh tertukar,0.6455,0.0,0.0,설민수는 친구들에게 시비를 건다.,설민수가 시비를 걸고 때린 대상은 본인의 '친구들'이 아니라 마음에 안 드는 녀석들이나 허세 부리던 상대임
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),5,1,,Benar,1.0,,0.5459,0.0,0.0,설민수 아빠와 설효림은 설민수의 싸움을 말리려 한다.,설민수 아빠와 설효림이 각 장면에서 설민수에게 싸우지 말라고 말리는 내용 일치
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),1,0,v6,Benar,1.0,,0.7751,0.749,0.6663,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),2,0,v9L,Benar,1.0,,0.8352,0.6807,0.1913,지수원은 친척 형 중에 27살짜리 형이 있다고 말한다.,Sesuai ucapan Ji Suwon kepada Seol Hyorim bahwa ia memiliki sepupu laki-laki berusia 27 tahun.
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),2,1,v6,Benar,1.0,,0.7526,0.7227,0.6283,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),4,1,v6,Salah,0.0,Kejadian dikarang,0.758,0.6969,0.5035,아이들은 장난을 친다.,"해당 장면에 아이들이 장난치는 내용은 없으며, 오락실 게임 다툼 뒤 중학생들과 주먹다짐이 벌어지는 전개임"
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced) (Tahap 6B),5,0,v9L,Benar,1.0,,0.8218,0.7006,0.3167,설민수는 싸움에 재능이 있다고 속으로 생각한다.,Sesuai pikiran batin Seol Minsu dalam kilas balik bahwa ia memang memiliki bakat berkelahi.
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),1,0,v6,Benar,1.0,,0.8002,0.8002,0.0,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),2,1,v6,Benar,1.0,,0.7852,0.7852,0.0,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),4,1,v6,Benar,1.0,,0.6665,0.6665,0.0,아이들은 서로 욕을 한다.,오락실 게임 중 상대 아이들과 설민수가 거칠게 욕설을 주고받는 대사 일치
+T5-v6 + PenyaringV6c + v5_v6c_bge_boost(tau_std) (Tahap 6C ablasi v6),5,0,v6,Sebagian salah,0.5,Tokoh tertukar,0.6455,0.6455,0.0,설민수는 친구들에게 시비를 건다.,설민수가 시비를 걸고 때린 대상은 본인의 '친구들'이 아니라 마음에 안 드는 녀석들이나 허세 부리던 상대임
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),1,0,v6,Benar,1.0,,0.7751,0.749,0.6663,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),2,0,v9L,Benar,1.0,,0.8352,0.6807,0.1913,지수원은 친척 형 중에 27살짜리 형이 있다고 말한다.,Sesuai ucapan Ji Suwon kepada Seol Hyorim bahwa ia memiliki sepupu laki-laki berusia 27 tahun.
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),2,1,v6,Benar,1.0,,0.7526,0.7227,0.6283,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),4,1,v6,Salah,0.0,Kejadian dikarang,0.758,0.6969,0.5035,아이들은 장난을 친다.,"해당 장면에 아이들이 장난치는 내용은 없으며, 오락실 게임 다툼 뒤 중학생들과 주먹다짐이 벌어지는 전개임"
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_super_ens + AsymPolicy (6C Policy-Only),5,0,v9L,Benar,1.0,,0.8218,0.7006,0.3167,설민수는 싸움에 재능이 있다고 속으로 생각한다.,Sesuai pikiran batin Seol Minsu dalam kilas balik bahwa ia memang memiliki bakat berkelahi.
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),1,0,v6,Benar,1.0,,0.8002,0.7681,0.6663,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),2,0,v9L,Benar,1.0,,0.8259,0.6736,0.1913,지수원은 친척 형 중에 27살짜리 형이 있다고 말한다.,Sesuai ucapan Ji Suwon kepada Seol Hyorim bahwa ia memiliki sepupu laki-laki berusia 27 tahun.
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + Sym6B (6C NLI-Only),2,1,v6,Benar,1.0,,0.7852,0.7475,0.6283,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),1,0,v6,Benar,1.0,,0.8002,0.76,0.6663,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+Dual-Dialog (v6+v9L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Full),2,1,v6,Benar,1.0,,0.7852,0.7381,0.6283,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),1,0,v6,Benar,1.0,,0.8002,0.7693,0.6972,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),2,0,v9L,Benar,1.0,,0.8259,0.6893,0.3706,지수원은 친척 형 중에 27살짜리 형이 있다고 말한다.,Sesuai ucapan Ji Suwon kepada Seol Hyorim bahwa ia memiliki sepupu laki-laki berusia 27 tahun.
+Tri-Gen (v6+v9L+v8L) + PenyaringV6c + v5_v6c_bge_boost + AsymPolicy (Tahap 6C Tri-Gen),2,1,v6,Benar,1.0,,0.7852,0.6888,0.4638,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치

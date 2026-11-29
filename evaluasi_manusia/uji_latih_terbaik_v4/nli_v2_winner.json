@@ -1,0 +1,40 @@
+{
+  "winner": "v2_ensemble",
+  "models": {
+    "v2_roberta": {
+      "dir": "model\\manhwa_nli_v2_roberta",
+      "name": "v2_roberta",
+      "backbone": "Huffon/klue-roberta-base-nli",
+      "max_length": 508,
+      "ep_best": 5,
+      "val_auc_orig": 0.8967,
+      "val_auc_swap": 0.8957,
+      "val_auc_gab": 0.8962,
+      "temperature": 1.9222,
+      "nll_val_before": 0.4317,
+      "nll_val_after": 0.3455
+    },
+    "v2_mdeberta": {
+      "dir": "model\\manhwa_nli_v2_mdeberta",
+      "name": "v2_mdeberta",
+      "backbone": "klue/roberta-large",
+      "max_length": 508,
+      "ep_best": 5,
+      "val_auc_orig": 0.8956,
+      "val_auc_swap": 0.8929,
+      "val_auc_gab": 0.8943,
+      "temperature": 2.2256,
+      "nll_val_before": 0.4676,
+      "nll_val_after": 0.3433
+    }
+  },
+  "mean_auc_all_4subsets": {
+    "v1_roberta": 0.7958,
+    "v2_ensemble": 0.7961,
+    "v2_mdeberta": 0.7785,
+    "v2_roberta": 0.7708
+  },
+  "v1_buta_bc2_auc_bs": 0.7932,
+  "v2_best_single_buta_bc2_auc_bs": 0.7847,
+  "beats_v1_threshold": false
+}

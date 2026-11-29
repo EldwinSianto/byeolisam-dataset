@@ -1,0 +1,41 @@
+﻿id,chapter,sumber,kalimat,lolos_final,v1_comb,v2e_comb,penilaian_llm,jenis_llm,catatan_llm
+ch020-R12,ch020,t5_bc_final_beam0;t5_bc_final_salvage,박동이 속으로 이 아이가 설효도 안 좋아한다는 것은 아닐 것 같다고 생각한다.,True,0.9729466676712035,0.13993391674011946,Benar,,박동이 속으로 지수원이 설효를 안 좋아한다는 게 아닐 것 같다고 생각하는 내용 일치
+ch030-R01,ch030,t5_ens_final_rerank,임용진이 양진수가 아직 오지 않았다고 하자 이리나가 박동이 맞다고 한다.,True,0.9679893612861634,0.5680684015154839,Salah,Hubungan/alasan salah,임용진 질문과 이리나가 박동 뒤통수를 때린 별개 장면(박동 맞구나)을 잘못 연결함
+ch030-R08,ch030,t5_bc_final_beam0;t5_bc_final_salvage,"지수원은 정철규가 자신의 친구라 하지 않았느냐고 묻고, 박동은 지금은 다 깐 상태라고 말한다.",True,0.9060137897729874,0.8009830683469772,Sebagian salah,Tokoh tertukar,지금은 쌩깐 상태라는 박동 답은 맞으나 정철규는 지수원 자신이 아니라 박동 등의 동창임
+ch040-R05,ch040,t5_ens_final_rerank,성희준은 술자리 분위기를 내지 말라고 한다.,True,0.9748967051506042,0.8355885922908783,Salah,Kejadian dikarang,'분위기 □□내지(망치지) 말고'를 '분위기를 내지 말라'로 정반대 의미로 왜곡
+ch040-R12,ch040,t5_bc_final_salvage;t5_ens_final_rerank,조우리는 그 오빠가 사람을 걱정되게 하기 때문에 지금이 좋다고 답한다.,True,0.9597308516502381,0.8137726366519928,Benar,,조우리가 철규 오빠보다 지금이 좋다고 말한 대사 일치
+ch050-R04,ch050,t5_bc_final_salvage;t5_ens_final_rerank,양진수는 거짓말한 것이 없다며 자퇴하라고 한다.,True,0.9721371531486511,0.846903868019581,Salah,Hubungan/alasan salah,부모님이 자퇴하라고 했다는 말을 남에게 자퇴하라고 권유한 것처럼 오독함
+ch050-R05,ch050,t5_ens_final_rerank,이리나가 양진수에게 박동과 싸웠는지 묻는다.,True,0.964601743221283,0.6423292413353919,Benar,,이리나가 양진수에게 박동과 싸웠는지 물은 대사 일치
+ch058-R07,ch058,t5_bc_final_beam0;t5_bc_final_salvage,박동과 김인섭이 지수원의 게임 실력을 비교하는 것은 매너가 아니라고 한다.,True,0.9559526920318604,0.7776606291532517,Sebagian salah,Tokoh tertukar,비교하는 게 매너 없다고 한 것은 김인섭이고 박동은 비교를 한 장본인임
+ch063-R09,ch063,t5_bc_final_beam0;t5_bc_final_salvage;t5_ens_final_rerank,김광운은 이안아에게 먼저 집에 가라고 한다.,True,0.9744599103927613,0.8563389778137207,Salah,Tokoh tertukar,먼저 집에 간다고 말한 사람은 김광운 본인이며 상대 이름도 하이안('이안아' 오기)임
+ch068-R01,ch068,t5_ens_final_rerank,지수원은 설효림의 상태가 안 좋다고 한다.,True,0.9356618642807006,0.5447225823998452,Benar,,지수원이 설효림 상태도 안 좋아 보인다고 한 말 일치
+ch073-R12,ch073,t5_bc_final_beam0;t5_bc_final_salvage,박동은 이리나에게 눈이 부은 것을 사과하고 어깨를 피고 다니라고 한다.,True,0.5294275999069213,0.800342282652855,Sebagian salah,Tokoh tertukar,어깨를 펴고 다니라는 박동 말은 맞으나 미안하다고 말한 쪽은 박동이 아니라 이리나(반어적 사과)임
+ch076-R06,ch076,t5_ens_final_rerank,이대규는 같은 기차를 못 타겠다고 한다.,True,0.9753484606742858,0.5721584647893906,Salah,Hubungan/alasan salah,잠든 김지성이 지금 튀어와도 같은 기차를 못 탄다고 말한 것이지 이대규 본인이 못 탄다고 한 게 아님
+ch076-R18,ch076,t5_bc_final_beam0;t5_ens_final_rerank,"이리나와 박동은 언제 내렸는지 묻고, 이리나는 둘이 알아서 잘 오겠다며 출발한다.",True,0.9364032864570617,0.5390176951885224,Sebagian salah,Tokoh tertukar,뒤절은 일치하나 언제 내렸는지 물은 사람은 박동이며 이리나는 동의한 것임
+ch076-R22,ch076,t5_ens_final_rerank,지수원은 속으로 설렜다.,True,0.964437747001648,0.6081907138228417,Benar,,지수원이 속으로 설레어한 내용 일치
+ch080-R10,ch080,t5_bc_final_salvage;t5_ens_final_rerank,지수원은 너무 좋다고 한다.,True,0.9738026976585388,0.8437650352716446,Benar,,지수원이 설효림의 말에 호응해 너무 좋다고 한 대사 일치
+ch080-R18,ch080,t5_ens_final_rerank,김인섭은 지수원이 준 술에 취해 토하겠다고 한다.,True,0.9626534104347229,0.8342324346303941,Sebagian salah,Tokoh tertukar,김인섭이 술에 취해 토할 것 같다는 건 맞으나 술을 준 사람은 지수원이 아니라 어른(아저씨)임
+ch084-R01,ch084,t5_bc_final_beam0;t5_bc_final_salvage,"박동은 설효림에게 무슨 일이냐고 묻고, 설이효림은 지금 집에 온다고 한다.",True,0.5557008236646652,0.5009465634822845,Sebagian salah,Nama tidak dikenal,설효림 이름을 '설이효림'으로 오기하고 박동은 형 말을 물었음
+ch087-R12,ch087,t5_bc_final_beam0;t5_bc_final_salvage;t5_ens_final_rerank,지수원과 박동은 연예인이 온 것을 보고 놀란다.,True,0.9455588936805724,0.6593909829854966,Salah,Kejadian dikarang,실제로 연예인이 온 게 아니라 기대만 한 것이고 박동은 의아해했을 뿐임
+ch092-R04,ch092,t5_bc_final_beam0;t5_bc_final_salvage,"설효림이 지수원에게 선물을 주고, 박동과 이리나가 당구장에 가자고 한다.",False,0.5290029689669609,0.28698972426354885,Salah,Tokoh tertukar,"생일 선물(그림)을 받은 쪽은 설효림이고, 당구장 제안은 박동이 이리나에게 한 것임"
+ch092-R09,ch092,t5_bc_final_salvage;t5_ens_final_rerank,지수원은 혼자 있을 때 주려고 한다.,True,0.9750501155853272,0.8779380351305008,Benar,,지수원이 선물을 혼자 있을 때 주겠다고 속으로 결심한 내용 일치
+ch102-R08,ch102,t5_ens_final_rerank,홍애라는 속으로 이 오빠가 쓰레기 오빠라고 생각한다.,True,0.9755768775939941,0.7494736880064011,Sebagian salah,Kejadian dikarang,김광운에게 '쓰레기 오빠'라고 한 것은 맞으나 속마음이 아니라 입 밖 대사(ucapan)이고 지칭 인물도 불분명함
+ch112-R10,ch112,t5_bc_final_beam0;t5_bc_final_salvage,박동은 속으로 지수원이 이제 접을 거라고 생각한다.,False,0.12356748841702937,0.05161209721118212,Salah,Tokoh tertukar,접겠다고 말하고 속으로 결심한 주체는 박동이 아니라 지수원임
+ch122-R07,ch122,t5_bc_final_beam0;t5_bc_final_salvage,지수원이 이대규에게 돈을 빌려 달라고 하자 설효림은 신경 쓰지 말라고 한다.,False,0.1350315347313881,0.41499375198036437,Sebagian salah,Tokoh tertukar,설효림이 신경 끄라고 한 것은 맞으나 돈을 빌리려 한 사람은 설효림이지 지수원이 이대규에게 빌려 달라고 한 게 아님
+ch122-R16,ch122,t5_ens_final_rerank,설효림은 왜 왔느냐고 묻는다.,True,0.9680925965309143,0.7308451458811761,Benar,,설효림이 지수원에게 왜 왔느냐고 물은 대사 일치
+ch130-R01,ch130,t5_bc_final_beam0;t5_bc_final_salvage,원수지가 연습장에 있는 만화를 본 지수원에게 다음 특별활동 때 보여 달라고 한다.,True,0.19659380614757538,0.27602926492691043,Sebagian salah,Tokoh tertukar,다음 특별활동 때 보자고 한 것은 원수지가 맞으나 원수지 연습장 만화를 지수원이 본 것이 아니라 원수지가 지수원의 연습장을 먼저 본 것임
+ch130-R08,ch130,t5_bc_final_beam0;t5_bc_final_salvage;t5_ens_final_rerank,원수지는 자신이 본 사람 중에 제일 잘 그리는 것 같다고 말한다.,True,0.9703108072280884,0.835066905617714,Salah,Tokoh tertukar,'내가 본 사람 중에 제일 잘 그리는 거 같아'는 원수지 옆 미상(Unknown) 인물의 대사임
+ch130-R09,ch130,t5_bc_final_beam0;t5_bc_final_salvage;t5_ens_final_rerank,이리나는 박미진에게 박동이 편지를 쓰는 것이 신기하다며 한번 보자고 한다.,True,0.9693968176841736,0.6870742715895176,Benar,,이리나가 박미진 등에게 박동이 글 쓰는 게 신기하다며 편지를 같이 보자고 한 흐름과 일치
+ch135-R01,ch135,t5_bc_final_beam0;t5_bc_final_salvage,설효림이 지수원에게 넘어지겠다며 소리친다.,False,0.970169186592102,0.20688129514455797,Salah,Tokoh tertukar,넘어지겠다고 말한 사람은 지수원이고 설효림은 '시끄러!'라고 소리침
+ch139-R11,ch139,t5_bc_final_salvage,홍애라가 원수지에게 안경을 벗고 가라고 한다.,True,0.9710604071617126,0.8612618654966355,Benar,,홍애라가 원수지에게 안경을 꼭 벗고 가라고 말한 내용 일치
+ch143-R06,ch143,t5_ens_final_rerank,"설효림이 지수원에게 왜 갑자기 울고 그러냐고 묻고, 그는 진짜로 우는 거냐고 묻는다.",True,0.9577679306268692,0.4245383238419891,Sebagian salah,Kejadian dikarang,설효림이 왜 우느냐고 물은 것은 맞으나 지수원(그는)이 물은 '진짜로?'는 사귀자는 말을 뜻한 것이지 우는지 물은 게 아님
+ch143-R13,ch143,t5_bc_final_salvage,설효림이 지수원에게 집에 가서 더 울었다고 말한다.,True,0.9739181756973266,0.789150619506836,Benar,,설효림이 지수원에게 집에 가서 더 울었지 않느냐고 말한 대사 일치
+ch150-R03,ch150,t5_bc_final_beam0;t5_ens_final_rerank,"박동은 김인섭에게 준현이 담배를 폈냐고 묻고, 지수원은 옆에 있던 애가 핀 것이 아니라고 답한다.",True,0.9376742362976074,0.69756321310997,Sebagian salah,Hubungan/alasan salah,앞절 박동의 질문은 맞으나 지수원은 '옆에 있던 애가 핀 거 아니냐'고 추측했지 핀 것이 아니라고 부정한 게 아님
+ch150-R09,ch150,t5_bc_final_salvage,지수원은 옆에 있던 애가 핀 것이 아니라고 답한다.,True,0.9009626984596253,0.7990943014621734,Salah,Hubungan/alasan salah,지수원은 '옆에 있던 애가 핀 거 아니냐'고 추측했을 뿐 핀 것이 아니라고 답한 게 아님
+ch160-R14,ch160,t5_ens_final_rerank,지수원은 속으로 기뻐한다.,True,0.9723708152770997,0.7331549435853958,Benar,,지수원이 커플옷·눈빛·생일선물 제안 등을 두고 속으로 설레고 기뻐한 여러 속마음 장면과 부합함
+ch170-R01,ch170,t5_ens_final_rerank,설민수는 엄마에게 설효림과 둘이 살면 잔소리를 줄이고 혼자 나가 살 거라고 말한다.,True,0.9647264003753663,0.8302140891551972,Sebagian salah,Tokoh tertukar,설민수가 혼자 나가 살겠다고 한 것은 맞으나 '설효림과 둘이 살며 잔소리를 줄이라'고 말한 대상은 설민수 본인이 아니라 엄마임
+ch170-R09,ch170,t5_bc_final_beam0;t5_bc_final_salvage,설효림이 엄마에게 외식을 시켜 달라고 하자 엄마는 화를 내고 설민수는 밥이나 먹으라고 한다.,True,0.970435619354248,0.705344295501709,Salah,Kejadian dikarang,엄마가 이미 외식을 시켜 준 상황이며 설효림이 외식을 시켜 달라고 요구하거나 엄마가 거기서 화낸 장면은 없음
+ch185-R19,ch185,t5_bc_final_beam0;t5_bc_final_salvage,설효림이 옷 방에서 단장 중이다.,True,0.9742554187774658,0.7741179674863816,Salah,Tokoh tertukar,옷 방에서 단장 중이던 인물은 설효림이 아니라 김진경임
+ch195-R08,ch195,t5_bc_final_beam0;t5_ens_final_rerank,"임용진이 마한결에게 왜 자꾸 우리 학교를 기웃거리는지 묻고, 마한은은 복수라도 하겠다고 한다.",True,0.9380547225475311,0.4585896089673043,Salah,Nama tidak dikenal,임용진의 질문 앞절만 맞고 마한결을 '마한은'으로 오기했으며 복수 언급 화자도 미상(Unknown) 인물임
+ch195-R13,ch195,t5_ens_final_rerank,지수원은 다리 힘이 풀려 넘어질 것 같다고 속으로 생각한다.,True,0.9754273891448975,0.8864463984966279,Benar,,지수원이 속으로 다리 힘이 풀려 넘어질 것 같다고 생각한 내용 일치
+ch210-R13,ch210,t5_bc_final_beam0;t5_bc_final_salvage;t5_ens_final_rerank,한성옥은 여자친구가 있는 사람에게 분위기가 달라진 것을 느끼고 일찍 잠이나 자라고 한다.,True,0.9751501917839049,0.8895690947771073,Sebagian salah,Hubungan/alasan salah,한성옥이 분위기 변화와 여자친구 있는 사람임을 의식한 속마음은 맞으나 '일찍 잠이나 자자'는 스스로에게 한 독백이지 남에게 자라고 말한 게 아니며 문장 연결도 부자연스러움

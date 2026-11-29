@@ -1,0 +1,395 @@
+﻿id,penilaian,jenis,catatan
+ch020-R01,Sebagian salah,Format rusak,앞절 양진수 고백은 일치하나 뒷절은 오인호가 부른 노래 가사를 말한 내용처럼 오독
+ch020-R02,Salah,Tokoh tertukar,이준현이 당구 치는 법을 가르친 대상은 오인호이고 지수원은 뒤늦게 도착함('지 씨' 오기 포함)
+ch020-R03,Sebagian salah,Tokoh tertukar,박동 속마음은 일치하나 이제 안 숨기겠다고 말한 이는 양진수임
+ch020-R04,Benar,,지수원이 속으로 기분이 더럽다고 생각하는 내용 일치
+ch020-R05,Sebagian salah,Tokoh tertukar,지수원에게 담배·술 냄새를 추궁한 인물은 김인섭 단독이며 이준현·오인호는 해당 발언을 하지 않음
+ch020-R06,Benar,,양진수가 지수원도 아직 설효림을 좋아하는 줄 알고 찝찝할 뻔했다고 한 대사 일치
+ch020-R07,Benar,Salinan dialog,김인섭 대사를 거의 그대로 옮김(사실 관계는 일치)
+ch020-R08,Benar,,박동의 추궁과 양진수의 자퇴 언급 맥락 모두 일치
+ch020-R09,Benar,,박동이 양진수에게 언제부터 설효림을 좋아했는지 물은 대사 일치
+ch020-R10,Salah,Tokoh tertukar,라떼월드에 설효림과 놀려고 따라간 주체는 설민수가 아니라 양진수임
+ch020-R11,Benar,,양진수의 고백 선언과 지수원의 속마음 모두 일치
+ch020-R12,Benar,,박동이 속으로 지수원이 설효를 안 좋아한다는 게 아닐 것 같다고 생각하는 내용 일치
+ch020-R13,Benar,,양진수가 지수원에게 고백 사실을 말하자 박동이 발끈하며 따지는 흐름과 일치
+ch020-R14,Salah,Format rusak,오인호가 부른 노래 가사('카난한' 오탈자 포함)를 실제 대화 내용으로 오독함
+ch020-R15,Salah,Tokoh tertukar,이준현이 당구 자세를 가르친 대상은 지수원이 아니라 오인호(오노)임
+ch020-R16,Sebagian salah,Tokoh tertukar,앞절 양진수 고백은 일치하나 오해할까 봐 전화를 숨겼다고 한 이는 박동이 아니라 성희준임
+ch020-R17,Salah,Tokoh tertukar,고백하겠다는 양진수가 부럽다고 생각한 것이지 지수원 본인이 고백할 수 있어서 좋다고 한 게 아님
+ch020-R18,Salah,Tokoh tertukar,이준현이 가르친 대상은 오인호이며 늦었다고 말한 사람도 지수원임
+ch030-R01,Salah,Hubungan/alasan salah,임용진 질문과 이리나가 박동 뒤통수를 때린 별개 장면(박동 맞구나)을 잘못 연결함
+ch030-R02,Benar,,교복을 태우는 정철규를 보고 중딩 때와 변한 게 없다고 생각하는 박동 속마음 일치
+ch030-R03,Salah,Tokoh tertukar,혼자 뭘 해보려곤 했냐고 따진 사람은 설효림이지 양진수가 아님
+ch030-R04,Sebagian salah,Hubungan/alasan salah,공부에 전념하란 말은 학급 전체에게 했고 운동장 흡연도 다른 학생이 먼저 알린 것임
+ch030-R05,Benar,,교복을 태우는 정철규를 보며 중학교 때와 달라진 게 없다고 생각하는 박동 속마음 일치
+ch030-R06,Sebagian salah,Tokoh tertukar,임용진이 철규 소식을 전한 대상은 박동 단독이며 이리나는 현장에 없음
+ch030-R07,Salah,Tokoh tertukar,나국중 언급은 임용진의 비하 발언이고 철규가 후배에게 욕한 사실이 없으며 뒤절도 왜곡됨
+ch030-R08,Sebagian salah,Tokoh tertukar,지금은 쌩깐 상태라는 박동 답은 맞으나 정철규는 지수원 자신이 아니라 박동 등의 동창임
+ch030-R09,Benar,,정철규와는 지금 연을 끊고 쌩깐 상태라는 박동 대사 일치
+ch030-R10,Salah,Tokoh tertukar,양진수가 안 왔다고 말한 이는 박동이며 이리나가 그 말에 놀란 장면도 없음
+ch030-R11,Sebagian salah,Tokoh tertukar,잘못한 게 뭐냐며 억울해한 것은 맞으나 설효림에게 한 말이 아니라 양진수의 속마음임
+ch030-R12,Salah,Hubungan/alasan salah,'누가 담배 싸물으래'(흡연 질책)를 담배를 물라는 말로 반대로 오독했고 설효림 대사도 회상임
+ch030-R13,Benar,,설효림이 혼자 뭘 해보려곤 했냐고 추궁한 대사 일치
+ch030-R14,Sebagian salah,Nama tidak dikenal,양진수를 '양진우'로 잘못 표기함
+ch040-R01,Sebagian salah,Format rusak,대사를 거의 그대로 옮기다 'ᄌᄅ/ᄉᄁ가' 자모 깨짐과 비문이 발생함(화자 양진수는 일치)
+ch040-R02,Benar,,지수원이 성희준에게 미안해한 대사 일치
+ch040-R03,Benar,,양진수가 지수원에게 발끈한 말과 이대규가 적당히 하라고 말린 내용 모두 일치
+ch040-R04,Salah,Tokoh tertukar,지수원을 보호한 이는 박동(양진수 속마음)이고 설효림과 친하다고 말한 이도 성희준임
+ch040-R05,Salah,Kejadian dikarang,'분위기 □□내지(망치지) 말고'를 '분위기를 내지 말라'로 정반대 의미로 왜곡
+ch040-R06,Salah,Tokoh tertukar,사과한 사람은 지수원이고 성희준은 지수원이 틀린 말을 한 건 아니라고 다독인 것임
+ch040-R07,Sebagian salah,Tokoh tertukar,뒤절 조우리의 말은 맞으나 철규와 싸운 이유를 물은 사람도 지수원이 아니라 조우리임
+ch040-R08,Salah,Kejadian dikarang,지수원은 양진수 태도를 따졌고 박동·이대규는 말렸지 지수원을 놀리지 않음
+ch040-R09,Sebagian salah,Tokoh tertukar,뒤절 조우리 말은 맞으나 앞절 내용도 정철규가 아니라 조우리가 한 말임
+ch040-R10,Salah,Tokoh tertukar,술기운 때문이라고 생각한 것은 양진수가 아니라 지수원 본인의 행동임
+ch040-R11,Salah,Hubungan/alasan salah,성희준은 김지성 등에게 왜 쓸데없이 자리를 만들었냐며 나무랐지 사과한 것이 아님
+ch040-R12,Benar,,조우리가 철규 오빠보다 지금이 좋다고 말한 대사 일치
+ch050-R01,Salah,Tokoh tertukar,사과도 못 받았는데 왜 자기가 사과하냐고 속으로 반문한 주체는 지수원 본인임
+ch050-R02,Sebagian salah,Kejadian dikarang,점심시간 반찬 언급은 맞으나 김지성이 코다리조림을 먹으며 대화한 장면은 아님
+ch050-R03,Salah,Hubungan/alasan salah,부모님이 자퇴하라고 했다는 양진수의 말을 남에게 자퇴하라고 말한 것처럼 왜곡함
+ch050-R04,Salah,Hubungan/alasan salah,부모님이 자퇴하라고 했다는 말을 남에게 자퇴하라고 권유한 것처럼 오독함
+ch050-R05,Benar,,이리나가 양진수에게 박동과 싸웠는지 물은 대사 일치
+ch050-R06,Salah,Hubungan/alasan salah,박동은 밥 먹으러 가던 길이라 했고 선생(anon_c053)이 부른 이유가 양진수 때문이라고 한 것임
+ch050-R07,Benar,,학교생활이 억울하다는 양진수의 속마음과 박동과 싸웠는지 묻는 이리나 대사 모두 일치
+ch050-R08,Salah,Tokoh tertukar,사과도 못 받고 왜 사과하냐고 생각한 대상은 양진수가 아니라 지수원 본인임
+ch050-R09,Salah,Hubungan/alasan salah,불편했던 한 시간은 점심 직전 수업 시간 소감이지 식단을 외우는 친구들에게 한 말이 아님
+ch050-R10,Benar,,양진수를 분노하게 만든 게 자리를 빼앗은 자신(지수원)이라는 지수원의 속마음 일치
+ch050-R11,Salah,Tokoh tertukar,김지성이 어떻냐고 묻자 양진수가 김지성을 보고 못생겼다고 놀린 장면으로 주객이 뒤바뀜
+ch050-R12,Benar,,학교 생활에 대해 억울해하는 양진수의 속마음 일치
+ch050-R13,Benar,,철규와 연락이 안 된다는 양진수 속마음과 코다리조림을 싫어한다는 임용진 대사 모두 일치
+ch050-R14,Sebagian salah,Format rusak,입력 형식(화자: 대사)이 그대로 노출되었으나 속마음 내용은 일치
+ch050-R15,Salah,Hubungan/alasan salah,밥을 먹으러 가던 박동을 선생이 양진수 문제로 부른 것이지 양진수 때문에 밥을 먹으러 간 게 아님
+ch050-R16,Benar,,고백을 후회하고 친구들과 설효림의 거리를 체감하는 양진수 속마음 일치
+ch058-R01,Salah,Kejadian dikarang,놀이터 앞에서 키스하는 커플을 발견한 장면이지 이준현·오인호가 놀이터를 찾은 게 아님
+ch058-R02,Salah,Tokoh tertukar,담배 피우는 이유를 물은 사람은 하이안(대상은 김광운)임
+ch058-R03,Sebagian salah,Tokoh tertukar,이준현 대답은 맞으나 게임 실력 비교가 매너 없다고 한 것은 김인섭 단독임(박동이 비교함)
+ch058-R04,Benar,,오인호를 보고 무슨 생각을 하는지 궁금해하는 박동의 속마음 일치
+ch058-R05,Salah,Tokoh tertukar,피우고 싶으면 피우라고 말한 대상은 하이안 자신이 아니라 김광운(오빠)임
+ch058-R06,Salah,Kejadian dikarang,유진고 교복 키스 목격과 이리나에게 맞고 농담으로 골절을 외친 박동 장면을 전혀 다른 사건으로 왜곡
+ch058-R07,Sebagian salah,Tokoh tertukar,비교하는 게 매너 없다고 한 것은 김인섭이고 박동은 비교를 한 장본인임
+ch058-R08,Salah,Format rusak,'물어보지 말고 그냥 피워'를 '피우지 말고 그냥 피우라'로 모순되게 왜곡
+ch058-R09,Sebagian salah,Kejadian dikarang,향수는 이미 용돈을 모아 사 둔 상태이며 선물 반응을 기대하는 장면임
+ch058-R10,Salah,Kejadian dikarang,'안 피우던 애'를 정반대인 '피우던 아이'로 부정어를 누락하여 의미를 뒤집음
+ch058-R11,Sebagian salah,Hubungan/alasan salah,키스맨 티셔츠가 같다는 대상이 '어제 이리나가 입었던 티셔츠'라는 핵심 맥락이 빠짐
+ch058-R12,Benar,,이리나가 적은 용돈을 모아 오빠 생일선물로 향수를 샀다는 독백 내용 일치
+ch058-R13,Salah,Tokoh tertukar,어지럽다고 한 사람도 하이안 본인이고 앞으로 참지 말고 피우라고 한 대상이 김광운임
+ch058-R14,Benar,,이리나에게 맞은 뒤 장난스럽게 골절이라며 병원비를 내놓고 가라고 한 박동 대사 일치
+ch063-R01,Salah,Tokoh tertukar,'이안아'는 하이안의 오타 호칭이고 빌릴 게 있으면 말하라고 한 사람도 하이안이 아니라 이리나임
+ch063-R02,Salah,Tokoh tertukar,화가 나서 매를 휘둘러 가발이 벗겨진 주체는 하이안이 아니라 선생임
+ch063-R03,Benar,,삼촌이 할머니를 대신 봐 주신다고 해서 나왔다는 김광운 대사 일치
+ch063-R04,Sebagian salah,Tokoh tertukar,삼촌 언급은 일치하나 사람을 착각했을 수도 있다고 속으로 생각한 이는 이리나가 아니라 김광운임
+ch063-R05,Benar,,하루 동안 많은 일이 있었다는 김광운의 속마음 일치
+ch063-R06,Salah,Tokoh tertukar,할머니 걱정을 물은 건 설효림이지만 밥 먹으러 가자고 제안한 사람은 김광운임
+ch063-R07,Sebagian salah,Tokoh tertukar,김인섭 질문은 일치하나 매점에 가자고 한 사람은 이리나가 아니라 설효림임
+ch063-R08,Sebagian salah,Format rusak,홍애라의 말 내용은 일치하나 입력 태그('홍애라:')가 그대로 출력됨
+ch063-R09,Salah,Tokoh tertukar,먼저 집에 간다고 말한 사람은 김광운 본인이며 상대 이름도 하이안('이안아' 오기)임
+ch063-R10,Benar,,모카빵 때문에 서두르는 홍애라 대사와 라벨상 박동 발화('오늘따라 더 못생겼네') 일치
+ch063-R11,Salah,Tokoh tertukar,어제 뭐 했는지 물은 사람은 김인섭(대상 지수원)임
+ch063-R12,Salah,Tokoh tertukar,고기를 굽느라 못 먹는 대상은 이리나가 아니라 김광운('여보')이며 인사 장본인도 설효림·김진경임
+ch068-R01,Benar,,지수원이 설효림 상태도 안 좋아 보인다고 한 말 일치
+ch068-R02,Sebagian salah,Kejadian dikarang,이리나가 알아서 한다고 말한 건 김진경이 맞으나 속마음이 아니라 입 밖 대사임
+ch068-R03,Salah,Hubungan/alasan salah,실수인가 싶었던 것은 전화가 바로 끊어진 상황이지 리나 연락이 안 온 일이 아님
+ch068-R04,Salah,Tokoh tertukar,매점 아이스크림 이야기를 한 사람은 박동이고 박미진·김진경은 자리에 없으며 '박미진과 박미진' 중복 비문임
+ch068-R05,Benar,,박동이 매점에 가자고 한 대사 일치
+ch068-R06,Sebagian salah,Tokoh tertukar,김광운 정체 밝힘은 맞으나 박동은 지수원이 알려줘 전화를 받았지 지수원에게 걸려온 전화가 아님
+ch068-R07,Benar,,김광운이 자신을 이리나 남자친구라고 밝힌 대사 일치
+ch068-R08,Salah,Nama tidak dikenal,본인 이름 김광운을 '김광우'로 오기하고 '나 알지?' 질문을 남을 안다는 서술로 왜곡
+ch068-R09,Sebagian salah,Tokoh tertukar,잘 된 거라고 한 이는 박동이 맞으나 얘기해서 일이 커졌나 걱정한 사람은 지수원임
+ch068-R10,Salah,Tokoh tertukar,설효림 상태를 걱정한 이는 지수원이고 이대규가 김진경에게 '여자친구 설효림'이라 말한 적 없음
+ch068-R11,Salah,Kejadian dikarang,연락을 끊지 못하는 스스로를 두고 '안 되는 건가' 탄식한 독백을 '생각하면 안 된다고 말함'으로 왜곡
+ch068-R12,Salah,Tokoh tertukar,따진 건 김진경이고 헤어지라고 권한 건 김지성이며 이대규·김진경 사이 일이 아님
+ch068-R13,Benar,,설효림 상태를 보고 박동과 지수원이 걱정하는 대화 흐름과 일치
+ch073-R01,Sebagian salah,Hubungan/alasan salah,박동의 말은 일치하나 앞절 '쌈(쌤) 부르자'는 선생을 부르자는 뜻이지 싸움을 부르자는 뜻이 아님
+ch073-R02,Benar,,설효림의 동행 제안과 이제 괜찮다는 이리나의 답 모두 일치
+ch073-R03,Benar,,꼬르륵 소리에 대한 이리나의 해명과 편의점 가자는 박동 대사 모두 일치
+ch073-R04,Benar,,박동이 대화로 풀자고 말한 대사 일치
+ch073-R05,Salah,Tokoh tertukar,미안하다고 말한 사람은 설효림이고 김진경도 본인 얘기를 했을 뿐 남에게 정신 차리라 하지 않음
+ch073-R06,Salah,Format rusak,평소 혼자 가던 길이 어둡다고 생각한 독백을 '자신이 어두운 길'이라는 비문으로 왜곡
+ch073-R07,Benar,,이리나에게 친구를 만나러 가는 중이라고 답한 박동 대사 일치
+ch073-R08,Benar,,배가 꼬르륵거린 이유를 오늘 아무것도 안 먹어서라고 답한 이리나 대사 일치
+ch073-R09,Benar,,평소 혼자 잘 가던 길이 유독 어둡게 느껴지는 이리나 속마음 일치
+ch073-R10,Salah,Tokoh tertukar,하이안·홍애라를 꾸짖고 벌을 준 주체는 학생들이 아니라 선생(Unknown)임
+ch073-R11,Salah,Tokoh tertukar,셋을 혼낸 것은 학생들이 아니라 선생이며 '체육관에 다니라'는 질책을 시비 거는 상황으로 왜곡
+ch073-R12,Sebagian salah,Tokoh tertukar,어깨를 펴고 다니라는 박동 말은 맞으나 미안하다고 말한 쪽은 박동이 아니라 이리나(반어적 사과)임
+ch073-R13,Salah,Tokoh tertukar,쌍수를 했다는 대상은 이대규가 아닌 '그 사람'이고 불공평하다고 속으로 생각한 이도 박동이 아니라 지수원임
+ch073-R14,Salah,Tokoh tertukar,설효림·김진경이 이리나를 데려다주려 한 것이지 김진경에게 같이 가자고 한 게 아님
+ch073-R15,Salah,Tokoh tertukar,"'야 말려, 말려!!'는 미상(Unknown) 인물 대사이고 입력 형식('이대규:')까지 노출됨"
+ch073-R16,Sebagian salah,Tokoh tertukar,앞절 박동 대사는 맞으나 친구가 다른 학교에 있다고 답한 사람도 이리나가 아니라 박동임
+ch073-R17,Sebagian salah,Tokoh tertukar,앞절은 맞으나 다른 학교 친구가 있다고 말한 사람도 이리나가 아니라 박동임
+ch076-R01,Sebagian salah,Tokoh tertukar,뒤절 이리나 걱정은 맞으나 설민수 전화 걱정을 말한 이는 박동이 아니라 설효림임
+ch076-R02,Benar,,열차 출발 시점에 이리나가 효림과 수원이 알아서 잘 올 거라 말한 내용 일치
+ch076-R03,Benar,,설효림이 첫 외박 설렘 직후 화장실에 폰을 두고 온 사실을 깨달은 내용 일치
+ch076-R04,Sebagian salah,Format rusak,주어를 구체 이름 대신 '그는'으로 썼고 과거 경험을 소개한 것이지 제안한 게 아님
+ch076-R05,Salah,Tokoh tertukar,언제 내렸는지 궁금해한 사람은 박동이고 내린 대상이 지수원임
+ch076-R06,Salah,Hubungan/alasan salah,잠든 김지성이 지금 튀어와도 같은 기차를 못 탄다고 말한 것이지 이대규 본인이 못 탄다고 한 게 아님
+ch076-R07,Benar,,오노를 대장으로 치켜세운 박동 대사와 화장실에 가겠다는 이리나 대사 모두 일치
+ch076-R08,Salah,Tokoh tertukar,대장으로 세운 대상은 오노이지 박동 본인이 아니며 금방 친해지자고 말한 것도 이대규 단독임
+ch076-R09,Benar,,설효림이 혼자 제대로 올 수 있을지 걱정하는 이리나 대사 일치
+ch076-R10,Salah,Kejadian dikarang,선글라스를 선물받은 적 없으며 설효림의 관심을 받은 사람도 초반엔 박동이었음
+ch076-R11,Benar,,설효림이 첫 외박 설렘 직후 잃어버린 핸드폰을 찾으러 가는 상황 일치
+ch076-R12,Benar,,박동도 얼굴에 다 티가 난다고 생각하는 지수원의 속마음 일치
+ch076-R13,Benar,,여행 출발을 앞두고 설레하는 지수원 속마음 일치
+ch076-R14,Benar,,김인섭의 여친 소개와 이리나 목걸이를 구석기라며 놀리는 박동 대사 모두 일치
+ch076-R15,Benar,,김지성이 전화를 안 받아 자는 게 확실하다고 말한 박동 대사 일치
+ch076-R16,Salah,Tokoh tertukar,알아서 따라가겠다고 한 이는 설효림이고 이리나는 둘이 알아서 잘 올 거라 말한 것임
+ch076-R17,Salah,Tokoh tertukar,설효림의 관심을 한 몸에 받은 상대는 박동이며 지수원은 이를 질투해 견제한 것임
+ch076-R18,Sebagian salah,Tokoh tertukar,뒤절은 일치하나 언제 내렸는지 물은 사람은 박동이며 이리나는 동의한 것임
+ch076-R19,Benar,,박동이 이리나의 목걸이를 보고 구석기라며 놀린 내용 일치
+ch076-R20,Sebagian salah,Tokoh tertukar,앞절 박동 대사는 일치하나 같은 기차를 못 탄다는 대상은 이대규가 아니라 김지성임
+ch076-R21,Benar,,설효림이 혼자 제대로 올 수 있을지 걱정하는 이리나 대사 일치
+ch076-R22,Benar,,지수원이 속으로 설레어한 내용 일치
+ch076-R23,Benar,,박동이 오노를 이번 여행의 대장이라고 한 대사 일치
+ch076-R24,Benar,,친구들이 서로 친해지는 걸 보며 뿌듯해하는 지수원의 속마음 일치
+ch080-R01,Benar,,술 취한 설효림을 보고 일행이 웃고 떠드는 상황과 마지막 지수원의 반응 모두 일치
+ch080-R02,Salah,Kejadian dikarang,이리나는 아빠의 소주 취향을 떠올렸을 뿐이고 얼굴이 빨개진 건 술을 마신 이리나 본인임
+ch080-R03,Benar,,설민수에게 걸리면 큰일날 거라는 설효림 속마음 일치
+ch080-R04,Benar,,술을 우연히 먹어봐서 잘 모른다는 지수원 해명 일치
+ch080-R05,Benar,,몰래 온 여행에서 술을 마시면 설민수에게 걸릴까 무서워하는 설효림 속마음 일치
+ch080-R06,Salah,Kejadian dikarang,처음인가 자문한 뒤 셀 수도 없이 많았으므로 그럴 리 없다고 부정해 반대 서술임
+ch080-R07,Sebagian salah,Format rusak,대사에 '너' 인칭 대명사가 섞였고 김인섭을 놀린 대사와 본인 음주 답변이 어색하게 합쳐짐
+ch080-R08,Sebagian salah,Format rusak,어른(아저씨)의 훈계 내용 자체는 일치하나 문장에 발화 주체가 생략됨
+ch080-R09,Salah,Tokoh tertukar,술을 어른에게 배워야 하며 어른 술자리를 알려주겠다고 한 사람은 아이들이 아니라 어른(아저씨)임
+ch080-R10,Benar,,지수원이 설효림의 말에 호응해 너무 좋다고 한 대사 일치
+ch080-R11,Sebagian salah,Tokoh tertukar,설효림 질문은 맞으나 박미진 무리가 주말마다 마신다고 전한 것이지 지수원이 박미진과 같이 마신 게 아님
+ch080-R12,Salah,Tokoh tertukar,선생님이셨나 의아해한 게 박동이며 정신 차리고 마시라 한 것도 어른이지 아이들이 아님
+ch080-R13,Sebagian salah,Tokoh tertukar,이리나·김인섭이 취한 건 맞으나 박동 본인이 취해 얼굴이 빨개졌다는 묘사는 없음
+ch080-R14,Salah,Tokoh tertukar,실수하지 않길 바라며 술을 준 주체는 어른(아저씨)이지 지수원의 속마음이 아님
+ch080-R15,Benar,,박동과 이대규가 술 이야기를 나눈 대화 일치
+ch080-R16,Sebagian salah,Tokoh tertukar,지수원 해명과 설효림·이대규의 술 대화는 맞으나 박미진은 대화에 직접 참여하지 않음
+ch080-R17,Salah,Kejadian dikarang,이리나가 옆에 앉은 것은 셀 수도 없이 많아 처음 본 일이 아니며 스스로도 아니라고 부정함
+ch080-R18,Sebagian salah,Tokoh tertukar,김인섭이 술에 취해 토할 것 같다는 건 맞으나 술을 준 사람은 지수원이 아니라 어른(아저씨)임
+ch084-R01,Sebagian salah,Nama tidak dikenal,설효림 이름을 '설이효림'으로 오기하고 박동은 형 말을 물었음
+ch084-R02,Benar,,설효림이 통화하는 동안 박동과 이리나가 서로 조용히 하라고 한 상황 일치
+ch084-R03,Salah,Nama tidak dikenal,'호빗'(이리나 별명 오기 '호밋')에게 지금 말하면 다 죽는다는 농담을 '호밋이 마지막'으로 오독
+ch084-R04,Sebagian salah,Tokoh tertukar,뒤절 설효림의 속마음은 일치하나 여행 갔다 왔다고 말해보라고 권유한 쪽은 이리나임
+ch084-R05,Salah,Kejadian dikarang,설민수가 경포대에서 차로 집으로 오는 상황이지 이리나·설효림이 경포대로 기차를 타고 가려는 게 아님
+ch084-R06,Sebagian salah,Tokoh tertukar,둘 다 겁먹은 건 맞으나 '어떤 오빠를 두고 있는지' 의문을 품은 인물은 김인섭 단독임
+ch084-R07,Salah,Kejadian dikarang,이리나는 기차가 없을 수도 있다고 걱정했지 기차를 타고 가자고 제안한 게 아님
+ch084-R08,Sebagian salah,Hubungan/alasan salah,이리나는 설효림에게 오빠한테 여행 갔다 왔으니 간섭 그만두라고 말해버리라고 권유한 것임
+ch084-R09,Salah,Kejadian dikarang,귀가 제한 시간 두 시간 안에 달려가는 중이며 김인섭은 남기로 해 정반대 내용임
+ch084-R10,Sebagian salah,Format rusak,어떤 친구들이 무엇을 따라 나서는지 맥락이 지나치게 생략됨
+ch084-R11,Salah,Tokoh tertukar,집에 온다고 한 사람은 설효림 본인이 아니라 오빠 설민수이며 '이리나' 중복 표기 오류도 있음
+ch084-R12,Salah,Tokoh tertukar,설민수 일행 측이 길 가는 여자에게 같이 놀자고 말한 것이지 누군가가 설민수에게 노자고 한 게 아님
+ch084-R13,Sebagian salah,Tokoh tertukar,감당할 수 없는 말은 하지 말라는 박동 조언은 맞으나 고민하는 쪽은 박동이 아니라 설효림임
+ch084-R14,Sebagian salah,Hubungan/alasan salah,설민수는 설효림에게 전화해 어디냐고 물었고 조용히 하라고 먼저 말한 쪽은 박동임(이리나도 응수함)
+ch087-R01,Benar,,두발 단속 현장에서 도망쳐야겠다고 생각하는 홍애라 속마음 일치
+ch087-R02,Salah,Tokoh tertukar,선물을 준비했다고 발표한 사람은 선생님/교장(Unknown)이지 홍애라의 속마음이 아님
+ch087-R03,Salah,Tokoh tertukar,신고 언급은 미상 학생들 말이고 여자보다 머리가 기니 자신부터 자르라고 한 인물은 쓰리형임
+ch087-R04,Salah,Tokoh tertukar,신고하겠다고 외친 것은 미상 학생들이며 홍애라는 머리 자르기를 피하려 도망치다 붙잡힘
+ch087-R05,Salah,Kejadian dikarang,방학 중 출석을 잘 기록했다는 교장/선생의 훈화 내용으로 저 넷만 기록하거나 방학 중 두발검사를 한 게 아님
+ch087-R06,Salah,Tokoh tertukar,인원체크를 지시한 것은 선생이고 이리나는 트집 잡히지 말라고 조언한 것임
+ch087-R07,Salah,Tokoh tertukar,집합 및 인원체크는 선생 지시로 이뤄졌으며 박동과 이리나가 인원을 체크한 게 아님
+ch087-R08,Sebagian salah,Hubungan/alasan salah,슈시가 서프라이즈로 나올 거라 기대한 것은 맞으나 홍애라가 직접 두발검사를 받은 상태가 아니라 바리깡 장면을 보고 부정한 것임
+ch087-R09,Salah,Tokoh tertukar,머리 긴 학생들을 무대 위로 올리라고 지시한 주체는 상지고 학생들이 아니라 선생(교장 측)임
+ch087-R10,Benar,,슈시를 기대하다가 무대 위 실습생의 바리깡을 보고 당황하는 홍애라 상상 일치
+ch087-R11,Benar,,슈시를 보려고 맨 앞자리를 잡은 뒤 자리를 안 뺏기게 조심하겠다고 생각하는 홍애라 속마음 일치
+ch087-R12,Salah,Kejadian dikarang,실제로 연예인이 온 게 아니라 기대만 한 것이고 박동은 의아해했을 뿐임
+ch087-R13,Benar,,기대했던 '하이스쿨 오브 락' 행사가 없다는 걸 깨닫고 허탈해하는 홍애라 속마음 일치
+ch087-R14,Sebagian salah,Format rusak,홍애라 속마음 내용 일부지만 주어 없이 느낌표로 끝나는 불완전 문장
+ch092-R01,Sebagian salah,Hubungan/alasan salah,'짠 것처럼 다 나갔다는 건 뻔하지'라는 설효림의 혼잣말에서 결론('뻔하지')이 빠지고 답한 것처럼 서술됨
+ch092-R02,Salah,Tokoh tertukar,최기량은 대화에 없으며 '앞으로도 종종 그려주면 좋아하겠지'는 지수원의 속마음이고 이대규가 그림 전달 여부만 물음
+ch092-R03,Benar,,박동이 속으로 노골적인 가수 선정이라고 생각한 내용 일치
+ch092-R04,Salah,Tokoh tertukar,"생일 선물(그림)을 받은 쪽은 설효림이고, 당구장 제안은 박동이 이리나에게 한 것임"
+ch092-R05,Salah,Kejadian dikarang,지수원이 성식영 노래를 불러 분위기를 잡으려다 야유받고 설효림도 웃었을 뿐 둘이 노래를 들으며 분위기를 잡은 게 아님
+ch092-R06,Salah,Kejadian dikarang,"케이크가 묻은 건 설효림 옷이고, 지수원은 가져온 그림을 담백하게 주려 긴장했지 그림을 그려 달라고 한 게 아님"
+ch092-R07,Salah,Hubungan/alasan salah,'기계가 이상해서'는 지수원이 노래 실수를 변명한 말이며 애들이 나간 이유는 몰래 생일 파티를 준비하기 위함임
+ch092-R08,Salah,Tokoh tertukar,생일빵 맞자고 말한 사람은 미상(Unknown) 친구이며 박동은 빗맞았다고 말함
+ch092-R09,Benar,,지수원이 선물을 혼자 있을 때 주겠다고 속으로 결심한 내용 일치
+ch092-R10,Sebagian salah,Tokoh tertukar,이리나·이대규의 생일 축하는 맞으나 생일빵 맞자고 한 건 미상(Unknown)이며 지수원은 가담하지 않았음
+ch092-R11,Sebagian salah,Hubungan/alasan salah,화장을 두 번 해야 한다는 말은 맞으나 생일빵(크림) 때문에 투덜대며 따진 것이지 변명이 아님
+ch092-R12,Benar,,이리나·김진경이 선물을 주고 지수원이 혼자 있을 때 주려 한 내용 모두 일치
+ch092-R13,Sebagian salah,Kejadian dikarang,다 나간 것을 본 것은 맞으나 속마음은 '저거만 나갔으면 둘만 남는건데'이지 둘만 남는 것을 아쉬워한 게 아님
+ch092-R14,Benar,,이대규가 지수원에게 그림을 줬는지 물은 대사 일치
+ch102-R01,Salah,Tokoh tertukar,'우리 그 정도밖에 안 되나'라고 말한 사람은 친구들이 아니라 최기량임
+ch102-R02,Sebagian salah,Hubungan/alasan salah,"최기량은 술 마셔도 괜찮은지 물으며 안 마셔도 된다고 했지 괜찮다고 단정한 것은 홍애라이며, 뒤절 속마음은 일치함"
+ch102-R03,Sebagian salah,Tokoh tertukar,"생일인 사람은 최기량이 소개한 미상(Unknown) 인물이고 홍애라가 축하한 것이며, 뒤절 홍애라 속마음은 일치함"
+ch102-R04,Salah,Tokoh tertukar,'왜 이렇게 늦게 들어와'라며 놀린 대상은 최기량이 아니라 김광운임
+ch102-R05,Salah,Tokoh tertukar,"담배를 피운 건 홍애라가 아니며, 효림과 연락한다는 말도 홍애라가 아니라 김광운이 최기량에게 한 말임"
+ch102-R06,Benar,,홍애라가 (같이 노는 것을) 바라던 일이라고 속으로 생각한 내용과 일치
+ch102-R07,Sebagian salah,Format rusak,최기량이 골목에 마음을 읽은 듯 나타나길 바랐다는 내용 자체는 대화와 통하나 속마음이 아니라 입 밖 대사(ucapan)이며 '나타나... 나타나길' 중복 비문임
+ch102-R08,Sebagian salah,Kejadian dikarang,김광운에게 '쓰레기 오빠'라고 한 것은 맞으나 속마음이 아니라 입 밖 대사(ucapan)이고 지칭 인물도 불분명함
+ch102-R09,Salah,Tokoh tertukar,인기 많은 사람 접으라고 말한 사람은 홍애라이며 놀란 장면도 없음
+ch102-R10,Sebagian salah,Kejadian dikarang,"인형은 원래 홍애라 본인 것으로 선물받은 것이 아니며, 같이 노는 것을 기대한 내용만 일치함"
+ch102-R11,Sebagian salah,Format rusak,대사와 내용은 통하나 속마음이 아니라 입 밖 대사(ucapan)이며 '나타나... 나타나길' 중복 비문임
+ch102-R12,Sebagian salah,Format rusak,홍애라의 대사 내용과 화자는 맞으나 요약문이 아닌 '홍애라 :' 대사 스크립트 형식 및 자모 분리('ᄌᄂ')로 출력됨
+ch102-R13,Salah,Tokoh tertukar,인기 많은 사람을 접으라고 한 사람은 홍애라이며 홍애라가 최기량을 쳐다본 것임
+ch102-R14,Benar,,홍애라가 학교에 다니지 않는 무리를 보며 분위기가 빡세다고 속으로 생각한 내용 일치
+ch102-R15,Salah,Tokoh tertukar,왜 불렀느냐고 따진 사람은 미상 인물(누나)이고 '우리 그 정도밖에 안 되나'라고 답한 사람이 최기량임
+ch112-R01,Benar,,지수원이 설효림에게 듣고 싶은 것만 들을 것이라며 말을 다 했다고 맞받아친 내용 일치
+ch112-R02,Salah,Tokoh tertukar,말을 건 사람은 박동이 아니라 설효림('그 오빠'를 두고 지수원에게 한 말)이며 지수원은 본인 말이 심했다고 한 게 아니라 설효림의 말이 심하다고 항의함
+ch112-R03,Sebagian salah,Tokoh tertukar,지수원이 알아서 하라고 말한 것은 맞으나 '너 잘났으니까'를 '자신이 잘났으니'로 주체를 잘못 바꿈
+ch112-R04,Salah,Tokoh tertukar,그림을 보여 준 쪽은 설효림이며 그린 사람도 설민수가 아니라 얼빵이(지수원)임
+ch112-R05,Salah,Tokoh tertukar,아는 게 있는지 물은 쪽은 지수원이 아니라 설효림임
+ch112-R06,Salah,Nama tidak dikenal,물어본 주체가 지수원이 아니라 설효림이며 '설효민림'이라는 잘못된 이름이 등장함
+ch112-R07,Salah,Tokoh tertukar,다른 사람처럼 소리쳐 설효림을 당황시킨 사람은 이리나가 아니라 지수원이며 '이리나와 이리나' 중복 오류도 있음
+ch112-R08,Sebagian salah,Tokoh tertukar,아무것도 없다고 말한 쪽은 설효림이 아니라 지수원이며 뒤절의 설효림 발언은 일치함
+ch112-R09,Salah,Nama tidak dikenal,"설효림을 '설효성'으로, 지수원을 '지광교'로 잘못 표기함"
+ch112-R10,Salah,Tokoh tertukar,접겠다고 말하고 속으로 결심한 주체는 박동이 아니라 지수원임
+ch112-R11,Sebagian salah,Format rusak,이리나가 (설효림이) 수원이에게 멍충이 소리를 들었다고 놀린 것은 맞으나 목적어(설효림)가 빠지고 '봤다고 한다'로 왜곡됨
+ch112-R12,Sebagian salah,Tokoh tertukar,설효림의 반박과 지수원이 알아서 하라고 한 말은 맞으나 '너 잘났으니까'를 '자신이 잘났으니'로 주체를 잘못 바꿈
+ch112-R13,Salah,Tokoh tertukar,화장실(쉬 싸러) 가는 사람은 박동이 아니라 지수원이며 박동은 물어본 것임
+ch112-R14,Sebagian salah,Tokoh tertukar,뒤절 이리나가 질투 때문일 거라 말한 것은 일치하나 앞절에서 소리친 주체를 지수원 대신 '이리나와 이리나'로 잘못 씀
+ch112-R15,Salah,Kejadian dikarang,"지수원이 접겠다고 말한 대상은 박동(설효림에 대한 마음)이며, '전교 1등'은 지수원을 부른 미상 학생의 호칭임"
+ch112-R16,Salah,Hubungan/alasan salah,지수원이 문제 답을 두고 말하자 이리나가 헷갈려 했고 뒤에서 13번 답을 다시 물었을 뿐 13번이냐고 놀린 게 아님
+ch112-R17,Salah,Tokoh tertukar,그림은 이리나가 아니라 설효림의 그림이며 설효림 이름도 '설효리'로 오기함
+ch122-R01,Salah,Kejadian dikarang,"저녁을 먹었는데도 배고파진 상황이며, 설효림은 매점에서 계란을 판 것이 아니라 사려고 물어본 것임"
+ch122-R02,Sebagian salah,Format rusak,설효림의 속마음('하루가 더럽게 길다') 내용과는 부합하나 누구의 생각인지 주어(인물)가 완전히 생략됨
+ch122-R03,Salah,Kejadian dikarang,이대규가 보낸 것은 편지가 아니라 설효림에게 돈을 빌려주라고 보낸 지수원임
+ch122-R04,Salah,Kejadian dikarang,설효림은 식혜가 왜 이렇게 맛있어 보이냐고 생각했지 맛있어 보이지 않는다고 한 게 아니며 '(속마음)' 표기도 어색함
+ch122-R05,Sebagian salah,Format rusak,지수원의 속마음과 내용은 통하나 구체 이름 대신 '그는'을 썼고 자신에게 주는 휴식(선물)이라는 대상이 빠짐
+ch122-R06,Sebagian salah,Tokoh tertukar,설효림이 잘 먹겠다고 한 것은 맞으나 음식을 사 준 주체는 지수원인데 문장 구조상 설효림이 지수원에게 사 준 것처럼 서술됨
+ch122-R07,Sebagian salah,Tokoh tertukar,설효림이 신경 끄라고 한 것은 맞으나 돈을 빌리려 한 사람은 설효림이지 지수원이 이대규에게 빌려 달라고 한 게 아님
+ch122-R08,Sebagian salah,Tokoh tertukar,설효림이 혼자 먹느냐고 말한 것은 통하나 '잘 먹을게'라며 본인이 먹겠다고 했지 지수원에게 잘 먹으라고 한 게 아님
+ch122-R09,Salah,Tokoh tertukar,'아직 제대로 풀지도 않았다'는 설효림의 속마음이고 '왜 의심을 안 해?'는 지수원의 입 밖 대사로 두 인물의 발화와 속마음을 섞음
+ch122-R10,Sebagian salah,Hubungan/alasan salah,설효림이 속으로 궁상맞다고 느낀 것은 맞으나 그 대상은 가출한 자신의 처지이지 식혜가 아님
+ch122-R11,Salah,Tokoh tertukar,"왜 전화 안 했냐고 물은 사람은 김지성이고, 돈 빌리고 다닐 것 같지 않다고 말한 사람도 설효림이 아니라 지수원(설효림을 지칭)임"
+ch122-R12,Benar,,지수원이 설효림에게 라면과 식혜를 건넨 대사 및 상황과 일치
+ch122-R13,Sebagian salah,Kejadian dikarang,설효림이 목이 막혀 식혜를 먹고 싶어 한 것은 맞으나 지수원이 준 것은 라면과 식혜뿐이며 만두는 원문에 없음
+ch122-R14,Sebagian salah,Format rusak,앞절 지수원이 이대규에게 한 말은 일치하나 뒤절은 '그는' 대명사가 모호하고 지수원이 집에서 나가며 한 말(금방 들어올게)의 맥락이 어긋남
+ch122-R15,Salah,Kejadian dikarang,설효림은 가진 돈이 적어 이게 전 재산이냐고 자탄한 뒤 매점이 열었는지 물었을 뿐 전 재산이 매점에 있다고 생각하지 않았음
+ch122-R16,Benar,,설효림이 지수원에게 왜 왔느냐고 물은 대사 일치
+ch130-R01,Sebagian salah,Tokoh tertukar,다음 특별활동 때 보자고 한 것은 원수지가 맞으나 원수지 연습장 만화를 지수원이 본 것이 아니라 원수지가 지수원의 연습장을 먼저 본 것임
+ch130-R02,Salah,Tokoh tertukar,오늘 느낌이 좋다고 말한 사람도 이리나가 아니라 박미진임
+ch130-R03,Sebagian salah,Format rusak,지수원이 이름 철자를 거꾸로 하면 같다는 취지의 대사이나 '나네(나 자신)'를 동사 '난다고'로 오역하고 '원수지가' 조사도 비문임
+ch130-R04,Sebagian salah,Tokoh tertukar,설효림 속마음은 맞으나 때린 쪽은 이리나 혼자(맞은 쪽이 박동)이며 앞절 '난다고' 표현도 원문의 '나네(지수원 본인)'를 오독함
+ch130-R05,Salah,Kejadian dikarang,"원수지는 연습장을 지금 보여주지 않고 다음 특별활동으로 미뤘으며, 그림쟁이 습성은 원수지 대사가 아니라 내레이션(Narration)임"
+ch130-R06,Benar,,이리나가 박동이 글을 쓴다는 점이 신기하다고 말한 대사 일치
+ch130-R07,Sebagian salah,Tokoh tertukar,설효림이 소개팅을 싫다고 한 것은 맞으나 박미진이 자기 자신(박미진)에게 소개팅 이야기를 했다는 앞절 서술이 잘못됨
+ch130-R08,Salah,Tokoh tertukar,'내가 본 사람 중에 제일 잘 그리는 거 같아'는 원수지 옆 미상(Unknown) 인물의 대사임
+ch130-R09,Benar,,이리나가 박미진 등에게 박동이 글 쓰는 게 신기하다며 편지를 같이 보자고 한 흐름과 일치
+ch130-R10,Benar,,설효림이 소개팅 같은 건 싫다고 말한 대사 일치
+ch130-R11,Sebagian salah,Tokoh tertukar,"지수원이 자기 본 실력을 발휘한 그림이 없어 아쉬워한 것은 맞으나, 원수지 연습장을 본 게 아니라 원수지가 지수원의 새 연습장을 빌려 간 상황임"
+ch130-R12,Sebagian salah,Format rusak,대화의 주요 내용은 맞으나 '지수원의 초딩 그 자체였다며 웃겼다'처럼 조사('의')와 서술어('웃겼다')가 비문임
+ch135-R01,Salah,Tokoh tertukar,넘어지겠다고 말한 사람은 지수원이고 설효림은 '시끄러!'라고 소리침
+ch135-R02,Sebagian salah,Kejadian dikarang,"이리나가 화장실에 갔느냐고 물은 것은 입 밖 대사(질문)이지 속마음이 아니며, 속마음은 '건들지 말아야겠다'임"
+ch135-R03,Salah,Kejadian dikarang,지수원은 매점에 갔다 오는 길이라고 답했지 길을 물은 게 아니며 박미진·설효림이 매점에 가는 장면도 아님
+ch135-R04,Sebagian salah,Tokoh tertukar,인섭의 말대로 할지 고민한 것은 맞으나 껌을 사러 왔다고 말한 사람은 원수지이지 지수원이 사러 가자고 제안한 게 아님
+ch135-R05,Sebagian salah,Tokoh tertukar,원수지가 번호를 알려 달라고 한 것은 맞으나 그림 그리다 궁금한 게 있으면 자신이 지수원에게 물어보려 한 것이지 지수원더러 물어보라고 한 게 아님
+ch135-R06,Benar,,원수지가 연습장을 보여주면서 메모(ㅈㅅㅇ♡)를 안 지운 실수를 한 상황과 일치
+ch135-R07,Salah,Kejadian dikarang,지수원은 매점에 갔다 오는 길이었고 설효림이 '또 가'라고 쏘아붙였을 뿐 셋이 매점에 가는 것이 아님
+ch135-R08,Salah,Tokoh tertukar,'3%의 확률을 밀고 나갈 거냐'고 말한 사람은 김인섭이며 100% 상대인 원수지 대신 설효림을 좇는 걸 뜻한 것임
+ch135-R09,Sebagian salah,Kejadian dikarang,원수지가 메모를 안 지운 사실을 말한 것은 맞으나 친구들은 화를 낸 게 아니라 차라리 고백하라며 부추김
+ch135-R10,Sebagian salah,Tokoh tertukar,뒤절 '3% 확률을 밀고 나갈 거냐'는 물음은 맞으나 김인섭이 지수원에게 사귀라고 권한 상대는 설효림이 아니라 원수지('그 안경')임
+ch135-R11,Salah,Tokoh tertukar,원수지가 번호를 알려 달라고 말한 상대는 자기 자신(원수지)이 아니라 지수원임
+ch135-R12,Salah,Hubungan/alasan salah,설효림은 퉁명스럽게 지수원더러 혼자 '또 가'라고 쏘아붙였지 함께 가자고 제안한 게 아님
+ch135-R13,Salah,Tokoh tertukar,3%의 확률을 언급하며 설득한 주체는 지수원이 아니라 김인섭이며 김인섭이 권한 상대는 원수지임
+ch139-R01,Salah,Kejadian dikarang,친구들이 원수지 외모 변신에 놀라 감탄한 장면은 있으나 홍애라와 원수지가 함께 놀란 내용은 없음
+ch139-R02,Sebagian salah,Tokoh tertukar,김휘철 꿈 이야기와 기선제압 농담은 홍애라가 맞으나 원수지가 짝사랑에게 고백하는 날이라고 말한 인물은 미상(Unknown) 친구임
+ch139-R03,Salah,Kejadian dikarang,거울을 보고 놀란 것은 맞으나 '순서가 틀린 건가'는 미상 친구가 화장 순서를 두고 한 말이지 거울 순서가 아님
+ch139-R04,Salah,Tokoh tertukar,고백할 거면 치마를 접어 올리라고 말한 사람은 홍애라 본인이(원수지에게 한 말)며 '치마를 접어서 올리고' 반복 비문임
+ch139-R05,Benar,,홍애라가 원수지에게 고백할 거면 치마를 접어 올리고 조끼를 벗으라고 말한 내용 일치
+ch139-R06,Benar,,원수지의 내레이션과 비를 보며 하루 종일 내릴지 생각하는 지수원 속마음과 부합함
+ch139-R07,Sebagian salah,Tokoh tertukar,뒤절 홍애라의 말은 맞으나 누구에게 고백하느냐고 물은 사람은 잠든 야자 감독 선생이 아니라 홍애라(원수지에게 질문)임
+ch139-R08,Sebagian salah,Hubungan/alasan salah,홍애라 꿈에 김휘철이 나왔다는 내용은 맞으나 잠을 깨서 짜증낸 것이지 누구를 놀린 게 아님
+ch139-R09,Sebagian salah,Format rusak,홍애라가 안경 벗고 가라고 한 것은 맞으나 원수지는 '벗으면 잘 안 보인다'고 했지 '안경이 잘 안 보인다'는 비문임
+ch139-R10,Sebagian salah,Tokoh tertukar,원수지가 화장품이 하나도 없다는 것은 맞으나 '화장해 본 적 없어'라고 직접 말한 인물은 미상(Unknown) 친구임
+ch139-R11,Benar,,홍애라가 원수지에게 안경을 꼭 벗고 가라고 말한 내용 일치
+ch139-R12,Sebagian salah,Tokoh tertukar,원수지가 화장품이 하나도 없다고 한 것은 맞으나 '화장해 본 적 없다'는 말은 미상 친구가 한 대사임
+ch139-R13,Benar,,홍애라가 안경 벗고 가면 100% 성공이라고 말한 대사 일치
+ch139-R14,Benar,,홍애라가 안경을 벗으라 하자 원수지가 벗으면 잘 안 보인다고 답한 내용 일치
+ch139-R15,Salah,Tokoh tertukar,"지수원은 비를 보며 혼자 생각했을 뿐 원수지와 함께 준비한 게 아니며, 원수지의 화장을 준비해 준 것은 친구들임"
+ch143-R01,Salah,Nama tidak dikenal,설효림 이름을 '지효림'으로 잘못 표기함
+ch143-R02,Sebagian salah,Tokoh tertukar,앞절 박동 말은 맞으나 뒤절은 박동이 지수원(지수)에게 문자를 보냈지만 답이 없다고 한 내용이지 이리나와 수지 일이 아님
+ch143-R03,Salah,Tokoh tertukar,1등으로 학교에 와 보는 게 처음이라고 속으로 생각한 사람은 이리나가 아니라 지수원임
+ch143-R04,Sebagian salah,Kejadian dikarang,고백 순간의 느낌 내용은 일치하나 설효림에게 말한 대사가 아니라 지수원의 내레이션(narasi)임
+ch143-R05,Salah,Nama tidak dikenal,지수원 이름을 '지가수원'으로 잘못 표기했으며 대답 맥락도 어긋남
+ch143-R06,Sebagian salah,Kejadian dikarang,설효림이 왜 우느냐고 물은 것은 맞으나 지수원(그는)이 물은 '진짜로?'는 사귀자는 말을 뜻한 것이지 우는지 물은 게 아님
+ch143-R07,Sebagian salah,Tokoh tertukar,집에 가서 더 울었다며 놀린 쪽은 설효림이나 매점에 가자고 제안한 사람은 지수원임
+ch143-R08,Sebagian salah,Kejadian dikarang,고백의 순간 느낌은 일치하나 설효림에게 말한 대사가 아니라 지수원의 내레이션(narasi)임
+ch143-R09,Benar,,박동이 여자들은 감이 있다고 말한 대사 일치
+ch143-R10,Benar,,이리나와 박동의 등굣길 대화 내용과 모두 일치
+ch143-R11,Benar,,지수원이 1등으로 학교에 온 것이 처음이라고 속으로 생각한 내용 일치
+ch143-R12,Sebagian salah,Format rusak,이리나가 고백을 방해할 거냐고 물은 내용은 맞으나 입 밖 대사이지 속마음이 아니며 '이리나의 속으로' 표현도 비문임
+ch143-R13,Benar,,설효림이 지수원에게 집에 가서 더 울었지 않느냐고 말한 대사 일치
+ch143-R14,Salah,Tokoh tertukar,"대화 화자(설효림↔지수원)가 전부 정반대로 뒤바뀌었으며 2인칭 대명사('너') 노출 및 띄어쓰기 누락('하자지수원은', '.지수원은') 비문임"
+ch150-R01,Benar,,지수원이 이준현에게 집으로 전화하겠다고 말한 대사 일치
+ch150-R02,Salah,Tokoh tertukar,3월 말에 눈이 온다고 말한 사람은 박동 혼자이며 이준현·박미진·김지성은 해당 발화를 하지 않음
+ch150-R03,Sebagian salah,Hubungan/alasan salah,앞절 박동의 질문은 맞으나 지수원은 '옆에 있던 애가 핀 거 아니냐'고 추측했지 핀 것이 아니라고 부정한 게 아님
+ch150-R04,Salah,Kejadian dikarang,캠코더로 영화 대사('구라를 치고 있다')를 흉내 내며 장난치는 미상 인물들의 상황극이지 김인섭이 실제로 거짓말을 치는 게 아님
+ch150-R05,Salah,Kejadian dikarang,'3월 말에 눈이 온다'는 박동의 말을 '눈을 뜰 예정이다'로 왜곡하고 이준현·박미진·김지성을 엮음
+ch150-R06,Salah,Hubungan/alasan salah,선생님이 인사를 재촉해 박동이 인사한 뒤 반장이 됐다고 알린 것이지 반장이 된 것을 알고 인사한 게 아니며 주어 연결도 어색함
+ch150-R07,Salah,Tokoh tertukar,화투·마음을 읽는다는 대사는 김인섭이 아니라 미상(Unknown) 친구들의 상황극이며 '화투를 치지 말라'는 내용도 아님
+ch150-R08,Salah,Tokoh tertukar,반장에게 욕했느냐고 김인섭에게 따진 사람은 박동이며 지수원에게 묻거나 설효림이 함께 물은 게 아님
+ch150-R09,Salah,Hubungan/alasan salah,지수원은 '옆에 있던 애가 핀 거 아니냐'고 추측했을 뿐 핀 것이 아니라고 답한 게 아님
+ch150-R10,Benar,,이준현이 속으로 자신의 자리가 없다고 생각한 내용 일치
+ch150-R11,Salah,Kejadian dikarang,'내 방 더러워지는 거 싫어서'와 중학교 때 캠코더를 떨어뜨렸다는 별개 대사를 잘못 인과로 엮었으며 주어('그는')도 불명확함
+ch150-R12,Sebagian salah,Tokoh tertukar,박동·김인섭이 놀린 것은 맞으나 체육복이 없어 빌린 쪽은 설효림이지 지수원이 체육복을 놓고 온 게 아님
+ch150-R13,Benar,,지수원이 오노와 같은 반인지 묻고 대화 중 이준현이 핸드폰을 압수당했다고 답한 내용 일치
+ch150-R14,Salah,Kejadian dikarang,친구들이 밖으로 나와 등교하는 장면은 있으나 원문에 방을 비운다는 서술이나 사건은 없음
+ch150-R15,Sebagian salah,Tokoh tertukar,뒤절 지수원의 말은 맞으나 겜방 가자고 문자를 보낸 사람은 지수원이고 이준현은 답장을 못 한 쪽임
+ch150-R16,Sebagian salah,Format rusak,방학 동안 못 봤고 오노와 같은 반이라는 앞부분은 맞으나 '니가 더 크다'의 대상(박동)이 생략되고 '넌'과 '~라며 ~라며' 비문이 섞임
+ch150-R17,Benar,,박동이 담배를 한 모금만 피고 싶다고 말한 대사 일치
+ch150-R18,Salah,Tokoh tertukar,2학년부터 중요하다고 말한 사람은 박동이 아니라 선생님이며 반장이 된 걸 알고 인사했다는 인과도 원문과 다름
+ch160-R01,Salah,Tokoh tertukar,설효림이 커플옷을 입는 날이 올 줄 상상도 못 했다고 말한 사람은 이리나 혼자이며 설효림을 주어로 묶어 잘못 서술함
+ch160-R02,Benar,,박미진이 내일 부를 노래 가사가 헷갈린다고 말한 내용 일치
+ch160-R03,Salah,Tokoh tertukar,"지수원이 설효림의 입술을 보는 걸 설효림이 본 상황이지 강혁이 아니며, '싫어하는 느낌이 아닌 듯하다'를 정반대('좋아하는 느낌이 아닌 것 같다')로 왜곡함"
+ch160-R04,Salah,Kejadian dikarang,학생이 '급식 빼놓고' 다 쓰레기라고 말했는데 급식까지 포함시켰고 전신거울·고데기 등 세부 맥락과 주어도 왜곡됨
+ch160-R05,Salah,Kejadian dikarang,박동이 뽀뽀도 안 한 커플을 질투하냐고 농담하자 이리나는 아니라고 부인했을 뿐 둘이 커플옷을 질투한 게 아님
+ch160-R06,Salah,Kejadian dikarang,"박동은 반장 말에 안 따르는 친구들에게 '반란을 일으키냐'고 했지 본인이 반란을 일으킨 게 아니며, 지수원도 속으로 설레었을 뿐 놀라지 않음"
+ch160-R07,Sebagian salah,Tokoh tertukar,1반 일정이 끝나고 자유시간이 된 것은 맞으나 자신의 반으로 가겠다고 한 사람은 설효림 혼자('둘'이 아님)이며 1인칭 '우리 반'도 그대로 노출됨
+ch160-R08,Sebagian salah,Tokoh tertukar,생일선물로 뽀뽀를 해달라고 하라고 제안한 인물은 강혁이며 지수원은 처음엔 망설이다 설효림의 물음을 받고 나서야 그럴싸하다고 생각함
+ch160-R09,Benar,,지수원이 학생주임(학주)이 왜 온 것이냐고 속으로 탄식한 내용 일치
+ch160-R10,Sebagian salah,Tokoh tertukar,사진과 그림 거래 맥락 일부는 맞으나 실제 키가 그만했으면 좋겠다고 말한 사람은 설효림이 아니라 지수원임
+ch160-R11,Salah,Tokoh tertukar,기념품을 왜 샀느냐고 물은 대상은 미상(Unknown) 인물이고 박미진의 장기자랑 노래를 놀린 사람도 김인섭임
+ch160-R12,Salah,Hubungan/alasan salah,"강혁은 설효림의 싸이 글과 별개로 눈빛으로 '뽀뽀 오케이 사인'을 보냈다고 해석한 것이며, 박동과 함께 싸이 내용을 논한 게 아님"
+ch160-R13,Sebagian salah,Hubungan/alasan salah,뒤절 생일선물로 뽀뽀를 해달라고 하라는 말은 맞으나 '뽀뽀 오케이 사인'은 싸이에 적힌 게 아니라 설효림의 눈빛을 뜻함
+ch160-R14,Benar,,지수원이 커플옷·눈빛·생일선물 제안 등을 두고 속으로 설레고 기뻐한 여러 속마음 장면과 부합함
+ch160-R15,Benar,,선생님이 손을 놓고 다니라고 주의하자 지수원이 속으로 학주가 왜 왔는지 탄식한 흐름과 일치
+ch160-R16,Sebagian salah,Tokoh tertukar,김인섭이 내숭떨지 말라고 한 것은 맞으나 1반 사진을 찍으러 모이라는 말은 미상(Unknown) 학생이 김인섭에게 전한 것임
+ch170-R01,Sebagian salah,Tokoh tertukar,설민수가 혼자 나가 살겠다고 한 것은 맞으나 '설효림과 둘이 살며 잔소리를 줄이라'고 말한 대상은 설민수 본인이 아니라 엄마임
+ch170-R02,Salah,Tokoh tertukar,설효림이 말 좀 그따위로 하지 말고 변했다고 생각한 게 등신이라고 몰아세운 상대는 엄마가 아니라 오빠 설민수임
+ch170-R03,Sebagian salah,Tokoh tertukar,설효림이 사춘기 왔느냐고 물은 것은 맞으나 군대에 가는 대상은 설효림이 아니라 오빠 설민수임
+ch170-R04,Sebagian salah,Tokoh tertukar,혼자 나가 살며 간섭하지 말라고 한 말은 맞으나 '설효림과 둘이 살면 잔소리를 줄이라'는 말은 엄마와 설효림 둘이 살 때 엄마더러 잔소리 줄이라는 뜻임
+ch170-R05,Salah,Nama tidak dikenal,설효림 이름을 '설효리'로 잘못 표기함
+ch170-R06,Sebagian salah,Tokoh tertukar,설민수가 밥이나 먹으라고 한 것은 맞으나 외식 시켜주는데 왜 말 안 하느냐고 따진 상대는 엄마가 아니라 설민수임
+ch170-R07,Salah,Hubungan/alasan salah,"오락실·칼국수는 전날(토요일) 일이며, 설민수와 싸웠는지 물은 것은 일요일 외식 자리에서 엄마에게 한 질문임"
+ch170-R08,Benar,,지수원이 설효림에게 밥을 맛있게 먹고 왔는지 물은 대사 일치
+ch170-R09,Salah,Kejadian dikarang,엄마가 이미 외식을 시켜 준 상황이며 설효림이 외식을 시켜 달라고 요구하거나 엄마가 거기서 화낸 장면은 없음
+ch170-R10,Salah,Hubungan/alasan salah,친구들과 오락실에 갔다 칼국수를 먹은 날은 일요일 당일이 아니라 어제(학교 끝난 후)임
+ch185-R01,Salah,Kejadian dikarang,주점 이모(미상 어른)가 다음엔 민증을 위조해서라도 가져오라며 안쪽 테이블로 안내한 것이지 아이들이 위조해 검사하거나 지시한 게 아님
+ch185-R02,Benar,,설민수 방 침대에 누운 박동 말과 정철규를 불러 다시 싸워보라는 지수원 대사 일치
+ch185-R03,Sebagian salah,Kejadian dikarang,여기가 (미성년자 손님 받는 걸로) 유명하다는 말은 맞으나 속마음이 아니라 입 밖 대사(ucapan)임
+ch185-R04,Sebagian salah,Format rusak,김진경 속마음('얘라도 자기 관심사 얘기는 좋아한다') 내용과는 일치하나 '김진경:' 대본 형식이 그대로 노출됨
+ch185-R05,Benar,,지수원이 김진경이 오노(오인호)를 좋아해서 쉽지 않을 거라 속으로 생각한 내용 일치
+ch185-R06,Sebagian salah,Format rusak,김진경이 놀라 물은 대사는 맞으나 조사 '김진경이'로 인해 김진경이 오인호를 부른 것처럼 읽히는 비문임
+ch185-R07,Sebagian salah,Tokoh tertukar,Y-JAPAN 노래 연습 권유는 맞으나 '자기 관심사 얘기하는 걸 좋아한다'의 대상은 김진경이 아니라 오인호임
+ch185-R08,Salah,Tokoh tertukar,밍키가 잘 있다고 답한 이는 김진경(오인호는 안부를 물음)이며 지수원이 속으로 말을 들어 달라고 바란 대상도 설효림이 아니라 김진경임
+ch185-R09,Salah,Tokoh tertukar,술을 가져온 사람은 이대규이며 친구들이 김지성에게 술을 가져다 달라고 요청한 적 없음
+ch185-R10,Benar,,오인호가 요시키가 만든 음악(Y-JAPAN 노래)을 연습해 보라고 권유한 내용 일치
+ch185-R11,Benar,,지수원이 박동에게 정철규를 불러 다시 싸워 보라고 농담한 대사 일치
+ch185-R12,Salah,Tokoh tertukar,"설효림 집에 와 봤다고 말한 사람은 박동이고, 지수원은 속으로 설효림이 예쁘다고 생각했지 설효림이 집이 예쁘다고 한 게 아님"
+ch185-R13,Benar,,주점 주인(이모)이 학생 6명에게 다음엔 민증을 위조해 오고 단속 시 말해줄 테니 안쪽 테이블로 가라고 한 내용 일치
+ch185-R14,Benar,,미상 학생들이 안주로 과일화채를 골라 먹기로 하는 장면과 부합함
+ch185-R15,Salah,Tokoh tertukar,김진경 속마음 속 '자기 관심사 얘기하는 걸 좋아한다'의 대상은 김진경 본인이 아니라 오인호임
+ch185-R16,Benar,,지수원이 김진경의 오노 짝사랑이 쉽지 않을 거라 속으로 생각한 내용 일치
+ch185-R17,Salah,Tokoh tertukar,"버스가 바로 왔다고 말한 사람은 지수원이며, 설효림 집에 와 봤다고 말한 사람도 박동 단독임"
+ch185-R18,Benar,,김진경이 오인호를 불렀다는 말은 없지 않았느냐고 놀라 말한 대사 일치
+ch185-R19,Salah,Tokoh tertukar,옷 방에서 단장 중이던 인물은 설효림이 아니라 김진경임
+ch195-R01,Benar,,우범준이 마한결 대신 사과하겠다고 말한 대사 일치
+ch195-R02,Salah,Nama tidak dikenal,마한결 이름을 '마한은'으로 잘못 표기함
+ch195-R03,Benar,,우범준이 마한결에게 왜 자기 말을 안 따라주느냐고 따진 대사 일치
+ch195-R04,Sebagian salah,Kejadian dikarang,우범준이 대신 사과하겠다고 한 것은 맞으나 마한결은 지수원 여자친구에 대해 사과하지 않고 거부하며 주먹을 날림
+ch195-R05,Sebagian salah,Tokoh tertukar,'마지막' 경고는 임용진 말이 맞으나 맞고 오면 복수해 준다고 한 것은 마한결 쪽 짱 이야기를 비꼰 것이지 임용진이 복수 약속한 게 아님
+ch195-R06,Benar,,안시후가 임용진이 무서워 사실대로 못 말했다며 쉬는 시간에 바로 가자고 말한 대사 일치
+ch195-R07,Sebagian salah,Hubungan/alasan salah,지수원의 용기 한계와 다른 놈에게 사과받았다는 정신승리는 맞으나 교무실에 간 뒤 한 생각이 아니라 담임 호출을 들은 상황임
+ch195-R08,Salah,Nama tidak dikenal,임용진의 질문 앞절만 맞고 마한결을 '마한은'으로 오기했으며 복수 언급 화자도 미상(Unknown) 인물임
+ch195-R09,Benar,,임용진이 마한결에게 왜 자꾸 학교를 기웃거리냐고 물은 대사 일치('우리 학교'는 직설 어투 잔존)
+ch195-R10,Salah,Tokoh tertukar,지수원이 마한결에게 자기 여자친구에 대해 사과하라고 요구한 것이지 지수원이 사과한 게 아님
+ch195-R11,Salah,Nama tidak dikenal,임용진은 '너희 동네 애들이나 괴롭혀(우리 학교 오지 마)'라고 했지 괴롭히지 말라고 하지 않았으며 마한결 이름도 '마한은'으로 오기함
+ch195-R12,Sebagian salah,Hubungan/alasan salah,우범준이 양아치 짓인 걸 인정한다고 말한 것은 맞으나 본인이 대신 사과하며 봐달라고(사과를 받으라고) 했지 상대에게 사과하라고 한 게 아님
+ch195-R13,Benar,,지수원이 속으로 다리 힘이 풀려 넘어질 것 같다고 생각한 내용 일치
+ch195-R14,Salah,Nama tidak dikenal,내용은 마한결의 속마음과 일치하나 이름을 '마한은'으로 잘못 표기함
+ch195-R15,Sebagian salah,Tokoh tertukar,학교에 오지 말라고 경고한 것은 맞으나 임용진이 마한결을 때리고 본인의 입시 스트레스를 잘 풀었다고 한 것이지 마한결더러 풀라고 한 게 아님
+ch210-R01,Benar,,한성옥이 (박동의) 미니홈피를 가끔 구경하는 정도였는데 가까이서 마주쳤다는 속마음 내용과 일치
+ch210-R02,Salah,Tokoh tertukar,김인섭에게 소개받은 남자와 문자한 사람은 박미진(발언은 송세나)이고 이대로 졸업할 것 같다고 한 사람은 김진경임
+ch210-R03,Salah,Tokoh tertukar,속마음이지 박동에게 한 말이 아니며 구경한 대상도 박동의 미니홈피지 한성옥 본인 미니홈피가 아님
+ch210-R04,Salah,Tokoh tertukar,계단에서 갑자기 나타나 박동을 민망하게 한 인물('걔')은 이리나가 아니라 전 여친 한성옥임
+ch210-R05,Benar,,이리나가 박동의 첫 여자친구(한성옥)를 신경 쓰지 않을 수 없다고 속으로 생각한 내용 일치
+ch210-R06,Sebagian salah,Tokoh tertukar,설효림이 살을 빼야 한다고 답한 것은 맞으나 매점에 가자고 제안한 사람은 지수원 혼자이며 이리나는 제안하지 않음
+ch210-R07,Benar,,이리나가 박동의 전 여친이자 첫 여친인 한성옥이 자꾸 눈에 띈다고 속으로 생각한 내용 일치
+ch210-R08,Salah,Tokoh tertukar,고등학교 때 처음 보고 놀랐으나 가까이 마주친 뒤 아른거린다고 속으로 생각한 인물은 박동이 아니라 한성옥임
+ch210-R09,Salah,Tokoh tertukar,"안 사준다고 재촉한 건 미상 친구(대상은 박동)이고, 처음 봤을 때 놀랐다고 속으로 생각한 쪽도 한성옥임"
+ch210-R10,Salah,Tokoh tertukar,연습 더 하고 음료수를 사라며 지갑을 거덜 내겠다고 말한 대상은 한성옥이 아니라 농구 시합 상대 친구들(Unknown)임
+ch210-R11,Benar,,김진경이 남자친구 없이 이대로 졸업할 것 같다고 말한 내용과 부합함
+ch210-R12,Benar,,한성옥이 내 스타일 노래만 담겨 있다고 말하고 속으로 원래 주인에게 돌려주는 것뿐이라고 생각한 내용 일치
+ch210-R13,Sebagian salah,Hubungan/alasan salah,한성옥이 분위기 변화와 여자친구 있는 사람임을 의식한 속마음은 맞으나 '일찍 잠이나 자자'는 스스로에게 한 독백이지 남에게 자라고 말한 게 아니며 문장 연결도 부자연스러움
+ch210-R14,Benar,,김진경이 송세나와 김인섭이 사귀게 될 것 같다고 말한 대사 일치

@@ -1,0 +1,267 @@
+﻿pembicara,pembicara_romawi,target,target_romawi,urutan_arc,arc,dari_chapter,sampai_chapter,total_teks,sopan_pct,ragu_pct,tawa_pct,maki_pct,sikap_arc,contoh_kutipan,berubah_antar_arc
+강혁,Kang Hyeok,임용진,Lim Yongjin,1,짝사랑 시작,ch001,ch016,14,0.0,7.1,50.0,35.7,Suka Menggoda / Menekan Kasar,"[ch008, ucapan] ㅈㄴ 지루하기만 하고 재미가 없다, 재미가.",True
+강혁,Kang Hyeok,임용진,Lim Yongjin,2,양진수와의 갈등,ch017,ch055,12,0.0,16.7,16.7,16.7,Ketus / Bermusuhan,"[ch036, ucapan] ㅅ까, 뭔 말을 그렇게 하냐ㅋㅋ",True
+강혁,Kang Hyeok,임용진,Lim Yongjin,7,시즌 2 / Musim 2,ch145,ch217,10,0.0,10.0,0.0,10.0,Ketus / Bermusuhan,"[ch196, ucapan] 주먹 날린다고 다 해결되는 거 아니야~",True
+김광운,Kim Gwangun,박동,Park Dong,3,이리나 결별,ch056,ch074,8,0.0,14.3,0.0,14.3,Ketus / Bermusuhan,"[ch063, pikiran] 나를 못 본 건가..?",True
+김광운,Kim Gwangun,박동,Park Dong,5,최기량 등장,ch089,ch127,25,8.0,56.0,0.0,0.0,Sopan & Peduli,"[ch100, ucapan] 그냥 미안하다고 하고 싶었어.",True
+김인섭,Kim Inseop,박동,Park Dong,2,양진수와의 갈등,ch017,ch055,8,0.0,62.5,12.5,0.0,Akrab & Suka Bercanda,"[ch037, ucapan] ..이거.. 우리 반에 있길래,",True
+김인섭,Kim Inseop,박동,Park Dong,4,여름방학,ch075,ch088,26,3.8,11.5,3.8,0.0,Teman Biasa / Netral,"[ch075, ucapan] 별거없어~ 강 시골이야.",True
+김인섭,Kim Inseop,박동,Park Dong,5,최기량 등장,ch089,ch127,10,0.0,0.0,0.0,40.0,Ketus tapi Peduli (Tsundere / Campur),"[ch089, ucapan] 맞어, 같이 여행 한번 갔다온걸로 만족이 되냐?",True
+김인섭,Kim Inseop,박동,Park Dong,6,원수지 등장,ch128,ch144,10,0.0,70.0,0.0,10.0,Peduli / Mendukung,"[ch132, ucapan] 진짜 ㅈ같다고..",True
+김인섭,Kim Inseop,박동,Park Dong,7,시즌 2 / Musim 2,ch145,ch217,45,9.3,25.6,14.0,14.0,Ketus / Bermusuhan,"[ch149, ucapan] 안 사겨본거 티 내는 것도 아니고 ㅋㅋㅋ",True
+김인섭,Kim Inseop,이준현,Lee Junhyeon,1,짝사랑 시작,ch001,ch016,27,3.7,18.5,11.1,22.2,Ketus / Bermusuhan,"[ch004, ucapan] 잘됐네ㅋㅋ 이따가 나 빌려줘.",True
+김인섭,Kim Inseop,이준현,Lee Junhyeon,2,양진수와의 갈등,ch017,ch055,13,0.0,23.1,7.7,15.4,Ketus / Bermusuhan,"[ch020, ucapan] 그ㅅㄲ들이랑 이럴까봐 놀지 말랬던 거야.",True
+김인섭,Kim Inseop,이준현,Lee Junhyeon,7,시즌 2 / Musim 2,ch145,ch217,36,0.0,20.6,0.0,8.8,Peduli / Mendukung,"[ch151, ucapan] 원래 담배 폈냐?",True
+김인섭,Kim Inseop,지수원,Ji Suwon,1,짝사랑 시작,ch001,ch016,53,0.0,24.5,5.7,15.1,Ketus / Bermusuhan,"[ch002, ucapan] 아니, 나 말고 ㅂㅅ아!!!",True
+김인섭,Kim Inseop,지수원,Ji Suwon,2,양진수와의 갈등,ch017,ch055,58,1.8,19.6,10.7,23.2,Ketus / Bermusuhan,"[ch018, ucapan] 걔네랑 뭔 일이라도 있었냐?",True
+김인섭,Kim Inseop,지수원,Ji Suwon,4,여름방학,ch075,ch088,19,0.0,11.1,5.6,5.6,Ketus / Bermusuhan,"[ch080, pikiran] 안 먹었을텐데..",True
+김인섭,Kim Inseop,지수원,Ji Suwon,5,최기량 등장,ch089,ch127,17,6.7,6.7,0.0,6.7,Teman Biasa / Netral,"[ch094, ucapan] 여자애들끼리 그 얘기 안 하곤 못 배길 거니까.",True
+김인섭,Kim Inseop,지수원,Ji Suwon,6,원수지 등장,ch128,ch144,18,5.9,11.8,0.0,0.0,Menyukai / Hangat,"[ch133, ucapan] 그래. 널 좋아하는 애도 있는데",True
+김인섭,Kim Inseop,지수원,Ji Suwon,7,시즌 2 / Musim 2,ch145,ch217,52,0.0,19.2,7.7,3.8,Teman Biasa / Netral,"[ch153, ucapan] 뭐래는 줄 알어? 우리가 신경 한번 안 썼대.",True
+김지성,Kim Jiseong,박동,Park Dong,2,양진수와의 갈등,ch017,ch055,20,0.0,26.3,0.0,26.3,Ketus / Bermusuhan,"[ch024, ucapan] 난 어디 앉을까, 박동?",True
+김지성,Kim Jiseong,박동,Park Dong,5,최기량 등장,ch089,ch127,15,0.0,14.3,7.1,14.3,Teman Biasa / Netral,"[ch089, ucapan] ..야, 니네 줄넘기라도 하냐?",True
+김지성,Kim Jiseong,박동,Park Dong,7,시즌 2 / Musim 2,ch145,ch217,14,0.0,14.3,21.4,21.4,Suka Menggoda / Menekan Kasar,"[ch146, ucapan] 어제 박동이 혼자 네 명 따는 거 쩔지 않았냐ㅋㅋ",True
+김지성,Kim Jiseong,이대규,Lee Daegyu,2,양진수와의 갈등,ch017,ch055,16,0.0,31.2,6.2,12.5,Ketus / Bermusuhan,"[ch038, ucapan] 베프는 ㅆㅂ 얘들아 그런 문제냐 이게?",True
+김지성,Kim Jiseong,이대규,Lee Daegyu,5,최기량 등장,ch089,ch127,11,0.0,9.1,18.2,9.1,Tertekan / Kesal Diam-diam,"[ch092, ucapan] 뽀기라도 해다 줄까?",True
+김지성,Kim Jiseong,이대규,Lee Daegyu,7,시즌 2 / Musim 2,ch145,ch217,10,0.0,20.0,0.0,10.0,Teman Biasa / Netral,"[ch177, ucapan] 커플 되면 다들 우정 따윈 없다 이거지?",True
+김지성,Kim Jiseong,지수원,Ji Suwon,2,양진수와의 갈등,ch017,ch055,11,0.0,9.1,0.0,9.1,Teman Biasa / Netral,"[ch023, ucapan] 에이~ 지수원이 그렇게 의리없는 ㅅ낀 아니지.",True
+김지성,Kim Jiseong,지수원,Ji Suwon,5,최기량 등장,ch089,ch127,14,0.0,7.1,7.1,14.3,Teman Biasa / Netral,"[ch089, ucapan] 새캬 내가 반 죽여논거야",True
+김지성,Kim Jiseong,지수원,Ji Suwon,7,시즌 2 / Musim 2,ch145,ch217,21,0.0,50.0,0.0,0.0,Sungkan / Waspada,"[ch164, ucapan] ..너 안무 얼추 알잖아.",True
+김진경,Kim Jingyeong,설효림,Seol Hyorim,1,짝사랑 시작,ch001,ch016,21,0.0,11.8,23.5,11.8,Suka Menggoda / Menekan Kasar,"[ch012, ucapan] ㅋㅋㅋㅋ 고딩때 유명했으니까, 너네 오빠.",True
+김진경,Kim Jingyeong,설효림,Seol Hyorim,2,양진수와의 갈등,ch017,ch055,11,0.0,9.1,63.6,9.1,Ketus tapi Peduli (Tsundere / Campur),"[ch022, ucapan] ㅋㅋㅋ대박이지, 넌 어떻게 생각해 설효?",True
+김진경,Kim Jingyeong,설효림,Seol Hyorim,3,이리나 결별,ch056,ch074,24,4.2,37.5,20.8,0.0,Akrab & Suka Bercanda,"[ch065, ucapan] 없긴 한데 기분 나쁘네;",True
+김진경,Kim Jingyeong,설효림,Seol Hyorim,4,여름방학,ch075,ch088,15,0.0,30.8,15.4,0.0,Akrab & Suka Bercanda,"[ch078, ucapan] 일루와봐 여기서 찍자!",True
+김진경,Kim Jingyeong,설효림,Seol Hyorim,5,최기량 등장,ch089,ch127,36,2.9,22.9,17.1,0.0,Akrab & Suka Bercanda,"[ch093, ucapan] 대체 뭐야 그 오빠?",True
+김진경,Kim Jingyeong,설효림,Seol Hyorim,7,시즌 2 / Musim 2,ch145,ch217,21,0.0,50.0,0.0,0.0,Teman Biasa / Netral,"[ch158, ucapan] ..어.. 어땠어?",True
+김진경,Kim Jingyeong,오인호,Oh Inho,5,최기량 등장,ch089,ch127,21,0.0,50.0,0.0,0.0,Teman Biasa / Netral,"[ch104, ucapan] 어.. 오인호도 같이 하는구나?",True
+김진경,Kim Jingyeong,오인호,Oh Inho,7,시즌 2 / Musim 2,ch145,ch217,43,0.0,46.9,9.4,0.0,Gugup / Mengagumi (Suka),"[ch155, ucapan] 뭐? 거기 너네 동네에서 엄청 멀잖아..!!",True
+김진경,Kim Jingyeong,이리나,Lee Rina,1,짝사랑 시작,ch001,ch016,17,0.0,43.8,12.5,0.0,Akrab & Suka Bercanda,"[ch004, pikiran] 그래서 어쩌라고..",True
+김진경,Kim Jingyeong,이리나,Lee Rina,2,양진수와의 갈등,ch017,ch055,18,0.0,5.6,16.7,0.0,Akrab & Suka Bercanda,"[ch022, ucapan] 오늘 리나 남친이 밥 사준대서.",True
+김진경,Kim Jingyeong,이리나,Lee Rina,3,이리나 결별,ch056,ch074,22,0.0,22.7,45.5,4.5,Akrab & Suka Bercanda,"[ch062, ucapan] 며칠 됐냐? 뽀뽀는 했어? ㅋㅋㅋㅋ",True
+김진경,Kim Jingyeong,이리나,Lee Rina,4,여름방학,ch075,ch088,9,0.0,25.0,12.5,0.0,Akrab & Suka Bercanda,"[ch076, ucapan] 방금 화장실 말곤 어디 안 갔잖아.",True
+김진경,Kim Jingyeong,이리나,Lee Rina,5,최기량 등장,ch089,ch127,19,7.1,14.3,14.3,0.0,Akrab & Suka Bercanda,"[ch090, pikiran] ..무뚝뚝한것도 매력 있는데.",True
+김진경,Kim Jingyeong,이리나,Lee Rina,7,시즌 2 / Musim 2,ch145,ch217,13,8.3,33.3,8.3,0.0,Sopan & Peduli,"[ch146, pikiran] 가지 말란 뜻이지.",True
+김진경,Kim Jingyeong,지수원,Ji Suwon,4,여름방학,ch075,ch088,13,0.0,14.3,28.6,0.0,Ketus / Bermusuhan,"[ch076, ucapan] 넌또 뭐야 ㅋㅋㅋㅋ",True
+김진경,Kim Jingyeong,지수원,Ji Suwon,5,최기량 등장,ch089,ch127,32,0.0,41.9,3.2,0.0,Peduli / Mendukung,"[ch113, ucapan] 아 진짜? 괜찮대?",True
+박동,Park Dong,강혁,Kang Hyeok,1,짝사랑 시작,ch001,ch016,10,0.0,33.3,22.2,11.1,Akrab & Suka Bercanda,"[ch008, ucapan] 자극을 원하나, 친구들..?",False
+박동,Park Dong,강혁,Kang Hyeok,7,시즌 2 / Musim 2,ch145,ch217,19,0.0,11.1,11.1,16.7,Akrab & Suka Bercanda,"[ch159, ucapan] 어딜 그냥 지나갈라고, 새키가ㅋㅋㅋ",False
+박동,Park Dong,김광운,Kim Gwangun,3,이리나 결별,ch056,ch074,17,45.5,0.0,0.0,18.2,Hormat / Formal,"[ch062, pikiran] 저 뒤통수가 진짜 그 형이 맞다 해도",True
+박동,Park Dong,김광운,Kim Gwangun,5,최기량 등장,ch089,ch127,23,60.0,26.7,0.0,0.0,Hormat tapi Sungkan / Terintimidasi,"[ch100, ucapan] 내가 뭐라고 하고 전달하나고요 이걸.",True
+박동,Park Dong,김인섭,Kim Inseop,4,여름방학,ch075,ch088,28,3.7,11.1,3.7,18.5,Ketus / Bermusuhan,"[ch078, pikiran] 평소랑 다르게 친절하게..?",True
+박동,Park Dong,김인섭,Kim Inseop,5,최기량 등장,ch089,ch127,11,0.0,9.1,9.1,18.2,Tertekan / Kesal Diam-diam,"[ch090, ucapan] 왜 자꾸 나한테 물어보는거야 이새킨",True
+박동,Park Dong,김인섭,Kim Inseop,6,원수지 등장,ch128,ch144,16,0.0,50.0,7.1,14.3,Peduli / Mendukung,"[ch132, ucapan] ..이새키 왜 이리 어두워?",True
+박동,Park Dong,김인섭,Kim Inseop,7,시즌 2 / Musim 2,ch145,ch217,55,1.9,13.5,7.7,11.5,Teman Biasa / Netral,"[ch147, ucapan] 헐씨구, 그렇게 잘 아는 놈의 결말이 쓸로냐~?",True
+박동,Park Dong,김지성,Kim Jiseong,2,양진수와의 갈등,ch017,ch055,36,0.0,9.1,0.0,18.2,Ketus tapi Peduli (Tsundere / Campur),"[ch023, ucapan] 밀어주긴. 이ㅅㄲ들 상태를 봐라. 상황 악화만 되지.",True
+박동,Park Dong,김지성,Kim Jiseong,5,최기량 등장,ch089,ch127,14,0.0,7.1,21.4,14.3,Akrab & Suka Bercanda,"[ch089, ucapan] 닌 왜 안 크냐?",True
+박동,Park Dong,김지성,Kim Jiseong,7,시즌 2 / Musim 2,ch145,ch217,16,6.2,18.8,12.5,6.2,Akrab & Suka Bercanda,"[ch146, ucapan] 에헤이~ 별거 아냐. 헤드라인만 잘 보면 돼.",True
+박동,Park Dong,설효림,Seol Hyorim,1,짝사랑 시작,ch001,ch016,20,0.0,35.3,11.8,17.6,Suka Menggoda / Menekan Kasar,"[ch004, ucapan] 야, 효림. 얘 찌질이긴 하지만 진짜 ㅈㄴ 착한 놈이야.",True
+박동,Park Dong,설효림,Seol Hyorim,2,양진수와의 갈등,ch017,ch055,88,2.6,23.7,3.9,11.8,Sungkan / Waspada,"[ch020, pikiran] 이젠 설효 안 좋아한다고..?",True
+박동,Park Dong,설효림,Seol Hyorim,3,이리나 결별,ch056,ch074,24,0.0,36.4,0.0,4.5,Ketus tapi Peduli (Tsundere / Campur),"[ch056, pikiran] 여전히, 설효림은 예쁘다.",True
+박동,Park Dong,설효림,Seol Hyorim,4,여름방학,ch075,ch088,27,0.0,21.7,13.0,4.3,Akrab & Suka Bercanda,"[ch081, ucapan] 설효 진정해;!!!!",True
+박동,Park Dong,설효림,Seol Hyorim,5,최기량 등장,ch089,ch127,33,0.0,10.0,6.7,10.0,Teman Biasa / Netral,"[ch089, ucapan] 애초에 설효 좋아해서 옆에 있는거면서 이대로 좋긴 뭐가 좋아.",True
+박동,Park Dong,설효림,Seol Hyorim,6,원수지 등장,ch128,ch144,28,3.6,3.6,3.6,17.9,Ketus / Bermusuhan,"[ch137, ucapan] 그런 거 아니거덩.",True
+박동,Park Dong,설효림,Seol Hyorim,7,시즌 2 / Musim 2,ch145,ch217,39,0.0,10.5,2.6,0.0,Ketus tapi Peduli (Tsundere / Campur),"[ch149, ucapan] 발렌타인 때 설효가 초콜렛 안 줬어?",True
+박동,Park Dong,성희준,Sung Huijun,2,양진수와의 갈등,ch017,ch055,46,2.4,14.6,2.4,24.4,Ketus tapi Peduli (Tsundere / Campur),"[ch019, ucapan] 중학교 졸업할 때 애들이랑 다 쌩겼는데 잘 지내겠냐?",True
+박동,Park Dong,성희준,Sung Huijun,3,이리나 결별,ch056,ch074,13,0.0,25.0,8.3,8.3,Akrab & Suka Bercanda,"[ch062, ucapan] 대화가 다 들리잖아..?",True
+박동,Park Dong,성희준,Sung Huijun,7,시즌 2 / Musim 2,ch145,ch217,41,5.3,15.8,7.9,10.5,Teman Biasa / Netral,"[ch191, pikiran] 이새키 막으러 온 게 아니라 시비걸러 온 거 같은데.",True
+박동,Park Dong,양진수,Yang Jinsu,1,짝사랑 시작,ch001,ch016,47,2.4,19.0,9.5,21.4,Tertekan / Kesal Diam-diam,"[ch004, pikiran] 진수 저 ㅅㄲ..",False
+박동,Park Dong,양진수,Yang Jinsu,2,양진수와의 갈등,ch017,ch055,173,1.9,20.0,9.0,21.9,Tertekan / Kesal Diam-diam,"[ch020, pikiran] .그래서였나, 이ㅅㄲ!!",False
+박동,Park Dong,이대규,Lee Daegyu,2,양진수와의 갈등,ch017,ch055,37,0.0,22.9,0.0,25.7,Ketus / Bermusuhan,"[ch029, ucapan] 나만 자른 거 아냐, 대규도 잘랐어.",True
+박동,Park Dong,이대규,Lee Daegyu,3,이리나 결별,ch056,ch074,15,10.0,30.0,20.0,20.0,Suka Menggoda / Menekan Kasar,"[ch056, ucapan] 그래야겠다 ㅅㅂ 에휴",True
+박동,Park Dong,이대규,Lee Daegyu,4,여름방학,ch075,ch088,20,0.0,25.0,10.0,10.0,Akrab & Suka Bercanda,"[ch078, ucapan] 맞다, 너네 뭔 얘기하면서 왔어ㅋㅋ",True
+박동,Park Dong,이대규,Lee Daegyu,5,최기량 등장,ch089,ch127,30,0.0,32.1,0.0,10.7,Teman Biasa / Netral,"[ch097, ucapan] 이대규랑 피방 가려다가 기껏 와줬더니, 쳇.",True
+박동,Park Dong,이대규,Lee Daegyu,7,시즌 2 / Musim 2,ch145,ch217,20,5.0,5.0,20.0,20.0,Suka Menggoda / Menekan Kasar,"[ch158, ucapan] 어제도 결국 못했지?",True
+박동,Park Dong,이리나,Lee Rina,1,짝사랑 시작,ch001,ch016,10,0.0,20.0,20.0,10.0,Akrab & Suka Bercanda,"[ch005, ucapan] 야 뭐야, 내 거는 없어?",True
+박동,Park Dong,이리나,Lee Rina,2,양진수와의 갈등,ch017,ch055,21,5.0,20.0,0.0,35.0,Ketus / Bermusuhan,"[ch023, ucapan] 우리 아까 학주한테 ㅈㄴ 맞았어. 머리 자르라고.",True
+박동,Park Dong,이리나,Lee Rina,3,이리나 결별,ch056,ch074,94,4.7,22.4,4.7,16.5,Ketus / Bermusuhan,"[ch056, pikiran] 귀여운 새키, 이거.",True
+박동,Park Dong,이리나,Lee Rina,4,여름방학,ch075,ch088,79,0.0,27.1,14.3,18.6,Suka Menggoda / Menekan Kasar,"[ch076, ucapan] 아니 ㅅㅂ 여태 뭐하다가 지금 가!",True
+박동,Park Dong,이리나,Lee Rina,5,최기량 등장,ch089,ch127,205,2.2,20.7,4.5,4.5,Menyukai / Hangat,"[ch100, pikiran] ..아직 생각나냐?",True
+박동,Park Dong,이리나,Lee Rina,6,원수지 등장,ch128,ch144,33,3.0,3.0,6.1,12.1,Teman Biasa / Netral,"[ch130, ucapan] 야 진짜 아퍼 살살해;",True
+박동,Park Dong,이리나,Lee Rina,7,시즌 2 / Musim 2,ch145,ch217,240,3.2,28.7,4.2,1.4,Teman Biasa / Netral,"[ch146, pikiran] 내 딴엔 완전 다르게 대한 건데.",True
+박동,Park Dong,임용진,Lim Yongjin,1,짝사랑 시작,ch001,ch016,10,20.0,20.0,0.0,0.0,Hormat / Formal,"[ch007, pikiran] 살발한 ㅅㄲ네, 이거.",True
+박동,Park Dong,임용진,Lim Yongjin,2,양진수와의 갈등,ch017,ch055,9,16.7,16.7,0.0,16.7,Teman Biasa / Netral,"[ch030, ucapan] 잠깐 생각 좀 한 거예요",True
+박동,Park Dong,지수원,Ji Suwon,1,짝사랑 시작,ch001,ch016,41,2.6,21.1,18.4,34.2,Suka Menggoda / Menekan Kasar,"[ch001, ucapan] 갑자 ㅈㄴ 편지해서 놀랬지?",True
+박동,Park Dong,지수원,Ji Suwon,2,양진수와의 갈등,ch017,ch055,120,2.7,17.0,8.0,18.8,Ketus / Bermusuhan,"[ch023, ucapan] 너네 중에 반삭 하면 스웨이가 제일 나은걸? 그치, 수원아 ㅋㅋ",True
+박동,Park Dong,지수원,Ji Suwon,3,이리나 결별,ch056,ch074,67,1.8,14.5,1.8,14.5,Teman Biasa / Netral,"[ch057, ucapan] 그래? 웬일이냐 니 게임 안 하잖아.",True
+박동,Park Dong,지수원,Ji Suwon,4,여름방학,ch075,ch088,32,0.0,20.0,6.7,13.3,Teman Biasa / Netral,"[ch075, ucapan] 아니 뭐.. 그렇긴 한데..",True
+박동,Park Dong,지수원,Ji Suwon,5,최기량 등장,ch089,ch127,93,3.4,15.7,6.7,13.5,Teman Biasa / Netral,"[ch090, ucapan] 그니까 선물 해줘야지 새캬.",True
+박동,Park Dong,지수원,Ji Suwon,6,원수지 등장,ch128,ch144,46,0.0,21.7,6.5,4.3,Teman Biasa / Netral,"[ch137, ucapan] 지수원 앞에서 했다매?",True
+박동,Park Dong,지수원,Ji Suwon,7,시즌 2 / Musim 2,ch145,ch217,169,3.1,13.5,4.9,19.0,Ketus tapi Peduli (Tsundere / Campur),"[ch147, pikiran] ..나는 아닌 줄 알아?",True
+박미진,Park Mijin,설효림,Seol Hyorim,5,최기량 등장,ch089,ch127,36,0.0,5.7,11.4,0.0,Akrab & Suka Bercanda,"[ch100, ucapan] 으이.. 진짜 공부할라 했는데,",True
+박미진,Park Mijin,설효림,Seol Hyorim,6,원수지 등장,ch128,ch144,24,0.0,4.2,0.0,4.2,Ketus tapi Peduli (Tsundere / Campur),"[ch130, ucapan] 엉, 오늘 하루 시간 안 가서 죽을뻔?",True
+박미진,Park Mijin,설효림,Seol Hyorim,7,시즌 2 / Musim 2,ch145,ch217,31,6.5,12.9,19.4,0.0,Ketus / Bermusuhan,"[ch161, ucapan] 응응, 신경 쓰였는데.",True
+박미진,Park Mijin,이리나,Lee Rina,5,최기량 등장,ch089,ch127,12,0.0,16.7,16.7,8.3,Ketus / Bermusuhan,"[ch095, ucapan] 야ㅋㅋㅋㅋ 재 얼굴 빨개진거 보여? ㅋㅋㅋㅋ",True
+박미진,Park Mijin,이리나,Lee Rina,6,원수지 등장,ch128,ch144,9,0.0,0.0,11.1,11.1,Ketus / Bermusuhan,"[ch130, ucapan] 오늘 삼이상고랑 3:3 소개팅 있지롱",True
+박미진,Park Mijin,이리나,Lee Rina,7,시즌 2 / Musim 2,ch145,ch217,20,0.0,15.8,21.1,0.0,Akrab & Suka Bercanda,"[ch147, ucapan] 재수 없다 그치..?",True
+박미진,Park Mijin,지수원,Ji Suwon,5,최기량 등장,ch089,ch127,12,0.0,8.3,8.3,0.0,Teman Biasa / Netral,"[ch095, ucapan] 너 내 이름은 알아?",True
+박미진,Park Mijin,지수원,Ji Suwon,7,시즌 2 / Musim 2,ch145,ch217,10,0.0,10.0,0.0,10.0,Ketus / Bermusuhan,"[ch158, ucapan] 지수원은 왜 같이 안 하고?",True
+설민수,Seol Minsu,설효림,Seol Hyorim,1,짝사랑 시작,ch001,ch016,10,0.0,20.0,0.0,20.0,Ketus / Bermusuhan,"[ch012, ucapan] 지난 주에 줬잖아.",True
+설민수,Seol Minsu,설효림,Seol Hyorim,2,양진수와의 갈등,ch017,ch055,39,0.0,13.2,0.0,5.3,Teman Biasa / Netral,"[ch021, ucapan] 먹고 나가, 불어.",True
+설민수,Seol Minsu,설효림,Seol Hyorim,4,여름방학,ch075,ch088,8,0.0,0.0,0.0,12.5,Ketus / Bermusuhan,"[ch075, ucapan] 오늘 미리 가서 술 먹고 자게.",True
+설민수,Seol Minsu,설효림,Seol Hyorim,5,최기량 등장,ch089,ch127,19,0.0,29.4,0.0,0.0,Sungkan / Waspada,"[ch118, ucapan] 설효림 니가 대답해.",True
+설민수,Seol Minsu,설효림,Seol Hyorim,7,시즌 2 / Musim 2,ch145,ch217,62,0.0,12.0,0.0,0.0,Peduli / Mendukung,"[ch170, ucapan] 설효림이랑 둘이 살면 그놈의 잔소리나 줄여.",True
+설효림,Seol Hyorim,김진경,Kim Jingyeong,1,짝사랑 시작,ch001,ch016,18,0.0,11.1,0.0,16.7,Tertekan / Kesal Diam-diam,"[ch006, ucapan] 아, 귀찮게 무슨..;",True
+설효림,Seol Hyorim,김진경,Kim Jingyeong,2,양진수와의 갈등,ch017,ch055,13,0.0,27.3,27.3,9.1,Ketus / Bermusuhan,"[ch023, ucapan] 어쨌든 난 그냥 못 들은 얘기로 할래.",True
+설효림,Seol Hyorim,김진경,Kim Jingyeong,3,이리나 결별,ch056,ch074,30,0.0,32.1,10.7,0.0,Akrab & Suka Bercanda,"[ch061, ucapan] ㅋㅋㅋ야, 너무하잖아 ㅋㅋ ㅋㅋ",True
+설효림,Seol Hyorim,김진경,Kim Jingyeong,4,여름방학,ch075,ch088,15,0.0,14.3,28.6,0.0,Akrab & Suka Bercanda,"[ch083, ucapan] 괜찮아 진경아?",True
+설효림,Seol Hyorim,김진경,Kim Jingyeong,5,최기량 등장,ch089,ch127,33,9.1,21.2,6.1,6.1,Ketus / Bermusuhan,"[ch093, ucapan] 야 우리 갈게~!",True
+설효림,Seol Hyorim,김진경,Kim Jingyeong,7,시즌 2 / Musim 2,ch145,ch217,33,3.2,9.7,32.3,0.0,Akrab & Suka Bercanda,"[ch168, ucapan] 그래도 평범한 거랑은 거리가 먼 애잖아.",True
+설효림,Seol Hyorim,박동,Park Dong,1,짝사랑 시작,ch001,ch016,10,0.0,0.0,0.0,10.0,Ketus tapi Peduli (Tsundere / Campur),"[ch004, ucapan] 미안하면 다냐?",True
+설효림,Seol Hyorim,박동,Park Dong,2,양진수와의 갈등,ch017,ch055,58,2.1,6.4,4.3,4.3,Menyukai / Hangat,"[ch023, pikiran] 아닐 거야.. 나 좋아하는 거.",True
+설효림,Seol Hyorim,박동,Park Dong,3,이리나 결별,ch056,ch074,18,0.0,23.5,17.6,0.0,Akrab & Suka Bercanda,"[ch064, ucapan] 난 몰라도 되는 일이야, 또?",True
+설효림,Seol Hyorim,박동,Park Dong,4,여름방학,ch075,ch088,29,4.0,32.0,8.0,4.0,Tertekan / Kesal Diam-diam,"[ch075, ucapan] 하루만 안 들어와도 후배들 시켜서 찾으러 다닐걸.",True
+설효림,Seol Hyorim,박동,Park Dong,5,최기량 등장,ch089,ch127,26,0.0,9.1,9.1,4.5,Akrab & Suka Bercanda,"[ch092, ucapan] 강 갈라고. 많이 놀았잖아.",True
+설효림,Seol Hyorim,박동,Park Dong,6,원수지 등장,ch128,ch144,28,0.0,16.7,4.2,0.0,Teman Biasa / Netral,"[ch129, pikiran] 얘는 매번 이러면",True
+설효림,Seol Hyorim,박동,Park Dong,7,시즌 2 / Musim 2,ch145,ch217,34,0.0,9.7,9.7,0.0,Tertekan / Kesal Diam-diam,"[ch184, ucapan] 엉. 일단 박동 확정이고.",True
+설효림,Seol Hyorim,박미진,Park Mijin,5,최기량 등장,ch089,ch127,33,0.0,25.0,12.5,6.2,Akrab & Suka Bercanda,"[ch100, ucapan] 나도 강 그래, 평소랑 똑같겠지.",True
+설효림,Seol Hyorim,박미진,Park Mijin,6,원수지 등장,ch128,ch144,26,3.8,11.5,3.8,0.0,Ketus / Bermusuhan,"[ch130, ucapan] 소개팅 같은 거 싫어, 난.",True
+설효림,Seol Hyorim,박미진,Park Mijin,7,시즌 2 / Musim 2,ch145,ch217,31,0.0,23.3,20.0,3.3,Akrab & Suka Bercanda,"[ch148, ucapan] 언제 그렇게 훑어본거야ㅋㅋ",True
+설효림,Seol Hyorim,설민수,Seol Minsu,2,양진수와의 갈등,ch017,ch055,44,2.4,29.3,0.0,0.0,Teman Biasa / Netral,"[ch021, ucapan] 안 먹는댔잖아. 내꺼 왜 시켜!",True
+설효림,Seol Hyorim,설민수,Seol Minsu,4,여름방학,ch075,ch088,13,9.1,45.5,0.0,0.0,Teman Biasa / Netral,"[ch075, pikiran] 뭐야 이 시간에?",True
+설효림,Seol Hyorim,설민수,Seol Minsu,5,최기량 등장,ch089,ch127,32,0.0,16.7,0.0,0.0,Ketus tapi Peduli (Tsundere / Campur),"[ch118, ucapan] 그냥 아는 애야!! 좀 그만해!!",True
+설효림,Seol Hyorim,설민수,Seol Minsu,7,시즌 2 / Musim 2,ch145,ch217,69,1.6,24.2,3.2,3.2,Teman Biasa / Netral,"[ch157, pikiran] 뭐야, 웬일로 선물을 다..",True
+설효림,Seol Hyorim,양진수,Yang Jinsu,1,짝사랑 시작,ch001,ch016,30,4.2,12.5,8.3,4.2,Ketus / Bermusuhan,"[ch002, pikiran] 저번에 그 얼빵인가..",False
+설효림,Seol Hyorim,양진수,Yang Jinsu,2,양진수와의 갈등,ch017,ch055,45,0.0,30.8,0.0,7.7,Ketus / Bermusuhan,"[ch021, ucapan] ? 아냐. 내가 받아올..",False
+설효림,Seol Hyorim,이대규,Lee Daegyu,4,여름방학,ch075,ch088,9,0.0,11.1,0.0,0.0,Peduli / Mendukung,"[ch078, ucapan] 야 미안 오래 기다렸어?",True
+설효림,Seol Hyorim,이대규,Lee Daegyu,5,최기량 등장,ch089,ch127,24,5.0,30.0,5.0,5.0,Teman Biasa / Netral,"[ch105, ucapan] 닌 공부 잘해서 좋겠다, 이대규?",True
+설효림,Seol Hyorim,이대규,Lee Daegyu,7,시즌 2 / Musim 2,ch145,ch217,8,0.0,0.0,0.0,0.0,Teman Biasa / Netral,"[ch185, ucapan] 누구 맘대로 이 집에 술을 가져와!?",True
+설효림,Seol Hyorim,이리나,Lee Rina,1,짝사랑 시작,ch001,ch016,35,0.0,18.2,6.1,3.0,Tertekan / Kesal Diam-diam,"[ch005, ucapan] 뭐야, 웰케 오바야;;",True
+설효림,Seol Hyorim,이리나,Lee Rina,2,양진수와의 갈등,ch017,ch055,40,0.0,24.3,10.8,2.7,Ketus / Bermusuhan,"[ch021, pikiran] 아오 열받아!!",True
+설효림,Seol Hyorim,이리나,Lee Rina,3,이리나 결별,ch056,ch074,73,1.5,25.4,9.0,3.0,Akrab & Suka Bercanda,"[ch064, ucapan] 설마 이리나 좋아해?",True
+설효림,Seol Hyorim,이리나,Lee Rina,4,여름방학,ch075,ch088,36,2.9,47.1,0.0,2.9,Sungkan / Waspada,"[ch076, pikiran] 첫 외박이야 진짜로..",True
+설효림,Seol Hyorim,이리나,Lee Rina,5,최기량 등장,ch089,ch127,91,3.6,39.3,4.8,3.6,Teman Biasa / Netral,"[ch096, ucapan] ..신경 안 쓰여? 그 오빠 친군데?",True
+설효림,Seol Hyorim,이리나,Lee Rina,6,원수지 등장,ch128,ch144,21,0.0,11.8,11.8,0.0,Ketus tapi Peduli (Tsundere / Campur),"[ch129, pikiran] ..저 망할 커플.",True
+설효림,Seol Hyorim,이리나,Lee Rina,7,시즌 2 / Musim 2,ch145,ch217,98,2.3,36.8,4.6,1.1,Teman Biasa / Netral,"[ch157, pikiran] 혹시 리나네 하는 거 보고..",True
+설효림,Seol Hyorim,지수원,Ji Suwon,1,짝사랑 시작,ch001,ch016,23,0.0,27.3,0.0,4.5,Ketus / Bermusuhan,"[ch006, ucapan] 깝치는 애들보다 그 수원인가 뭔가가 더 싫어.",True
+설효림,Seol Hyorim,지수원,Ji Suwon,2,양진수와의 갈등,ch017,ch055,85,0.0,19.3,8.4,0.0,Akrab & Suka Bercanda,"[ch035, ucapan] 얼빵이, 일로 와봐!",True
+설효림,Seol Hyorim,지수원,Ji Suwon,3,이리나 결별,ch056,ch074,10,0.0,10.0,0.0,0.0,Teman Biasa / Netral,"[ch056, ucapan] 뭔데, 달콤달콤?",True
+설효림,Seol Hyorim,지수원,Ji Suwon,4,여름방학,ch075,ch088,72,6.5,17.7,8.1,0.0,Akrab & Suka Bercanda,"[ch076, ucapan] 엉, 너넨 몇번 가봤다며.",True
+설효림,Seol Hyorim,지수원,Ji Suwon,5,최기량 등장,ch089,ch127,187,2.4,26.8,4.3,1.2,Teman Biasa / Netral,"[ch093, pikiran] 어? 얼빵이는 어떻게 알지?",True
+설효림,Seol Hyorim,지수원,Ji Suwon,6,원수지 등장,ch128,ch144,152,3.5,26.4,6.9,0.7,Sungkan / Waspada,"[ch129, pikiran] 얼빵이의 긴장이.",True
+설효림,Seol Hyorim,지수원,Ji Suwon,7,시즌 2 / Musim 2,ch145,ch217,373,3.0,22.0,5.7,0.3,Teman Biasa / Netral,"[ch148, ucapan] 그냥 와, 사줄게.",True
+설효림,Seol Hyorim,홍애라,Hong Aera,3,이리나 결별,ch056,ch074,29,0.0,13.6,4.5,4.5,Tertekan / Kesal Diam-diam,"[ch063, pikiran] 저번부터 ㅈㄴ 쓰발 쓰발 거리네..",True
+설효림,Seol Hyorim,홍애라,Hong Aera,5,최기량 등장,ch089,ch127,29,3.4,20.7,0.0,0.0,Teman Biasa / Netral,"[ch110, ucapan] 니가 그 오빠를 어떻게 알아!?",True
+성희준,Sung Huijun,박동,Park Dong,2,양진수와의 갈등,ch017,ch055,37,2.7,21.6,8.1,5.4,Sungkan / Waspada,"[ch019, ucapan] 엉, 어차피 난 개네랑 안 친하잖아.",True
+성희준,Sung Huijun,박동,Park Dong,3,이리나 결별,ch056,ch074,16,0.0,13.3,20.0,13.3,Akrab & Suka Bercanda,"[ch059, ucapan] 솔직히 그 형 바람필만한 와꾸는 아냐 ㅋㅋㅋ",True
+성희준,Sung Huijun,박동,Park Dong,7,시즌 2 / Musim 2,ch145,ch217,36,2.8,22.2,19.4,11.1,Akrab & Suka Bercanda,"[ch203, ucapan] 그 형 잘 삐져서 그렇지 평소엔 말 잘 통하는 정상인이야.",True
+성희준,Sung Huijun,조우리,Jo Uri,2,양진수와의 갈등,ch017,ch055,21,0.0,23.8,14.3,19.0,Suka Menggoda / Menekan Kasar,"[ch020, ucapan] 니가 생각하는 그런거 아니라고, 친구라고!",True
+성희준,Sung Huijun,조우리,Jo Uri,3,이리나 결별,ch056,ch074,10,0.0,30.0,10.0,10.0,Akrab & Suka Bercanda,"[ch059, ucapan] ..오빠야 자기야.",True
+양진수,Yang Jinsu,박동,Park Dong,1,짝사랑 시작,ch001,ch016,46,6.8,18.2,11.4,40.9,Tertekan / Kesal Diam-diam,"[ch003, ucapan] 짜져, 쪼잔한 ㅅㄲ. 야, 박동!! 화장실 가자.",False
+양진수,Yang Jinsu,박동,Park Dong,2,양진수와의 갈등,ch017,ch055,161,0.7,21.6,8.1,23.0,Tertekan / Kesal Diam-diam,"[ch020, ucapan] 닥쳐, ㅅㅂ 니가 어떻게 알어.",False
+양진수,Yang Jinsu,설효림,Seol Hyorim,1,짝사랑 시작,ch001,ch016,33,3.6,10.7,10.7,10.7,Menyukai / Hangat,"[ch003, ucapan] 설효림 보여 줘야지!!",True
+양진수,Yang Jinsu,설효림,Seol Hyorim,2,양진수와의 갈등,ch017,ch055,57,2.2,39.1,6.5,6.5,Gugup / Mengagumi (Suka),"[ch019, ucapan] 진짜 안 좋아해, 설효?",True
+양진수,Yang Jinsu,이리나,Lee Rina,1,짝사랑 시작,ch001,ch016,27,3.7,11.1,14.8,22.2,Tertekan / Kesal Diam-diam,"[ch011, ucapan] 야, 리나야. 일루 와봐.",True
+양진수,Yang Jinsu,이리나,Lee Rina,2,양진수와의 갈등,ch017,ch055,15,0.0,25.0,8.3,16.7,Teman Biasa / Netral,"[ch022, ucapan] 엉ㅈㄴ 마셨지. 이 정도로 먹은건 첨이야.",True
+양진수,Yang Jinsu,지수원,Ji Suwon,1,짝사랑 시작,ch001,ch016,39,0.0,18.4,21.1,18.4,Akrab & Suka Bercanda,"[ch003, ucapan] 니 이거 뭐냐? ㅋㅋㅋㅋ",True
+양진수,Yang Jinsu,지수원,Ji Suwon,2,양진수와의 갈등,ch017,ch055,51,4.7,14.0,18.6,18.6,Menyukai / Hangat,"[ch018, ucapan] 좋아하잖아, ㅆ아 ㅋㅋㅋ",True
+오인호,Oh Inho,김진경,Kim Jingyeong,5,최기량 등장,ch089,ch127,11,0.0,0.0,10.0,0.0,Akrab & Suka Bercanda,"[ch119, ucapan] 그런건 밥을 다시 먹는 순간 바로 원상복귀야.",True
+오인호,Oh Inho,김진경,Kim Jingyeong,7,시즌 2 / Musim 2,ch145,ch217,32,7.1,10.7,0.0,0.0,Teman Biasa / Netral,"[ch155, pikiran] 이 애는 확실히 잠재력 덩어리다.",True
+이대규,Lee Daegyu,김지성,Kim Jiseong,2,양진수와의 갈등,ch017,ch055,16,0.0,12.5,12.5,6.2,Akrab & Suka Bercanda,"[ch038, ucapan] 자리 한번 만들어서.",True
+이대규,Lee Daegyu,김지성,Kim Jiseong,5,최기량 등장,ch089,ch127,11,0.0,27.3,18.2,0.0,Akrab & Suka Bercanda,"[ch109, ucapan] 그 형이 도와준 거네. 담배라도 사다줘 ㅋㅋㅋ",True
+이대규,Lee Daegyu,김지성,Kim Jiseong,7,시즌 2 / Musim 2,ch145,ch217,8,0.0,25.0,0.0,0.0,Peduli / Mendukung,"[ch146, ucapan] 오, 에이스 왔냐?",True
+이대규,Lee Daegyu,박동,Park Dong,2,양진수와의 갈등,ch017,ch055,38,0.0,28.6,2.9,2.9,Teman Biasa / Netral,"[ch035, pikiran] 다.. 다 알고 있어, 역시..!!",True
+이대규,Lee Daegyu,박동,Park Dong,4,여름방학,ch075,ch088,11,0.0,20.0,20.0,0.0,Akrab & Suka Bercanda,"[ch080, ucapan] 박동, 술 땡기지 않나?",True
+이대규,Lee Daegyu,박동,Park Dong,5,최기량 등장,ch089,ch127,24,13.0,13.0,4.3,13.0,Ketus / Bermusuhan,"[ch094, pikiran] 어차피 그 형 등장 전에도 가능성 3%였지만..",True
+이대규,Lee Daegyu,박동,Park Dong,7,시즌 2 / Musim 2,ch145,ch217,20,0.0,20.0,5.0,0.0,Teman Biasa / Netral,"[ch146, ucapan] 희준이가 아대 쪽에서 놀자던데 들었어?",True
+이대규,Lee Daegyu,설효림,Seol Hyorim,4,여름방학,ch075,ch088,8,0.0,12.5,0.0,0.0,Teman Biasa / Netral,"[ch078, ucapan] 그냥 들어와, 열려있어~!!",True
+이대규,Lee Daegyu,설효림,Seol Hyorim,5,최기량 등장,ch089,ch127,32,3.7,11.1,0.0,0.0,Teman Biasa / Netral,"[ch092, ucapan] 뭐래, 설효가 좋아해?",True
+이대규,Lee Daegyu,설효림,Seol Hyorim,7,시즌 2 / Musim 2,ch145,ch217,9,0.0,22.2,11.1,0.0,Akrab & Suka Bercanda,"[ch185, ucapan] 쪼끔만 먹을게.. 우리 요즘 잘 먹지도 않았는데.",True
+이대규,Lee Daegyu,지수원,Ji Suwon,4,여름방학,ch075,ch088,9,22.2,33.3,22.2,0.0,Hormat tapi Sungkan / Terintimidasi,"[ch078, ucapan] 얘기좀 해봐 ㅋㅋㅋ",True
+이대규,Lee Daegyu,지수원,Ji Suwon,5,최기량 등장,ch089,ch127,36,3.0,3.0,18.2,0.0,Akrab & Suka Bercanda,"[ch093, pikiran] ..마음이 딴데 가있군.",True
+이대규,Lee Daegyu,지수원,Ji Suwon,7,시즌 2 / Musim 2,ch145,ch217,9,0.0,44.4,22.2,0.0,Akrab & Suka Bercanda,"[ch184, ucapan] 그래 수원. 너가 이긴 거야.",True
+이리나,Lee Rina,김진경,Kim Jingyeong,1,짝사랑 시작,ch001,ch016,34,0.0,9.1,9.1,0.0,Akrab & Suka Bercanda,"[ch004, ucapan] 진경아, 나 조금 있으면 100일인테 뭐 해줄거 없을까?",True
+이리나,Lee Rina,김진경,Kim Jingyeong,2,양진수와의 갈등,ch017,ch055,27,0.0,11.1,33.3,7.4,Akrab & Suka Bercanda,"[ch023, ucapan] 착했지~ 근데 허세허세 열매 먹고 갑자기 이상해졌어.",True
+이리나,Lee Rina,김진경,Kim Jingyeong,3,이리나 결별,ch056,ch074,32,0.0,12.5,21.9,3.1,Akrab & Suka Bercanda,"[ch060, ucapan] 하, 씨!! 기다려,",True
+이리나,Lee Rina,김진경,Kim Jingyeong,4,여름방학,ch075,ch088,9,0.0,11.1,0.0,0.0,Teman Biasa / Netral,"[ch075, ucapan] 아씨 재밌겠다 어떡하지? 갈까?",True
+이리나,Lee Rina,김진경,Kim Jingyeong,5,최기량 등장,ch089,ch127,16,26.7,26.7,6.7,0.0,Hormat tapi Sungkan / Terintimidasi,"[ch090, ucapan] 씹는게 낫겠어 ㅋㅋㅋㅋ",True
+이리나,Lee Rina,김진경,Kim Jingyeong,6,원수지 등장,ch128,ch144,9,11.1,0.0,22.2,11.1,Suka Menggoda / Menekan Kasar,"[ch137, ucapan] 역시 눈꽃빙수 시켰어야 된다니까 바보야,",True
+이리나,Lee Rina,김진경,Kim Jingyeong,7,시즌 2 / Musim 2,ch145,ch217,16,0.0,6.2,6.2,0.0,Teman Biasa / Netral,"[ch158, ucapan] 김진경 진짜 이 정도일 줄은 몰랐어!!!!!",True
+이리나,Lee Rina,박동,Park Dong,1,짝사랑 시작,ch001,ch016,15,6.7,6.7,13.3,0.0,Ketus tapi Peduli (Tsundere / Campur),"[ch005, ucapan] 아, 그리고 이거 먹으면서 해!",True
+이리나,Lee Rina,박동,Park Dong,2,양진수와의 갈등,ch017,ch055,26,7.7,3.8,15.4,0.0,Ketus / Bermusuhan,"[ch022, ucapan] 아웃백 가기로 했지롱~ 너넨 피방이나 가.",True
+이리나,Lee Rina,박동,Park Dong,3,이리나 결별,ch056,ch074,74,1.4,12.7,11.3,2.8,Ketus tapi Peduli (Tsundere / Campur),"[ch056, ucapan] 아, 놓으라고!!",True
+이리나,Lee Rina,박동,Park Dong,4,여름방학,ch075,ch088,60,1.7,25.4,1.7,3.4,Tertekan / Kesal Diam-diam,"[ch076, ucapan] 뭐.. 뭐라고!?",True
+이리나,Lee Rina,박동,Park Dong,5,최기량 등장,ch089,ch127,170,2.5,31.4,3.8,2.5,Teman Biasa / Netral,"[ch093, ucapan] ..근데 너네 아까 그..",True
+이리나,Lee Rina,박동,Park Dong,6,원수지 등장,ch128,ch144,38,0.0,10.5,13.2,0.0,Akrab & Suka Bercanda,"[ch129, ucapan] 그니까말야 ㅋㅋㅋ",True
+이리나,Lee Rina,박동,Park Dong,7,시즌 2 / Musim 2,ch145,ch217,223,1.9,21.2,4.8,0.5,Peduli / Mendukung,"[ch147, ucapan] 아까 말한 거 때문에 그래?",True
+이리나,Lee Rina,박미진,Park Mijin,5,최기량 등장,ch089,ch127,21,4.8,4.8,4.8,9.5,Ketus / Bermusuhan,"[ch095, ucapan] 첨 보는구나, 넌.",True
+이리나,Lee Rina,박미진,Park Mijin,6,원수지 등장,ch128,ch144,12,0.0,25.0,16.7,8.3,Ketus tapi Peduli (Tsundere / Campur),"[ch130, ucapan] 얘들아, 이거 같이 볼래? ㅋㅋㅋ",True
+이리나,Lee Rina,박미진,Park Mijin,7,시즌 2 / Musim 2,ch145,ch217,16,0.0,25.0,0.0,0.0,Peduli / Mendukung,"[ch158, ucapan] 짱이다!! 수학여행에서 부르기 아까워!!",True
+이리나,Lee Rina,설효림,Seol Hyorim,1,짝사랑 시작,ch001,ch016,38,2.9,17.1,17.1,0.0,Akrab & Suka Bercanda,"[ch005, ucapan] 효림이 말인데, 내가 잘 말 해볼테니까",True
+이리나,Lee Rina,설효림,Seol Hyorim,2,양진수와의 갈등,ch017,ch055,34,3.1,0.0,18.8,3.1,Akrab & Suka Bercanda,"[ch022, ucapan] 라떼월드 따라오고!! 설효 때문이었어",True
+이리나,Lee Rina,설효림,Seol Hyorim,3,이리나 결별,ch056,ch074,62,3.3,26.7,8.3,0.0,Peduli / Mendukung,"[ch060, ucapan] 그래도 어쩔 수 없잖아, 에휴.",True
+이리나,Lee Rina,설효림,Seol Hyorim,4,여름방학,ch075,ch088,21,0.0,14.3,9.5,0.0,Akrab & Suka Bercanda,"[ch083, ucapan] 앞에봐 새캬 곧 찍혀.",True
+이리나,Lee Rina,설효림,Seol Hyorim,5,최기량 등장,ch089,ch127,127,1.6,9.7,5.6,2.4,Peduli / Mendukung,"[ch094, pikiran] 한 불쌍한 놈이 자꾸 걱정돼서..;",True
+이리나,Lee Rina,설효림,Seol Hyorim,6,원수지 등장,ch128,ch144,16,6.7,0.0,13.3,6.7,Tertekan / Kesal Diam-diam,"[ch131, ucapan] ㅋㅋㅋ설효한테 왜 그래 새키들아",True
+이리나,Lee Rina,설효림,Seol Hyorim,7,시즌 2 / Musim 2,ch145,ch217,123,1.7,17.5,12.5,0.0,Sungkan / Waspada,"[ch157, ucapan] 그럼 잘 된 거야?;",True
+이리나,Lee Rina,양진수,Yang Jinsu,1,짝사랑 시작,ch001,ch016,24,0.0,16.7,12.5,4.2,Ketus / Bermusuhan,"[ch014, ucapan] 아..진짜 뭐야. 쟤넨 또 왜 싸워.",False
+이리나,Lee Rina,양진수,Yang Jinsu,2,양진수와의 갈등,ch017,ch055,12,0.0,0.0,0.0,0.0,Ketus / Bermusuhan,"[ch022, ucapan] 양진수가 우리 셋 볼 때마다 가오 잡고 멋진척하던 거 알잖아!!",False
+이리나,Lee Rina,지수원,Ji Suwon,1,짝사랑 시작,ch001,ch016,24,0.0,12.5,0.0,0.0,Peduli / Mendukung,"[ch005, ucapan] 진짜 감동이다, 수원아~!!",True
+이리나,Lee Rina,지수원,Ji Suwon,2,양진수와의 갈등,ch017,ch055,10,0.0,0.0,40.0,20.0,Suka Menggoda / Menekan Kasar,"[ch053, ucapan] 똥싸고 왔어 수원이? ㅋㅋㅋ",True
+이리나,Lee Rina,지수원,Ji Suwon,3,이리나 결별,ch056,ch074,15,6.7,13.3,26.7,6.7,Akrab & Suka Bercanda,"[ch056, ucapan] 야, 지수원~ 나는? 내껀없냐~~",True
+이리나,Lee Rina,지수원,Ji Suwon,4,여름방학,ch075,ch088,21,0.0,5.3,26.3,5.3,Akrab & Suka Bercanda,"[ch075, ucapan] 으음.. 너 친구들이랑은 안 친한데.",True
+이리나,Lee Rina,지수원,Ji Suwon,5,최기량 등장,ch089,ch127,34,6.2,6.2,25.0,0.0,Akrab & Suka Bercanda,"[ch091, ucapan] 잘 그러라, 점수 따야지? ㅋㅋㅋ",True
+이리나,Lee Rina,지수원,Ji Suwon,6,원수지 등장,ch128,ch144,16,0.0,6.2,0.0,0.0,Menyukai / Hangat,"[ch134, ucapan] 자만하다가 얼빵이가 먼저 커플 되는 수가 있다구~",True
+이리나,Lee Rina,지수원,Ji Suwon,7,시즌 2 / Musim 2,ch145,ch217,32,0.0,7.1,21.4,3.6,Akrab & Suka Bercanda,"[ch158, pikiran] 지수원은 효림이가",True
+이준현,Lee Junhyeon,김인섭,Kim Inseop,1,짝사랑 시작,ch001,ch016,33,0.0,19.4,16.1,19.4,Suka Menggoda / Menekan Kasar,"[ch002, ucapan] 쫄렸네, 이ㅅㄲ ㅋㅋ",True
+이준현,Lee Junhyeon,김인섭,Kim Inseop,2,양진수와의 갈등,ch017,ch055,10,0.0,0.0,0.0,33.3,Ketus / Bermusuhan,"[ch020, pikiran] 가지가지 하네, 저ㅅㄲ..",True
+이준현,Lee Junhyeon,김인섭,Kim Inseop,7,시즌 2 / Musim 2,ch145,ch217,34,3.1,21.9,0.0,12.5,Peduli / Mendukung,"[ch151, ucapan] 누가 나쁜 거 모르고 피냐ㅋ",True
+이준현,Lee Junhyeon,오인호,Oh Inho,1,짝사랑 시작,ch001,ch016,13,0.0,7.7,0.0,15.4,Ketus / Bermusuhan,"[ch011, ucapan] 오노, 너도 하는거 없을거 아냐? 같이 가자.",True
+이준현,Lee Junhyeon,오인호,Oh Inho,7,시즌 2 / Musim 2,ch145,ch217,14,7.7,46.2,15.4,7.7,Akrab & Suka Bercanda,"[ch151, ucapan] 아.. 안 잤냐, 오노..?",True
+이준현,Lee Junhyeon,지수원,Ji Suwon,1,짝사랑 시작,ch001,ch016,37,2.7,5.4,8.1,10.8,Akrab & Suka Bercanda,"[ch007, ucapan] 맞아 그려봐봐 스토리 있는 걸로다가 ㅋㅋㅋ",True
+이준현,Lee Junhyeon,지수원,Ji Suwon,2,양진수와의 갈등,ch017,ch055,34,3.0,18.2,3.0,21.2,Ketus tapi Peduli (Tsundere / Campur),"[ch017, pikiran] ..베프 다 됐네.",True
+이준현,Lee Junhyeon,지수원,Ji Suwon,7,시즌 2 / Musim 2,ch145,ch217,28,0.0,23.1,0.0,0.0,Teman Biasa / Netral,"[ch152, pikiran] 속을 알수가 있어야지.",True
+임용진,Lim Yongjin,강혁,Kang Hyeok,1,짝사랑 시작,ch001,ch016,11,9.1,18.2,9.1,45.5,Ketus / Bermusuhan,"[ch008, ucapan] 아, ㅈㄴ 지루해",True
+임용진,Lim Yongjin,강혁,Kang Hyeok,2,양진수와의 갈등,ch017,ch055,11,0.0,9.1,9.1,18.2,Ketus / Bermusuhan,"[ch036, ucapan] 그ㅅㄲ는 알바나 할 것이지 왜 싸돌아 댕기냐, 디질라고? ㅋ",True
+임용진,Lim Yongjin,강혁,Kang Hyeok,7,시즌 2 / Musim 2,ch145,ch217,10,10.0,10.0,0.0,20.0,Teman Biasa / Netral,"[ch196, ucapan] 아니 ㅅㅂ 말투가..",True
+지수원,Ji Suwon,강혁,Kang Hyeok,1,짝사랑 시작,ch001,ch016,9,0.0,66.7,0.0,0.0,Teman Biasa / Netral,"[ch006, pikiran] 그때 난 그 녀석의 뒷 모습이",True
+지수원,Ji Suwon,강혁,Kang Hyeok,7,시즌 2 / Musim 2,ch145,ch217,15,0.0,75.0,0.0,0.0,Ketus tapi Peduli (Tsundere / Campur),"[ch160, pikiran] 내가 느낀게 그건가..!!",True
+지수원,Ji Suwon,김인섭,Kim Inseop,1,짝사랑 시작,ch001,ch016,52,2.2,42.2,4.4,6.7,Tertekan / Kesal Diam-diam,"[ch002, pikiran] 왜 인섭이 놈은",True
+지수원,Ji Suwon,김인섭,Kim Inseop,2,양진수와의 갈등,ch017,ch055,59,2.0,34.7,2.0,10.2,Ketus / Bermusuhan,"[ch017, pikiran] 인섭이도 줄였네, 지금 보니까.",True
+지수원,Ji Suwon,김인섭,Kim Inseop,3,이리나 결별,ch056,ch074,10,0.0,50.0,0.0,0.0,Teman Biasa / Netral,"[ch058, ucapan] 지.. 지나갈 수가 없잖아.",True
+지수원,Ji Suwon,김인섭,Kim Inseop,4,여름방학,ch075,ch088,17,0.0,25.0,18.8,0.0,Akrab & Suka Bercanda,"[ch081, ucapan] 같이 놀러 온다는게 상상이 잘 안됐는데",True
+지수원,Ji Suwon,김인섭,Kim Inseop,5,최기량 등장,ch089,ch127,19,0.0,50.0,0.0,0.0,Teman Biasa / Netral,"[ch089, ucapan] 모.. 몰랐어!",True
+지수원,Ji Suwon,김인섭,Kim Inseop,6,원수지 등장,ch128,ch144,17,12.5,18.8,0.0,0.0,Teman Biasa / Netral,"[ch132, ucapan] 니네가 안 해주니까.",True
+지수원,Ji Suwon,김인섭,Kim Inseop,7,시즌 2 / Musim 2,ch145,ch217,47,4.8,35.7,14.3,2.4,Akrab & Suka Bercanda,"[ch150, ucapan] 하.. 한번 같이 놀면 금세 다 풀려.",True
+지수원,Ji Suwon,김지성,Kim Jiseong,2,양진수와의 갈등,ch017,ch055,17,0.0,50.0,12.5,0.0,Akrab & Suka Bercanda,"[ch038, pikiran] 난 왜 부른거야..",True
+지수원,Ji Suwon,김지성,Kim Jiseong,5,최기량 등장,ch089,ch127,16,0.0,37.5,18.8,0.0,Akrab & Suka Bercanda,"[ch089, ucapan] 엉, 허락도 말아야 되고.",True
+지수원,Ji Suwon,김지성,Kim Jiseong,7,시즌 2 / Musim 2,ch145,ch217,20,0.0,22.2,0.0,0.0,Teman Biasa / Netral,"[ch164, ucapan] 아무리 그래도 너네만큼은 모르지!",True
+지수원,Ji Suwon,김진경,Kim Jingyeong,4,여름방학,ch075,ch088,12,0.0,22.2,33.3,0.0,Akrab & Suka Bercanda,"[ch076, pikiran] 선글라스는 나도 있다고!",True
+지수원,Ji Suwon,김진경,Kim Jingyeong,5,최기량 등장,ch089,ch127,43,2.7,24.3,8.1,0.0,Menyukai / Hangat,"[ch119, pikiran] 쓰..쓸데없이 멋있어.",True
+지수원,Ji Suwon,박동,Park Dong,1,짝사랑 시작,ch001,ch016,40,0.0,45.8,0.0,0.0,Ketus / Bermusuhan,"[ch001, ucapan] 뭐..뭐뭐 뭐야!!",True
+지수원,Ji Suwon,박동,Park Dong,2,양진수와의 갈등,ch017,ch055,137,1.0,48.0,6.9,2.0,Sungkan / Waspada,"[ch019, pikiran] 어쨌든 여기 여자애 있잖아, ㅅㅂㄹ아..!",True
+지수원,Ji Suwon,박동,Park Dong,3,이리나 결별,ch056,ch074,63,2.1,31.9,8.5,0.0,Tertekan / Kesal Diam-diam,"[ch062, pikiran] 크윽....!!",True
+지수원,Ji Suwon,박동,Park Dong,4,여름방학,ch075,ch088,39,6.5,29.0,12.9,0.0,Akrab & Suka Bercanda,"[ch078, ucapan] 너도 뭔가 해봐봐, 요번에.",True
+지수원,Ji Suwon,박동,Park Dong,5,최기량 등장,ch089,ch127,86,2.5,37.5,3.8,5.0,Ketus / Bermusuhan,"[ch089, pikiran] 나도 그때를 기점으로 제대로 꾸미고 다니게 되었다.",True
+지수원,Ji Suwon,박동,Park Dong,6,원수지 등장,ch128,ch144,34,0.0,35.3,0.0,0.0,Teman Biasa / Netral,"[ch129, ucapan] 그러게.. 진경이도 없고.",True
+지수원,Ji Suwon,박동,Park Dong,7,시즌 2 / Musim 2,ch145,ch217,132,3.3,28.5,9.8,0.8,Menyukai / Hangat,"[ch149, ucapan] 그.. 그런 개념이 없었으니까 난..",True
+지수원,Ji Suwon,설효림,Seol Hyorim,1,짝사랑 시작,ch001,ch016,37,0.0,50.0,0.0,0.0,Tertekan / Kesal Diam-diam,"[ch006, pikiran] ..설효림..!",True
+지수원,Ji Suwon,설효림,Seol Hyorim,2,양진수와의 갈등,ch017,ch055,136,4.8,60.3,0.0,0.0,Tertekan / Kesal Diam-diam,"[ch020, ucapan] 설효림 좋아하는줄.",True
+지수원,Ji Suwon,설효림,Seol Hyorim,3,이리나 결별,ch056,ch074,23,6.7,46.7,13.3,0.0,Akrab & Suka Bercanda,"[ch061, ucapan] 나와 설효 있어",True
+지수원,Ji Suwon,설효림,Seol Hyorim,4,여름방학,ch075,ch088,79,3.5,56.1,10.5,0.0,Gugup / Mengagumi (Suka),"[ch075, ucapan] 좋을 텐데 해서.",True
+지수원,Ji Suwon,설효림,Seol Hyorim,5,최기량 등장,ch089,ch127,194,3.7,43.3,1.8,0.0,Sungkan / Waspada,"[ch092, ucapan] 아.. 그게 아니라..",True
+지수원,Ji Suwon,설효림,Seol Hyorim,6,원수지 등장,ch128,ch144,147,0.7,38.2,7.4,0.0,Teman Biasa / Netral,"[ch128, ucapan] 그래? 그럼..",True
+지수원,Ji Suwon,설효림,Seol Hyorim,7,시즌 2 / Musim 2,ch145,ch217,413,1.4,33.0,8.5,0.0,Peduli / Mendukung,"[ch156, pikiran] 설효가 선물 생각을 했단 거 만으로도 째지는데..!!",True
+지수원,Ji Suwon,성희준,Sung Huijun,2,양진수와의 갈등,ch017,ch055,14,0.0,70.0,0.0,0.0,Peduli / Mendukung,"[ch019, pikiran] 떨쳐낼 자신이 없었다.",True
+지수원,Ji Suwon,성희준,Sung Huijun,7,시즌 2 / Musim 2,ch145,ch217,10,0.0,66.7,16.7,0.0,Akrab & Suka Bercanda,"[ch158, ucapan] ..어쨌든 나는 알아서 할 테니까 너무 그 내 뽀뽀에..",True
+지수원,Ji Suwon,양진수,Yang Jinsu,1,짝사랑 시작,ch001,ch016,51,5.3,44.7,13.2,5.3,Akrab & Suka Bercanda,"[ch002, pikiran] 윽.. 양진수잖아.",True
+지수원,Ji Suwon,양진수,Yang Jinsu,2,양진수와의 갈등,ch017,ch055,95,0.0,41.7,8.3,2.1,Teman Biasa / Netral,"[ch029, ucapan] 근데 양진수는?",True
+지수원,Ji Suwon,오인호,Oh Inho,1,짝사랑 시작,ch001,ch016,11,0.0,25.0,0.0,0.0,Menyukai / Hangat,"[ch002, ucapan] 못난 내 사아~랑도",True
+지수원,Ji Suwon,오인호,Oh Inho,5,최기량 등장,ch089,ch127,26,0.0,20.8,0.0,0.0,Teman Biasa / Netral,"[ch096, ucapan] 야, 이 정도면 충분히 많이 한 거거든!?",True
+지수원,Ji Suwon,오인호,Oh Inho,7,시즌 2 / Musim 2,ch145,ch217,11,18.2,18.2,0.0,0.0,Sopan & Peduli,"[ch150, ucapan] 오노랑 또 같은 반이라며?",True
+지수원,Ji Suwon,이대규,Lee Daegyu,2,양진수와의 갈등,ch017,ch055,10,0.0,40.0,20.0,0.0,Akrab & Suka Bercanda,"[ch029, ucapan] 그나마 잘생긴 놈마저 가는구나",True
+지수원,Ji Suwon,이대규,Lee Daegyu,4,여름방학,ch075,ch088,13,16.7,25.0,8.3,0.0,Teman Biasa / Netral,"[ch076, ucapan] 존재감이 하도 없어서 없는줄도 몰랐어..",True
+지수원,Ji Suwon,이대규,Lee Daegyu,5,최기량 등장,ch089,ch127,41,0.0,36.8,7.9,0.0,Akrab & Suka Bercanda,"[ch092, pikiran] 뭐야, 남잔 한명도 준비 안한거야?",True
+지수원,Ji Suwon,이리나,Lee Rina,1,짝사랑 시작,ch001,ch016,27,0.0,63.6,0.0,0.0,Ketus / Bermusuhan,"[ch005, pikiran] 그럼 그렇지..",True
+지수원,Ji Suwon,이리나,Lee Rina,2,양진수와의 갈등,ch017,ch055,14,0.0,33.3,0.0,0.0,Peduli / Mendukung,"[ch021, ucapan] 모범생인 척할 거면 머리나 자르던가.",True
+지수원,Ji Suwon,이리나,Lee Rina,3,이리나 결별,ch056,ch074,35,4.3,21.7,17.4,0.0,Akrab & Suka Bercanda,"[ch057, ucapan] 맞다, 너 이리나랑 이 게임 엄청 했지.",True
+지수원,Ji Suwon,이리나,Lee Rina,4,여름방학,ch075,ch088,18,0.0,33.3,0.0,0.0,Sungkan / Waspada,"[ch075, ucapan] 너네 할거 없으면 갈래?",True
+지수원,Ji Suwon,이리나,Lee Rina,5,최기량 등장,ch089,ch127,46,2.9,25.7,11.4,0.0,Akrab & Suka Bercanda,"[ch095, pikiran] 뚫어져라 보는 거지..?",True
+지수원,Ji Suwon,이리나,Lee Rina,6,원수지 등장,ch128,ch144,11,18.2,27.3,9.1,0.0,Menyukai / Hangat,"[ch133, ucapan] 무, , 무슨 소리야 자꾸;",True
+지수원,Ji Suwon,이리나,Lee Rina,7,시즌 2 / Musim 2,ch145,ch217,29,0.0,38.5,3.8,0.0,Teman Biasa / Netral,"[ch146, ucapan] 뭐 사다 줄까?",True
+지수원,Ji Suwon,이준현,Lee Junhyeon,1,짝사랑 시작,ch001,ch016,46,0.0,30.3,9.1,6.1,Teman Biasa / Netral,"[ch003, ucapan] 내가 정말 그렇게 좀..",True
+지수원,Ji Suwon,이준현,Lee Junhyeon,2,양진수와의 갈등,ch017,ch055,28,4.2,33.3,8.3,0.0,Akrab & Suka Bercanda,"[ch017, ucapan] ㅋㅋ아냐 그런거~",True
+지수원,Ji Suwon,이준현,Lee Junhyeon,7,시즌 2 / Musim 2,ch145,ch217,34,5.9,29.4,5.9,2.9,Teman Biasa / Netral,"[ch150, ucapan] 아, , 그랬어?",True
+홍애라,Hong Aera,설효림,Seol Hyorim,3,이리나 결별,ch056,ch074,24,0.0,52.6,0.0,31.6,Ketus / Bermusuhan,"[ch057, pikiran] 윽, 설효림..!!",True
+홍애라,Hong Aera,설효림,Seol Hyorim,5,최기량 등장,ch089,ch127,41,2.9,28.6,8.6,20.0,Suka Menggoda / Menekan Kasar,"[ch101, pikiran] 하필 걸려도 설효림한테 걸리다니.",True
+홍애라,Hong Aera,하이안,Ha Ian,3,이리나 결별,ch056,ch074,31,6.5,16.1,0.0,9.7,Teman Biasa / Netral,"[ch057, ucapan] 오빠 빽 믿고 개 나대.",True
+홍애라,Hong Aera,하이안,Ha Ian,5,최기량 등장,ch089,ch127,8,14.3,28.6,28.6,0.0,Akrab & Suka Bercanda,"[ch103, ucapan] 그래보여? 흐흐흐..",True

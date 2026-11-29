@@ -1,0 +1,136 @@
+﻿id,chapter,kalimat,di_cek,di_ver,di_ver_multi,cand,penilaian,jenis,catatan,skor_verifier,skor_fakta
+ch145-H01,ch145,"설효림의 말에 설효림은 MP3, 음악 들자는 말을 했다.",False,False,True,2,Sebagian salah,Tokoh tertukar,"yang mengajak mendengar MP3 adalah Suwon, bukan Hyorim",0.4231,0.5
+ch156-H01,ch156,안시후: 뽀뽀도 했겠지 ᄊᄇ아..,True,True,True,0,Benar,Salinan dialog,An Sihu,0.9587,1.0
+ch156-H02,ch156,설효림이 묻자 설효림은 애들 다 검정 입고 다닐 거라 했다.,True,True,False,0,Sebagian salah,Tokoh tertukar,'semua pakai hitam' ucapan Hyorim benar; pertanyaan pemicu bukan dari Hyorim,0.7981,0.5
+ch156-H03,ch156,지수는 수학여행이 코앞으로 다가왔다.,True,True,True,0,Benar,,narasi Suwon; 'Jisu' nama pendek,0.9271,1.0
+ch156-H04,ch156,내레이션: 바람막이가 신흥강자로 떠오르고 있었다.,True,True,True,0,Benar,Salinan dialog,narasi,0.946,1.0
+ch156-H05,ch156,설효림의 질문에 지수원은 헤헤헤 이러면 설효랑 커플록이잖아.,True,True,False,0,Sebagian salah,Hubungan/alasan salah,"itu pikiran Suwon, bukan jawaban atas pertanyaan",0.8657,0.5
+ch156-H06,ch156,지수원은 색깔도 재질도 맘에 든다고 했다.,True,True,True,0,Benar,,Suwon,0.8883,1.0
+ch158-H01,ch158,지원은 수학여행 간다.,True,True,False,0,Sebagian salah,Nama tidak dikenal,'Jiwon' bukan tokoh; isi benar (berangkat),0.6844,0.5
+ch158-H02,ch158,성희준은 설효림이랑 사귄다고 했을 때만큼 놀랍다고 했다.,True,True,True,0,Benar,,Huijun,0.8335,1.0
+ch158-H03,ch158,설효림에게 꼴에 남자라고 뽀뽀하고 싶냐는 지원의 질문에 설효림은 웃기지 말라고 답했다.,True,False,False,0,Salah,Tokoh tertukar,dalam mimpi Hyorim yang menuduh; peran terbalik dan nama 'Jiwon',0.2293,0.0
+ch158-H04,ch158,설효림은 꼴에 남자라고 뽀뽀하고 싶냐 물었다.,False,False,True,1,Benar,,ucapan Hyorim dalam mimpi Suwon,0.8856,1.0
+ch158-H05,ch158,"설효림, 이리나는 남친 얘기로 수다 떨고 싶지 않았는지 물었다.",False,False,True,3,Sebagian salah,Hubungan/alasan salah,"itu pikiran Rina, bukan pertanyaan Hyorim",0.7476,0.5
+ch158-H06,ch158,설효림과 박효림이 이미지 변신을 제대로 하겠다고 하자 설효림이 소개팅 겁나 들어오겠다고 했다.,True,True,True,0,Sebagian salah,Nama tidak dikenal,'Park Hyorim' tidak ada,0.4946,0.5
+ch158-H07,ch158,설효림에게 이리나는 남친 얘기로 수다 떨고 싶었다고 말했다.,False,False,True,2,Sebagian salah,Hubungan/alasan salah,"pikiran Rina, bukan ucapan kepada Hyorim",0.7615,0.5
+ch158-H08,ch158,설효림은 빡미가 이미지 변신을 제대로 하겠다고 하며 소개팅 겁나 들어오겠다고 했다.,False,False,True,1,Benar,,Hyorim ke Mijin,0.6489,1.0
+ch158-H09,ch158,친구들은 설레는 마음을 안고 마음을 안고 돌아갔다.,False,False,True,3,Salah,Kejadian dikarang,"mereka berangkat ke Gyeongju, bukan pulang; kalimat berulang",0.7165,0.0
+ch158-H10,ch158,지원은 다른 학교랑 시비불지 말고 .,True,True,True,0,Tak bermakna,Nama tidak dikenal,"potongan, nama 'Jiwon'",0.7274,0.0
+ch158-H11,ch158,설효림은 니눈 어디가 있는지 못 봤다고 답했다.,False,False,True,3,Salah,Hubungan/alasan salah,makna terbalik (Hyorim bilang tahu ke mana matanya),0.5329,0.0
+ch158-H12,ch158,"지원은 2학년 수학여행 가나 봐, 두 줄로 서봐, 인원 체크해야 된대.",True,True,False,0,Sebagian salah,Tokoh tertukar,"dua pembicara berbeda dicampur, nama 'Jiwon'",0.6028,0.5
+ch169-H01,ch169,데이트도 할 수 있고 그러다 보면 집으로까지 이어질 수 있다.,False,False,True,3,Sebagian salah,Lainnya,pikiran Suwon tanpa pelaku,0.7325,0.5
+ch169-H02,ch169,설효림에게 남자친군은 어떤 스타일이냐고 물었다.,True,True,True,0,Benar,,ibu bertanya ke Hyorim,0.6418,1.0
+ch169-H03,ch169,남들 하는 만큼은 해.,True,True,True,0,Sebagian salah,Lainnya,ucapan Hyorim tanpa pelaku,0.9499,0.5
+ch169-H04,ch169,설효림에게 엄마가 잘 못 챙겨줘서 서운하다고 하자 설효림은 그런 생각 안 한다고 했다.,True,True,True,0,Benar,,ibu dan Hyorim,0.4983,1.0
+ch169-H05,ch169,지금 하는 만큼 앞으로 인생이야.,True,True,False,0,Sebagian salah,Lainnya,ucapan ibu terpotong tanpa pelaku,0.909,0.5
+ch169-H06,ch169,누구는 어른을 속이려고 한다며 말했다.,False,False,True,3,Sebagian salah,Lainnya,"ucapan ibu, pelaku 'seseorang'",0.7722,0.5
+ch169-H07,ch169,설효와 데이트도 할 수 있고 데이트가 자연스럽게 집 안으로까지 이어질 수도 있다.,True,True,False,0,Sebagian salah,Lainnya,pikiran Suwon tanpa pelaku,0.4569,0.5
+ch169-H08,ch169,지수원은 설효 옆에 딱 붙어서 보살펴줘야 한다고 말했다.,True,True,True,0,Benar,,pikiran Suwon,0.851,1.0
+ch169-H09,ch169,남들보다 더 해야지.,True,True,True,0,Sebagian salah,Lainnya,ucapan ibu tanpa pelaku,0.9176,0.5
+ch169-H10,ch169,설효림이 부서가 달라지면 힘든 거 아냐며 불안해 하자 림이 너 미용 쪽 관심 있다고 했다.,True,True,True,0,Sebagian salah,Tokoh tertukar,"pertanyaan Hyorim benar, 'minat kecantikan' ucapan ibu dari topik lain",0.6388,0.5
+ch172-H01,ch172,설민수: 통제하지 않기로 약속한 것도 있고,False,False,True,1,Benar,Salinan dialog,pikiran Minsu,0.9714,1.0
+ch172-H02,ch172,설효림은 아빠가 돌아가셨다고 하자 지원은 별생각이 없었다고 했다.,True,False,False,0,Sebagian salah,Nama tidak dikenal,urutan terbalik dan 'Jiwon' bukan tokoh,0.2928,0.5
+ch172-H03,ch172,설효림은 포도맛으로 잘했다고 했다.,False,False,True,3,Benar,,Hyorim,0.8432,1.0
+ch172-H04,ch172,설민수는 남친이 있다는 것쯤은 알고 있었다.,True,True,False,0,Benar,,pikiran Minsu,0.8243,1.0
+ch172-H05,ch172,"설민수(속마음) : 인적 없는 계단, 설민수 : 이런저런 일이 일어나곤 한다며 .",False,False,True,3,Sebagian salah,Lainnya,"label dicampur, kalimat rusak",0.4098,0.5
+ch172-H06,ch172,설민수(속마음): 하지만 캐내려 하지 않았다.,True,True,False,0,Benar,Salinan dialog,pikiran Minsu,0.916,1.0
+ch172-H07,ch172,설민수: 동생에게 위협적일 놈은 아닌 것 같다.,False,False,True,3,Benar,Salinan dialog,pikiran Minsu,0.972,1.0
+ch172-H08,ch172,설효림: 뭘 그렇게 산 거야?,False,False,True,3,Benar,Salinan dialog,Hyorim,0.955,1.0
+ch172-H09,ch172,설효림: 술 마시러 가!,True,True,False,0,Benar,Salinan dialog,Hyorim,0.9593,1.0
+ch172-H10,ch172,설민수 인생 손꼽히는 분노의 날 설효림에게지수원은 안 좋은 일 있으셨던 거 아니냐고 물었다.,False,False,True,2,Sebagian salah,Lainnya,narasi dicampur dengan pertanyaan Suwon,0.627,0.5
+ch172-H11,ch172,설민수: 양아치가 아니어도 하는 머리니까 넘어간다.,False,False,True,2,Benar,Salinan dialog,pikiran Minsu,0.9646,1.0
+ch172-H12,ch172,설민수(속마음): 머리니까 넘어서간다.,False,False,True,2,Sebagian salah,Lainnya,"salah tulis, isi dari pikiran Minsu",0.8955,0.5
+ch172-H13,ch172,설효림이 아빠 얘기가 없었던 이유를 묻자지수원이 별생각 없었다고 했다.,False,False,True,2,Benar,,Hyorim dan Suwon,0.4954,1.0
+ch172-H14,ch172,설효림은 초딩 때부터 제정신이 아니었다.,False,False,True,2,Salah,Tokoh tertukar,"yang tidak waras sejak SD adalah Minsu, bukan Hyorim",0.8326,0.0
+ch172-H15,ch172,설민수가 눈치채지 못할 수가 없었다.,True,True,False,0,Benar,,pikiran Minsu,0.9205,1.0
+ch172-H16,ch172,설민수는 커플끼리만 남게 되면 이런저런 일이 일어나곤 한다며 설민수를 죽인다.,True,False,False,0,Sebagian salah,Nama tidak dikenal,Minsu 'membunuh Minsu': yang dibunuh pacar adik,0.1797,0.5
+ch172-H17,ch172,설효림: 진짜 내가 형으로 태어났어야 했는데 개길 때마다 ᄌᄂ 패게.,False,False,True,2,Benar,Salinan dialog,Hyorim,0.9358,1.0
+ch172-H18,ch172,설효림은 아빠가 안 계셔서 그런지 궁금하다고 하였다.,False,False,True,1,Sebagian salah,Hubungan/alasan salah,"Hyorim bertanya mengapa Suwon tidak penasaran, bukan 'penasaran karena ayah tiada'",0.6154,0.5
+ch172-H19,ch172,설민수는 동생이 흔치않게 예쁜 얼굴이라는 걸 잘 안다.,True,True,False,0,Benar,,pikiran Minsu,0.8772,1.0
+ch172-H20,ch172,설효림은 지능으로 갈 에너지까지 다 힘으로 갔을 테니까 중딩 패는 초딩 때 고딩 팼다고 했다.,True,False,False,0,Sebagian salah,Lainnya,beberapa ucapan Hyorim tentang Minsu dicampur,0.3505,0.5
+ch172-H21,ch172,설민수: 나갔다 온다.,True,True,True,0,Benar,Salinan dialog,Minsu,0.9627,1.0
+ch172-H22,ch172,설민수는 구렛나루뒷머리가 눈에 거슬리긴 하지만 양아치가 아니어도 하는 머리니까 넘어간다.,True,True,False,0,Benar,,pikiran Minsu,0.4923,1.0
+ch176-H01,ch176,설효림: 다리엔 다리~♪,True,True,True,0,Benar,Salinan dialog,Hyorim bernyanyi,0.9818,1.0
+ch176-H02,ch176,설민수: 그들이 착하게 살아야 할 이유는 되지 못했다.,True,True,True,0,Sebagian salah,Lainnya,kata 'aku' hilang sehingga makna berubah,0.9267,0.5
+ch176-H03,ch176,설효림: 칼국수를 언제 넣어?,True,True,True,0,Benar,Salinan dialog,Hyorim,0.9761,1.0
+ch176-H04,ch176,설민수: 아빠를 위해서라도 고기를 놔둬야 한다.,True,True,False,0,Sebagian salah,Lainnya,dua ucapan/pikiran Minsu digabung,0.6341,0.5
+ch176-H05,ch176,설민수는 동생의 안전을 최우선으로 했으나 설민수에게 그런 신경이 없었다.,False,False,True,3,Sebagian salah,Tokoh tertukar,"yang tidak diperhatikan adalah perasaan adiknya, bukan 'pada Minsu'",0.5455,0.5
+ch176-H06,ch176,설민수와 설민수 남매는 먹는 것도 일이라는 걸 알게 되고 집을 깨끗하게 유지하는 것도 불가능했고 빨래를 냄새 안 나게 말리는 것조차 일이었다.,True,False,False,0,Sebagian salah,Nama tidak dikenal,'Minsu dan Minsu nak' janggal; isi benar,0.1391,0.5
+ch176-H07,ch176,설민수는 막엄마에 대한 잘못된 원망만을 끝냈을 뿐 동생의 안전을 최우선 했지만 정작 녀석의 기분 따윈 신경 쓰지 않았다.,True,False,False,0,Benar,,narasi Minsu,0.2197,1.0
+ch176-H08,ch176,설민수: 어차피 먹을 테니까 알아서 놔둬.,False,False,True,2,Benar,,Minsu,0.9576,1.0
+ch176-H09,ch176,설민수가 동생 친구였던 것을 기억하며 잘하자 말했다.,False,False,True,3,Benar,,Minsu,0.6969,1.0
+ch176-H10,ch176,설민수는 형과 얘네가 인사하고 싶다고 했다.,True,True,True,0,Salah,Tokoh tertukar,yang bilang itu anak-anak lain ke Minsu,0.6623,0.0
+ch176-H11,ch176,설민수는 민수가 몇 년이나 지났다고 하니 밥 같은 소리 한다고 했다.,True,False,False,0,Sebagian salah,Lainnya,"ucapan Minsu benar, nama diulang",0.2518,0.5
+ch176-H12,ch176,설민수가 아빠를 위해라도 넣어달라고 했다.,True,True,False,0,Salah,Hubungan/alasan salah,"'untuk ayah' pikiran Minsu, bukan permintaan",0.6576,0.0
+ch176-H13,ch176,설민수는 남매 둘이 사는 건 생각보다 어려웠다고 하였다.,False,False,True,3,Benar,,narasi Minsu,0.8586,1.0
+ch176-H14,ch176,설효림은 모전자전이네라고 말했다.,False,False,True,3,Benar,,pikiran Hyorim,0.8402,1.0
+ch176-H15,ch176,설민수: 동생의 안전을 최우선으로 했지만 설민수는 녀석의 기분 따윈 신경 쓰지 않았다.,False,False,True,2,Benar,Salinan dialog,narasi Minsu,0.7521,1.0
+ch176-H16,ch176,설민수는 나보다 큰 비극을 겪은 사람들이 밝게 살아간다고 말했다.,True,True,False,0,Benar,,narasi Minsu,0.5916,1.0
+ch177-H01,ch177,설민수는 엄마도 너가 알게 될까봐 조심스러워하고 있다며 평생 이 거부감 안 사라질 거 같다고 했다.,True,True,True,0,Benar,,Minsu ke Hyorim,0.7247,1.0
+ch177-H02,ch177,김 씨는 커플이 되면 우정 따윈 없다고 했다.,True,True,True,0,Sebagian salah,Nama tidak dikenal,yang bicara Jiseong; 'Kim' tak lengkap,0.7549,0.5
+ch177-H03,ch177,설민수: 너 입대할 때면 먹고 배불렀다.,False,False,True,2,Tak bermakna,,kalimat rusak,0.7445,0.0
+ch177-H04,ch177,설경수: 다른 놈들은 기억도 안 난다.,False,False,True,2,Sebagian salah,Nama tidak dikenal,'Seol Gyeongsu' bukan tokoh; isi pikiran Minsu,0.9285,0.5
+ch177-H05,ch177,설효림(속마음)은 씻고 바로 자야 한다고 말했다.,True,True,False,0,Benar,,pikiran Hyorim,0.6539,1.0
+ch177-H06,ch177,설민수: 너가 알고 싶을 거 같으니 이야기 해 주길 바란다.,False,False,True,2,Salah,Kejadian dikarang,Minsu tidak mengatakan itu,0.6517,0.0
+ch177-H07,ch177,지수원(속마음): 기댈 수 있게 듬직한 사람이 돼야 한다는 것이다.,False,False,True,2,Benar,Salinan dialog,pikiran Suwon,0.793,1.0
+ch177-H08,ch177,설효림: 가족얘기를 몇 번이나 했는지 물으니 말 좀 아낄걸?,False,False,True,2,Benar,,pikiran Hyorim,0.8322,1.0
+ch177-H09,ch177,설씨 :다른 놈들은 기억도 안 난다고 했다.,False,False,True,3,Sebagian salah,Nama tidak dikenal,'Seol' tak lengkap,0.8847,0.5
+ch177-H10,ch177,설민수는 엄마가 만난다는 것에 대해 솔직히 인정하지 못해 아쉬웠다.,False,False,True,1,Sebagian salah,Hubungan/alasan salah,"Minsu bilang belum bisa menerima, bukan 'menyesal'",0.451,0.5
+ch177-H11,ch177,"설효림, 지수원 등의 커플이 되면 우정이 먼저가 된다.",False,False,True,3,Salah,Tokoh tertukar,yang bilang itu Jiseong soal tiga temannya,0.5447,0.0
+ch181-H01,ch181,설효림에게 사과하라고 하자 설효림은 사과하라고 □□□야라고 했다.,True,True,True,0,Salah,Tokoh tertukar,Hyorim memerintah Sihu minta maaf; kalimat kacau,0.7257,0.0
+ch181-H02,ch181,설효림은 앞머리를 잘라야겠다고 말했다.,True,True,True,0,Benar,,Hyorim ke Suwon,0.777,1.0
+ch181-H03,ch181,지수원: 어떻게 될 건데요.,False,False,True,2,Benar,Salinan dialog,pikiran Suwon,0.9396,1.0
+ch181-H04,ch181,"설효림, 지수원, 설효림은 앉아만 있는 게 무슨 데이트냐는 비아냥거렸다.",False,False,True,3,Sebagian salah,Lainnya,"ucapan Hyorim saja, daftar nama kacau",0.6033,0.5
+ch181-H05,ch181,설효림과 지수원은 피곤해 보인다.,True,True,True,0,Sebagian salah,Tokoh tertukar,Hyorim bilang Suwon tampak lelah,0.4427,0.5
+ch181-H06,ch181,설효림에게 야자는 주말 밖에 못 버는데 버스 데이트라도 한다고 하였다.,False,False,True,2,Sebagian salah,Lainnya,"ucapan Suwon, 'berpenghasilan' salah arti",0.6954,0.5
+ch181-H07,ch181,"설효림과 지수원은 야자 때문에 주말밖에 못 노는데 버스 데이트라도 하는 거지, 앉아만 있는 게 무슨 데이트냐고 했다.",True,True,False,0,Sebagian salah,Tokoh tertukar,dua ucapan dari pembicara berbeda digabung,0.4433,0.5
+ch181-H08,ch181,지수원은 설효가를 대줄 수 있는 듬직한 사람이 될거라고 답했다.,False,False,True,3,Sebagian salah,Hubungan/alasan salah,"itu pikiran Suwon, kata kacau",0.6603,0.5
+ch181-H09,ch181,설효림에게 사과하라고 한 것은 사과를 하지 않아서이다.,False,False,True,2,Tak bermakna,,kalimat berputar,0.3659,0.0
+ch189-H01,ch189,마한결: 오늘은 도망가냐며 나를 달렸다 ᄊ발아?,False,False,True,3,Sebagian salah,Lainnya,ucapan Mahangyeol benar tapi dirangkai rusak,0.7769,0.5
+ch189-H02,ch189,지수원은 너무 찌질한 건지 서운해했다.,False,False,True,2,Benar,,pikiran Suwon,0.7421,1.0
+ch189-H03,ch189,마한결: 오늘은 왜 도망가냐?,True,True,True,0,Benar,Salinan dialog,Mahangyeol,0.891,1.0
+ch189-H04,ch189,설효림: 자길 위해서 안 보여주는 것도 모르고,True,True,True,0,Benar,Salinan dialog,pikiran Hyorim,0.9634,1.0
+ch189-H05,ch189,마한결: 상범이 형 빡쳤던 것도 상지고였다며.,False,False,True,1,Sebagian salah,Tokoh tertukar,"ucapan orang lain (Unknown), nama 'Sangbeom'",0.79,0.5
+ch189-H06,ch189,인연인데 온 김에 실물 한번 볼 수 있으려나.마한결: 그ᄉᄁ 한 번 보는 것도 좋다.,False,False,True,1,Benar,Salinan dialog,Mahangyeol,0.865,1.0
+ch189-H07,ch189,지수원은 여자애들만 있어 민망할 것 같으니 천천히 오라고 했다.,False,False,True,1,Sebagian salah,Hubungan/alasan salah,'datang pelan-pelan' tidak diucapkan,0.4707,0.5
+ch189-H08,ch189,안시후는 다른 학교 ᄉᄁ 다구리 놓은 범죄자라고 말했다.,True,True,True,0,Benar,,Ansihu,0.6429,1.0
+ch189-H09,ch189,설효림(속마음)은 자길 위해서 안 보여주는 것도 모르고 안 보여주는 것이 당연하다.,False,False,True,2,Sebagian salah,Lainnya,akhir kalimat dikarang,0.5315,0.5
+ch189-H10,ch189,지수원은 등교하는 길에 대화도 거의 없었고 사귀면서 그런 분위기 첨이라고 했다.,True,True,False,0,Benar,,pikiran Suwon,0.64,1.0
+ch189-H11,ch189,지수원은 문자 내용이 신경 쓰여 견딜 수 없다고 했다.,False,False,True,2,Benar,,pikiran Suwon,0.7994,1.0
+ch189-H12,ch189,마한결은 용인 촌놈 ᄉᄁ들이 깝치다며 인연인데 온 김에 실물 한번 볼 수 있으려냐고 했다.마한결은 그ᄉᄁ 한번 보는 것도 좋다고 했다.,True,False,False,0,Sebagian salah,Tokoh tertukar,bagian pertama ucapan orang lain,0.0493,0.5
+ch196-H01,ch196,이창범은 성희준이가 데이트할 돈 털어서 뇌물 바치는 게 별수 있냐며 우리끼리 잘 끝내자고 했다.,False,False,True,2,Benar,,Changbeom,0.7104,1.0
+ch196-H02,ch196,최진우가 문제 일으킨 놈들이라며 밟았거든요?,True,True,False,0,Benar,,Jinwoo,0.6695,1.0
+ch196-H03,ch196,이창범은 형도 좋아하실 스타일인데 짜장면으로 통치고 넘어갈라 그러네라고 했다.,True,True,True,0,Sebagian salah,Tokoh tertukar,bagian pertama ucapan Huijun,0.5219,0.5
+ch196-H04,ch196,내레이션: 딸기우유 섭취 & 음악 감상,True,True,True,0,Benar,Salinan dialog,narasi,0.9562,1.0
+ch196-H05,ch196,최진우가 문제 일으킨 놈들을 밟았다.,False,False,True,2,Benar,,Jinwoo,0.6923,1.0
+ch196-H06,ch196,강혁이 선배에게 어깨빵을 치다 다른 학교 학생을 밝는다.,False,False,True,1,Salah,Tokoh tertukar,Hyeok menegur juniornya yang menabrak senior dan memukul anak sekolah lain,0.7383,0.0
+ch196-H07,ch196,안시후는 형한테 갈 필요 없어졌고 형한테 가도 된다고 했다.,False,False,True,1,Salah,Hubungan/alasan salah,"kontradiktif, Sihu bilang tak perlu pergi",0.7887,0.0
+ch196-H08,ch196,이창범에게 무슨 요상한 말을 하냐며 깍듯한 애라고 했다.,True,False,False,0,Sebagian salah,Lainnya,"ucapan Huijun, tanpa pelaku",0.3184,0.5
+ch196-H09,ch196,안시후는 형한테 갈 필요 없어졌다.,True,True,True,0,Benar,,pikiran Sihu,0.9158,1.0
+ch196-H10,ch196,설효림은 얼빵이 어딨냐는 김 씨에게 끝나자마자 너한테 간 줄 아녔다고 답했다.,False,False,True,1,Salah,Tokoh tertukar,peran penanya dan penjawab terbalik,0.4186,0.0
+ch196-H11,ch196,강혁의 주먹은 다 해결되는 게 아님?,False,False,True,3,Sebagian salah,Lainnya,ucapan Hyeok terbalik maknanya,0.7314,0.5
+ch196-H12,ch196,이창범은 최진우에게 악연이라고 말했다.,False,False,True,1,Benar,,Changbeom ke Jinwoo,0.3739,1.0
+ch196-H13,ch196,강혁이 난처하게 만들지 말라고 하자 박동은 올 게 왔다고 했다.,True,True,False,0,Sebagian salah,Hubungan/alasan salah,"'올 게 왔군' pikiran Park Dong, urutan keliru",0.7258,0.5
+ch196-H14,ch196,문제 일으킨 놈들의 실태를 알려준다.,False,False,True,1,Tak bermakna,,kalimat tanpa pelaku dikarang,0.7528,0.0
+ch204-H01,ch204,김다슬은 와바바에 갈 거냐 물었고 이창범은 함 봐야 한다고 답했다.,True,False,False,0,Benar,,Dasul dan Changbeom,0.1268,1.0
+ch204-H02,ch204,우범준도 병신이랑 뭘 하고 있는 건지 묻는다.,False,False,True,1,Benar,,Beomjun,0.6978,1.0
+ch204-H03,ch204,우범준은 성희준에게 병문안을 왔다고 말했다.,True,True,True,0,Salah,Tokoh tertukar,"Beomjun yang bertanya, Huijun menyangkal",0.5121,0.0
+ch204-H04,ch204,이창범과 마한결은 우범준이 착각했는지 모르겠지만 제 말을 믿어달라고 했다.,True,True,True,0,Sebagian salah,Tokoh tertukar,hanya Mahangyeol yang bicara,0.4837,0.5
+ch204-H05,ch204,우범준은 니 쎈척 봐줄 눈이 필요했던 거다.,False,False,True,2,Benar,,Beomjun,0.8184,1.0
+ch204-H06,ch204,이창범과 성희준은 분쟁을 싫어하는 평화의 의리남이다.,True,True,True,0,Sebagian salah,Tokoh tertukar,ucapan Huijun tentang dirinya saja,0.6691,0.5
+ch204-H07,ch204,이창범은 담배나 하나 피운다고 하니 최진우는 한 대 피우라고 했다.,False,False,True,1,Salah,Hubungan/alasan salah,Jinwoo bilang tidak merokok,0.5308,0.0
+ch204-H08,ch204,우범준은 중딩때 같이 놀자고 해준 게 고마웠고 니 쎈척 봐줄 눈이 필요했던 거였다며 부럽다고 했다.,True,True,False,0,Benar,,Beomjun,0.5309,1.0
+ch204-H09,ch204,성희준은 선배들의 깍듯이 대해 주니 형의 짱이랑 사이가 엄청 좋았다.,False,False,True,1,Sebagian salah,Tokoh tertukar,"Huijun bercerita tentang Changbeom, kalimat kacau",0.694,0.5
+ch204-H10,ch204,김다음은 길 잘 찾을 것을 알려주며 길 잘 찾아간다고 했다.,False,False,True,2,Salah,Nama tidak dikenal,'Kim Daeum' bukan tokoh; ucapan Changbeom,0.511,0.0
+ch204-H11,ch204,이창범은 친구 편들고 싸운다.,False,False,True,3,Salah,Hubungan/alasan salah,Changbeom menyindir Huijun yang membela temannya,0.472,0.0
+ch204-H12,ch204,성희준은 창범이 형은 형이 믿고 따르던 선배였으며 형도 우리처럼 선배들 깍듯하게 대해 사이가 좋았다.,True,True,True,0,Sebagian salah,Lainnya,"cerita Huijun benar, dirangkai kacau",0.7125,0.5
+ch207-H01,ch207,설효림과 지수원의 희준 커플은 밤재결합 했다고 한다.,True,True,False,0,Salah,Tokoh tertukar,"yang dimaksud pasangan Huijun, bukan Hyorim dan Suwon",0.4981,0.0
+ch207-H02,ch207,설효리는 우리들에게 경각심을 줬던 희준 커플은 밤재결합 했다고 했다.,False,False,True,2,Sebagian salah,Nama tidak dikenal,itu narasi/pikiran Park Dong; 'Seolhyori' bukan tokoh,0.5847,0.5
+ch207-H03,ch207,이리나는 결혼 한단 말 안 해주는 게 꼭 언젠가 헤어질 것처럼 느껴져 슬프다고 했다.,False,False,True,2,Benar,,Rina,0.7373,1.0
+ch207-H04,ch207,설효림은 사람 일이 어떻게 될지 모르는데 무조건 행복한 일만 상상하는 게 좋다고 했다.,True,True,False,0,Salah,Hubungan/alasan salah,Hyorim bilang ia tidak bisa membayangkan hal bahagia saja,0.6926,0.0
+ch207-H05,ch207,그러면 편하겠다고 말했다.,False,False,True,1,Sebagian salah,Lainnya,ucapan Park Dong tanpa pelaku,0.8206,0.5
+ch207-H06,ch207,지수원은 희준 커플의 이별은 충격적이었다며 고딩 연애의 세계에서 보기 드문 녀석들이었기에 충격적이었다.,True,True,True,0,Sebagian salah,Hubungan/alasan salah,alasan 'jarang terlihat' dikarang,0.6605,0.5
+ch207-H07,ch207,설효림은 엄마가 설민수라는 걸 아냐는 지리의 말에 너네가 별로 오래 사귀지 않았냐고 했다.,False,False,True,1,Tak bermakna,,kalimat kacau,0.4198,0.0
+ch207-H08,ch207,설효림: 사람이 어떻게 될지 모르는데 무조건 행복한 일만 상상하는 게 무슨?,False,False,True,2,Sebagian salah,Lainnya,ucapan Hyorim benar tapi makna terpotong,0.9159,0.5
+ch207-H09,ch207,지수원은 희준 커플이 이별을 하자 충격적으로 생각했다.,False,False,True,1,Benar,,narasi Suwon,0.8413,1.0
+ch207-H10,ch207,설효림이 안됐을 때 두 배로 상처 입을 것 같다.,False,False,True,2,Sebagian salah,Lainnya,ucapan Hyorim terpotong,0.7544,0.5

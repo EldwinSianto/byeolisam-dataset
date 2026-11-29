@@ -1,0 +1,7 @@
+﻿model,base,fine_tune,seed,kalimat_per_ch,lolos_per_ch,terverifikasi_per_ch,lolos_dr_yg_dicek,sim_kal,uji_kalimat_per_ch,uji_lolos_per_ch,uji_terverifikasi_per_ch,uji_lolos_dr_yg_dicek,uji_sim_kal,ringkasan,lr,n_latih,epoch_terbaik,loss_val,menit_latih
+t5base,dudcjs2779/dialogue-summarization-T5,False,-1,12.375,10.5625,3.0625,0.6712,0.1104,12.7692,10.6154,3.2692,0.6115,0.1459,t5base_dasar,,,,,
+t5L_teks,lcw99/t5-large-korean-text-summary,False,-1,6.0625,5.3125,1.75,0.7368,0.1102,7.1538,6.1154,3.0769,0.8247,0.1256,t5L_teks_dasar,,,,,
+t5L_kolokial,traintogpb/pko-t5-large-kor-for-colloquial-summarization-finetuned,False,-1,27.3125,15.9375,7.375,0.596,0.1011,26.3846,16.3462,8.1923,0.632,0.1171,t5L_kolokial_dasar,,,,,
+t5L_teks,lcw99/t5-large-korean-text-summary,True,0,8.875,6.0,5.5,0.6567,0.1095,8.5,6.1154,5.4231,0.6946,0.1567,t5L_teks_806_s0,0.0001,781.0,2.0,1.3271,19.0
+t5L_teks,lcw99/t5-large-korean-text-summary,True,1,7.3125,5.25,4.5625,0.6887,0.1016,7.0385,5.0769,4.7692,0.7086,0.1486,t5L_teks_806_s1,0.0001,781.0,2.0,1.3113,21.9
+t5L_teks,lcw99/t5-large-korean-text-summary,True,2,9.0,6.125,5.0625,0.6429,0.1091,9.1154,6.5,5.4231,0.6746,0.1556,t5L_teks_806_s2,0.0001,781.0,2.0,1.3517,20.5

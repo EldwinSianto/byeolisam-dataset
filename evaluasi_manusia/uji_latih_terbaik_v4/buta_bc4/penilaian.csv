@@ -1,0 +1,76 @@
+id,penilaian,jenis,catatan
+ch001-W01,Sebagian salah,Nama tidak dikenal,지수원을 '양수원'으로 오기했으나 양진수의 가격과 박동의 질문 맥락은 일치
+ch001-W02,Sebagian salah,Tokoh tertukar,소문난 대상은 조성욱이 아니라 김하랑이나 2절 지수원 속마음은 일치
+ch001-W03,Sebagian salah,Tokoh tertukar,남문 옷 사러 가자고 한 건 미상 친구(Unknown)이고 김인섭은 거절함; 이준현 두발 언급은 일치
+ch001-W04,Benar,,사복이어도 두발 규정이 빡세다는 이준현 대사와 일치
+ch001-W05,Benar,,지수원의 짝사랑 포기 다짐과 설효림의 휴대폰 변명 모두 일치
+ch001-W06,Benar,,선생의 두발 지적 직후 지수원이 속으로 사랑에 빠진 것 같다고 생각하는 흐름 일치
+ch001-W07,Salah,Tokoh tertukar,김하랑이 호감이 있다는 이준현의 말을 이준현 본인이 호감 있는 것처럼 왜곡
+ch001-W08,Benar,,야자 때문에 못 만나지만 더 이상 고백을 미룰 수 없다는 지수원 독백 일치
+ch001-W09,Benar,,답장이 없다고 속으로 생각하는 내용 일치
+ch001-W10,Sebagian salah,Tokoh tertukar,편지를 쓴 사람은 김하랑이 아니라 지수원; 고백은 말로 해야 한다는 박동 조언은 일치
+ch001-W11,Benar,,하랑이의 미소와 표정을 본 적이 있던가 자문하는 지수원 속마음 일치
+ch001-W12,Sebagian salah,Hubungan/alasan salah,주말·그림·편지는 지수원 본인의 계획이고 김인섭에게는 그의 촛불 고백 방식을 물은 것
+ch001-W13,Salah,Hubungan/alasan salah,두발 규정 위반 학생들이 선생에게 체벌받는 장면이지 지수원이 그 학생들에게 체벌을 받는 게 아님
+ch001-W14,Salah,Hubungan/alasan salah,두발 규정 위반 학생들이 선생에게 체벌받는 장면이지 지수원이 그 학생들에게 체벌을 받는 게 아님
+ch004-W01,Benar,,양진수가 박동에게 지수원이 선생한테 꼰지를 것 같다며 불안해한 대사 일치
+ch004-W02,Salah,Kejadian dikarang,박동이 속으로 화가 난다는 묘사는 없음
+ch004-W03,Salah,Tokoh tertukar,설효림 친구가 잘 나갔냐고 물었고 자기 반에 못 놀러 간다고 말한 사람은 김인섭이 아니라 지수원
+ch004-W04,Sebagian salah,Tokoh tertukar,앞절은 일치하나 친구 몰래 그려서 화났다고 변명한 사람은 박동이 아니라 양진수
+ch004-W05,Sebagian salah,Hubungan/alasan salah,김인섭은 지수원에게 알려주고 효림 친구들에게 잘 말해보겠다고 했지 친구들에게 알려주겠다고 한 게 아님
+ch004-W06,Benar,,박동이 속으로 양진수가 더 유치해졌다고 생각하는 내용 일치
+ch004-W07,Sebagian salah,Tokoh tertukar,100일 선물로 커플 그림 제안은 맞으나 부탁 대상은 효림이 아니라 효림을 그렸던 지수원임
+ch004-W08,Salah,Tokoh tertukar,선생에게 꼰질까 봐 불안해한 대상은 박동이 아니라 지수원임
+ch004-W09,Salah,Tokoh tertukar,김인섭 본인이 속으로 지수원이 저번 주에 다른 애를 좋아하지 않았는지 의아해한 것임
+ch004-W10,Benar,,김인섭이 이준현에게 무혈강호 반납 여부를 물은 대사 일치
+ch004-W11,Sebagian salah,Hubungan/alasan salah,앞절 무혈강호 질문은 맞으나 뒤절은 이준현 본인이 지수원의 답장 여부를 물은 것
+ch004-W12,Sebagian salah,Tokoh tertukar,설효림이 양진수에게 화내고 연습장을 가져가 눈에 띄지 말라고 한 건 맞으나 지수원에게 장난친 건 양진수임
+ch004-W13,Benar,,양진수가 설효림에게 사과하고 박동이 속으로 더 유치해졌다고 생각하는 흐름 일치
+ch007-W01,Salah,Tokoh tertukar,주말에도 그림을 그리는 대상은 오인호가 아니라 지수원이며 설효림과 친해지려 했다는 것은 입 밖 대사임
+ch007-W02,Salah,Tokoh tertukar,오인호가 친구들에게 공부할 생각이 없냐고 물은 것을 본인 얘기로 왜곡
+ch007-W03,Salah,Tokoh tertukar,만화 패러디를 그린 대상은 김인섭이 아니라 지수원
+ch007-W04,Salah,Tokoh tertukar,임용진이 최진우의 친구이고 담배 사실을 말하지 말라고 한 대상은 최진우 본인임
+ch007-W05,Salah,Tokoh tertukar,임용진 대상은 최진우이고 담배 냄새 핑계로 목캔디를 준 것도 박동임
+ch007-W06,Salah,Kejadian dikarang,양진수는 머리를 안 자르고 자기가 맞는 걸 녹화해 보겠다고 했지 박동이 녹화한다는 게 아님
+ch007-W07,Sebagian salah,Hubungan/alasan salah,이준현이 PMP에 야동을 담아온 일에 반응한 건 맞으나 오인호가 함께 놀리는 상황은 다름
+ch007-W08,Sebagian salah,Tokoh tertukar,그 눈이 예쁘다고 속으로 생각한 사람은 지수원뿐이며 이준현은 매눈 같다고 했음
+ch007-W09,Sebagian salah,Tokoh tertukar,이리나 베프 언급과 레베루 조언은 김인섭 말이 맞으나 용서받고 싶은 것뿐이라 한 사람은 지수원임
+ch010-W01,Sebagian salah,Format rusak,주어가 구체 이름 없이 '그는'으로 불명확하고 말한 게 아니라 김인섭의 속마음임
+ch010-W02,Salah,Tokoh tertukar,양진수가 망을 부탁한 상대와 박동이 가라고 한 상대 모두 김인섭이지 서로가 아님
+ch010-W03,Benar,,오인호의 야외 수업·연락 대사와 김인섭의 혼밥 우려 대사 모두 일치
+ch010-W04,Benar,,김인섭이 속으로 상대가 자신을 X밥으로 본다고 생각하는 내용 일치
+ch010-W05,Salah,Tokoh tertukar,다음 시간에도 머리 안 잘려 있으면 죽는다고 경고한 사람은 선생이지 양진수의 속마음이 아님
+ch010-W06,Benar,,선생이 양진수에게 머리를 자르라고 지시한 내용 일치
+ch010-W07,Salah,Kejadian dikarang,박동·양진수와 지수원·이준현·김인섭은 따로 식사했으며 다 같이 돈까스를 먹지 않음
+ch010-W08,Salah,Tokoh tertukar,이준현이 지수원이 먼저 먹으러 간 것은 아닐까 걱정한 것이지 이준현 본인이 간 게 아님
+ch010-W09,Salah,Kejadian dikarang,체벌 중 '내려 달라'고 소리친 건 맞으나 '머리를' 내려 달라고 한 게 아님
+ch010-W10,Sebagian salah,Tokoh tertukar,강혁·임용진 부분은 일치하나 박동과 매점에 같이 가는 사이가 된 것은 양진수가 아니라 지수원임
+ch010-W11,Sebagian salah,Tokoh tertukar,김인섭 속마음은 일치하나 박동이 그냥 가라고 한 대상은 양진수가 아니라 김인섭임
+ch010-W12,Sebagian salah,Tokoh tertukar,문 고장과 망 부탁은 맞으나 부탁 대상은 친구들이 아니라 들어온 김인섭임
+ch010-W13,Benar,,김인섭이 아침부터 우유를 원샷해 배가 아프다는 속마음 일치
+ch010-W14,Sebagian salah,Format rusak,내용은 지수원의 속마음과 일치하나 주어를 구체 인물명 대신 '그는'으로 처리함
+ch010-W15,Sebagian salah,Format rusak,선생 지적과 양진수의 다음 주 약속은 맞으나 '듣지 않고 자른다' 절의 주어(양진수)가 생략됨
+ch010-W16,Benar,,오인호가 야외 수업 시 급식실 갔을 것이라며 연락해 보겠다고 한 대사 일치
+ch013-W01,Sebagian salah,Kejadian dikarang,일요일 아침 버스에 사람이 이 정도인 걸 처음 본다는 것이지 버스 대수가 많다는 게 아님
+ch013-W02,Salah,Kejadian dikarang,이리나는 탈 것인지 물었을 뿐 본인은 못 탄다고 했지 같이 타자고 하지 않음
+ch013-W03,Sebagian salah,Format rusak,'데이트나 할걸'이라는 아쉬움을 '데이트를 할 것을 후회한다'로 어색하게 왜곡
+ch013-W04,Salah,Kejadian dikarang,개장 전 현장 직원이 밀지 말라고 외친 것이지 이벤트 시작 후 아이들이 소리친 게 아님
+ch013-W05,Sebagian salah,Kejadian dikarang,이리나는 본인은 못 탄다고 했고 설효림은 양진수의 흡연을 나무람
+ch013-W06,Benar,,양진수가 중학교 때부터 설효림을 좋아하고 있었다는 내레이션과 일치
+ch013-W07,Sebagian salah,Tokoh tertukar,고백 못 한 이유 설명은 일치하나 내레이션(지수원 시점 회상·해설)을 양진수가 말한 것으로 서술함
+ch013-W08,Sebagian salah,Format rusak,내용은 지수원의 속마음과 일치하나 주어 인물명 없이 대명사 '그는'으로 서술함
+ch013-W09,Sebagian salah,Hubungan/alasan salah,이준현 불평은 일치하나 뒤절은 오자고 한 장본인(범인)이 지수원 본인이라는 유머 맥락을 잘못 서술함
+ch013-W10,Sebagian salah,Tokoh tertukar,버스 하차는 맞으나 사람이 많을 것 같다고 한 이는 이준현이고 이벤트 대비를 말한 이는 지수원임
+ch013-W11,Salah,Tokoh tertukar,개장 전 시간이며 놀이기구가 문제가 아니라고 말한 사람은 지수원이 아니라 오인호임
+ch013-W12,Salah,Tokoh tertukar,침 뱉지 말라고 한 상대는 설효림이 아닌 행인이고 짜증 낸 것도 이리나가 아니라 설효림임
+ch016-W01,Benar,,얼빵이(지수원)의 짠한 모습만 생각난다는 설효림 속마음 일치
+ch016-W02,Sebagian salah,Format rusak,'내레이션은'이 행위 주체처럼 서술되어 비문이 됨
+ch016-W03,Sebagian salah,Tokoh tertukar,양진수·이리나 깁스 대화는 맞으나 고맙다고 말하려 한 사람은 설효림이지 지수원이 아님
+ch016-W04,Sebagian salah,Tokoh tertukar,설효림 속마음은 일치하나 노래방 제안자는 양진수이고 오인호는 현장에 없음
+ch016-W05,Benar,,양진수가 노래방에 가자고 제안한 내용 일치
+ch016-W06,Benar,,이상한 하루였고 설효림 대신 다친 순간에 양진수와 양아치 패거리까지 고맙게 느껴진다는 지수원 속마음 일치
+ch016-W07,Benar,,부상당하고 소동 겪은 날을 이상한 하루였다고 회상하는 지수원 속마음 일치
+ch016-W08,Benar,Salinan dialog,뉴스 내레이션 문장을 요약 서술 없이 거의 그대로 복사함(사실 일치)
+ch016-W09,Salah,Tokoh tertukar,지수원을 놀린 사람은 박동·이리나이지 설효림이 아니며 노래방 제안도 양진수 단독임
+ch016-W10,Salah,Tokoh tertukar,고맙다고 말하려 한 사람은 설효림이지 지수원이 아님
+ch016-W11,Benar,,지수원이 좋은 꿈이라고 여기는 마지막 장면과 일치

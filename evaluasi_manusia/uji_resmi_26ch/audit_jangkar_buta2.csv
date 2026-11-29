@@ -1,0 +1,4 @@
+﻿kelompok,n,skor_buta2,skor_buta_resmi,delta_skor,abs_delta_skor,persen_sama_persis,persen_selisih_maks_05,kappa_unweighted,kappa_linear,kappa_quadratic,lolos_ambang_pra_daftar
+semua_52,52,0.4038,0.3269,-0.0769,0.0769,0.75,0.9808,0.6038,0.652,0.7095,True
+anchor_kobart_26,26,0.5192,0.3654,-0.1538,0.1538,0.6538,0.9615,0.4812,0.5255,0.5795,False
+anchor_t5_26,26,0.2885,0.2885,0.0,0.0,0.8462,1.0,0.7333,0.7806,0.838,True

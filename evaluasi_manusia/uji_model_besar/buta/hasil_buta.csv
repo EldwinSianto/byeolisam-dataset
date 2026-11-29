@@ -1,0 +1,7 @@
+﻿metode,kalimat_per_ch,skor_fakta,benar_per_ch,benar_bukan_salinan_per_ch,salah_pct,tokoh_tertukar_pct,saring
+"KoBART per adegan (penilaian SESI LAMA, tidak sebanding)",7.038,0.615,3.077,1.731,0.208,0.388,semua
+T5 base,9.115,0.409,1.692,1.692,0.367,0.439,semua
+T5-large,8.5,0.455,2.0,2.0,0.326,0.376,semua
+"KoBART per adegan (penilaian SESI LAMA, tidak sebanding)",4.577,0.748,2.731,1.692,0.101,0.227,+ cek
+T5 base,6.077,0.472,1.577,1.577,0.316,0.272,+ cek
+T5-large,6.115,0.472,1.462,1.462,0.296,0.308,+ cek

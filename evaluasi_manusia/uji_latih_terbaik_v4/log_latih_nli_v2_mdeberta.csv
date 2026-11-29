@@ -1,0 +1,7 @@
+﻿epoch,backbone,loss_train,val_auc_orig,val_auc_swap,val_auc_gab,val_ap_orig,detik,saved
+1,klue/roberta-large,0.6176,0.8187,0.7994,0.8091,0.5306,210.8,True
+2,klue/roberta-large,0.4749,0.8597,0.8523,0.856,0.5889,209.3,True
+3,klue/roberta-large,0.3716,0.8771,0.8638,0.8704,0.6609,211.2,True
+4,klue/roberta-large,0.3008,0.8888,0.8807,0.8847,0.6599,212.1,True
+5,klue/roberta-large,0.2357,0.8956,0.8929,0.8943,0.686,221.0,True
+6,klue/roberta-large,0.1966,0.8943,0.8919,0.8931,0.6839,223.4,False

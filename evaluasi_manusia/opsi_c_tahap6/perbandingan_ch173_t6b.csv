@@ -1,0 +1,30 @@
+﻿pipeline,unit,pos,gen,penilaian,skor,jenis,s_nli,s_comp,s_agree,kalimat,catatan
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),1,0,,Benar,1.0,,0.7751,0.0,0.0,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),2,1,,Benar,1.0,,0.7526,0.0,0.0,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),4,1,,Benar,1.0,,0.6783,0.0,0.0,아이들은 서로 욕을 한다.,오락실 게임 중 상대 아이들과 설민수가 거칠게 욕설을 주고받는 대사 일치
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),5,0,,Sebagian salah,0.5,Tokoh tertukar,0.6998,0.0,0.0,설민수는 친구들에게 시비를 건다.,설민수가 시비를 걸고 때린 대상은 본인의 '친구들'이 아니라 마음에 안 드는 녀석들이나 허세 부리던 상대임
+T5-v6 + v5(tau_std) [no_fb] (Tahap 5 verif),5,1,,Benar,1.0,,0.5618,0.0,0.0,설민수 아빠와 설효림은 설민수의 싸움을 말리려 한다.,설민수 아빠와 설효림이 각 장면에서 설민수에게 싸우지 말라고 말리는 내용 일치
+T5-v8L-DPO MBR + v5 (tau_strict) (Tahap 5),1,0,,Benar,1.0,,0.6795,0.0,0.0,설효림은 지수원에게 집에 아빠가 안 계셔서 설민수와 둘이 살고 있다고 설명한다.,"Pada panel 0-10 설효림 menjelaskan kepada 지수원 bahwa ayahnya tidak ada sehingga ibunya sibuk bekerja dan ia tinggal berdua dengan 설민수 (""우리 집은 아빠 안 계셔"", ""그래서 설민수랑 둘이 사는 거야"")."
+Cross-Gen 18b MBR (v8L+v6) + PenyaringV6 + Split-v6 Macro (Strict Top-K) (Tahap 6A),1,0,,Benar,1.0,,0.6795,0.0,0.0,설효림은 지수원에게 집에 아빠가 안 계셔서 설민수와 둘이 살고 있다고 설명한다.,"Pada panel 0-10 설효림 menjelaskan kepada 지수원 bahwa ayahnya tidak ada sehingga ibunya sibuk bekerja dan ia tinggal berdua dengan 설민수 (""우리 집은 아빠 안 계셔"", ""그래서 설민수랑 둘이 사는 거야"")."
+T5-v6 + PenyaringV6b + v5(tau_std) [no_fb] (Tahap 6B ablasinya),1,0,v6,Benar,1.0,,0.7751,0.7751,0.0,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+T5-v6 + PenyaringV6b + v5(tau_std) [no_fb] (Tahap 6B ablasinya),2,1,v6,Benar,1.0,,0.7526,0.7526,0.0,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+T5-v6 + PenyaringV6b + v5(tau_std) [no_fb] (Tahap 6B ablasinya),4,1,v6,Benar,1.0,,0.6783,0.6783,0.0,아이들은 서로 욕을 한다.,오락실 게임 중 상대 아이들과 설민수가 거칠게 욕설을 주고받는 대사 일치
+T5-v6 + PenyaringV6b + v5(tau_std) [no_fb] (Tahap 6B ablasinya),5,0,v6,Sebagian salah,0.5,Tokoh tertukar,0.6998,0.6998,0.0,설민수는 친구들에게 시비를 건다.,설민수가 시비를 걸고 때린 대상은 본인의 '친구들'이 아니라 마음에 안 드는 녀석들이나 허세 부리던 상대임
+T5-v6 + PenyaringV6b + v5(tau_std) [no_fb] (Tahap 6B ablasinya),5,1,v6,Benar,1.0,,0.5618,0.5618,0.0,설민수 아빠와 설효림은 설민수의 싸움을 말리려 한다.,설민수 아빠와 설효림이 각 장면에서 설민수에게 싸우지 말라고 말리는 내용 일치
+T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal),1,0,v9L,Benar,1.0,,0.6508,0.6508,0.0,설효림은 지수원에게 집에 아빠가 안 계신다고 말한다.,Sesuai ucapan Seol Hyorim kepada Ji Suwon bahwa ayahnya tidak ada di rumah karena telah meninggal.
+T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal),2,0,v9L,Benar,1.0,,0.8352,0.8352,0.0,지수원은 친척 형 중에 27살짜리 형이 있다고 말한다.,Sesuai ucapan Ji Suwon kepada Seol Hyorim bahwa ia memiliki sepupu laki-laki berusia 27 tahun.
+T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal),4,1,v9L,Benar,1.0,,0.5634,0.5634,0.0,아이들은 설민수를 놀린다.,Sesuai adegan di tempat arkade ketika anak-anak SMP menertawakan dan mengejek Seol Minsu sebagai anak SD.
+T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal),5,0,v9L,Benar,1.0,,0.8218,0.8218,0.0,설민수는 싸움에 재능이 있다고 속으로 생각한다.,Sesuai pikiran batin Seol Minsu dalam kilas balik bahwa ia memang memiliki bakat berkelahi.
+T5-v9-Colloq-Large + PenyaringV6b + v5(tau_std) (Tahap 6B tunggal),5,1,v9L,Benar,1.0,,0.613,0.613,0.0,설민수의 아빠는 설민수에게 싸움을 하지 말라고 경고한다.,Sesuai ucapan ayah Seol Minsu yang menegur dan melarang Minsu berkelahi lagi.
+T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida),1,0,v9L,Benar,1.0,,0.6508,0.6857,0.7961,설효림은 지수원에게 집에 아빠가 안 계신다고 말한다.,Sesuai ucapan Seol Hyorim kepada Ji Suwon bahwa ayahnya tidak ada di rumah karena telah meninggal.
+T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida),2,0,v9L,Benar,1.0,,0.8352,0.7237,0.3706,지수원은 친척 형 중에 27살짜리 형이 있다고 말한다.,Sesuai ucapan Ji Suwon kepada Seol Hyorim bahwa ia memiliki sepupu laki-laki berusia 27 tahun.
+T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida),4,1,v9L,Benar,1.0,,0.5634,0.5626,0.5603,아이들은 설민수를 놀린다.,Sesuai adegan di tempat arkade ketika anak-anak SMP menertawakan dan mengejek Seol Minsu sebagai anak SD.
+T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida),5,0,v9L,Benar,1.0,,0.8218,0.6932,0.2861,설민수는 싸움에 재능이 있다고 속으로 생각한다.,Sesuai pikiran batin Seol Minsu dalam kilas balik bahwa ia memang memiliki bakat berkelahi.
+T5-v9L Primary + Cross-Verified Supplement (Tahap 6B Hibrida),5,1,v9L,Benar,1.0,,0.613,0.558,0.3839,설민수의 아빠는 설민수에게 싸움을 하지 말라고 경고한다.,Sesuai ucapan ayah Seol Minsu yang menegur dan melarang Minsu berkelahi lagi.
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced),1,0,v6,Benar,1.0,,0.7751,0.749,0.6663,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced),2,0,v9L,Benar,1.0,,0.8352,0.6807,0.1913,지수원은 친척 형 중에 27살짜리 형이 있다고 말한다.,Sesuai ucapan Ji Suwon kepada Seol Hyorim bahwa ia memiliki sepupu laki-laki berusia 27 tahun.
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced),2,1,v6,Benar,1.0,,0.7526,0.7227,0.6283,설효림은 지수원에게 엄마에게 가오를 잡는 게 무슨 애냐고 쏘아붙인다.,설효림이 지수원에게 엄마한테 가오 잡는 게 무슨 애냐고 따진 대사 일치
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced),4,1,v6,Salah,0.0,Kejadian dikarang,0.758,0.6969,0.5035,아이들은 장난을 친다.,"해당 장면에 아이들이 장난치는 내용은 없으며, 오락실 게임 다툼 뒤 중학생들과 주먹다짐이 벌어지는 전개임"
+Dual-Dialog Consensus (v6+v9L) + PenyaringV6b (Balanced),5,0,v9L,Benar,1.0,,0.8218,0.7006,0.3167,설민수는 싸움에 재능이 있다고 속으로 생각한다.,Sesuai pikiran batin Seol Minsu dalam kilas balik bahwa ia memang memiliki bakat berkelahi.
+Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision),1,0,v6,Benar,1.0,,0.7751,0.7517,0.6972,설효림은 지수원에게 설민수가 엄마에게 싸가지없게 굴어서 싸운 일을 이야기한다.,설효림이 지수원에게 설민수가 엄마한테 싸가지없게 굴어 싸웠다고 털어놓은 대사 일치
+Tri-Gen Consensus (v6+v9L+v8L) + PenyaringV6b (High-Precision),2,0,v9L,Benar,1.0,,0.8352,0.6958,0.3706,지수원은 친척 형 중에 27살짜리 형이 있다고 말한다.,Sesuai ucapan Ji Suwon kepada Seol Hyorim bahwa ia memiliki sepupu laki-laki berusia 27 tahun.

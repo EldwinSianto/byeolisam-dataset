@@ -1,0 +1,10 @@
+{
+  "total_units": 84,
+  "switched_vs_beam0": 26,
+  "new_sents_vs_v1rerank": 17,
+  "graded_picked": 159,
+  "ungraded_picked": 12,
+  "graded_mean_skor_all": 0.3994,
+  "graded_mean_skor_tau_std": 0.6691,
+  "graded_std_n": 68
+}

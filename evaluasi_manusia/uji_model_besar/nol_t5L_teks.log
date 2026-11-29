@@ -1,0 +1,4 @@
+W1116 18:16:11.406000 32060 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 29086.51it/s]
+{'model': 't5L_teks', 'base': 'lcw99/t5-large-korean-text-summary', 'fine_tune': False, 'seed': -1, 'kalimat_per_ch': 6.0625, 'lolos_per_ch': 5.3125, 'terverifikasi_per_ch': 1.75, 'lolos_dr_yg_dicek': 0.7368, 'sim_kal': 0.1102, 'uji_kalimat_per_ch': 7.1538, 'uji_lolos_per_ch': 6.1154, 'uji_terverifikasi_per_ch': 3.0769, 'uji_lolos_dr_yg_dicek': 0.8247, 'uji_sim_kal': 0.1256, 'ringkasan': 't5L_teks_dasar'}

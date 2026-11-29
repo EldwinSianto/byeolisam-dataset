@@ -1,0 +1,14 @@
+﻿pipeline,n,kal_per_ch,zero_ch,compound_pct,has_ilhaeng_pct,mean_v3_ens_foc,mean_v4_win,mean_v4_ens_3
+T5-v6_v1rr + v3(tau_std)+fb2,53,3.53,0,0.0377,0.0,0.6933,0.6697,0.6842
+T5-v6_v1rr + v4(tau_std)+floor,64,4.27,0,0.0312,0.0,0.6475,0.7638,0.7011
+T5-v6_v1rr + v4(tau_std) [no_fb],62,4.13,0,0.0323,0.0,0.6512,0.7703,0.7064
+v7L_beam0 | + v5,108,7.2,0,0.0556,0.0093,0.5961,0.5852,0.587
+v7L_beam0 | + v5 + v4(tau_std)+floor,64,4.27,0,0.0625,0.0156,0.6568,0.7406,0.6968
+v7L_beam0 | + v5 + pos<=1 + no_ilhaeng + v4(tau_std)+floor,62,4.13,0,0.0645,0.0,0.6546,0.7417,0.6961
+v7L_beam0 | + v5 + pos<=1 + no_ilhaeng + v4(tau_std) [no_fb],61,4.07,0,0.0656,0.0,0.6565,0.7454,0.6987
+v7L_beam0 | + v5 + pos<=1 + no_ilhaeng + v4(tau_strict),38,2.53,1,0.0789,0.0,0.6733,0.797,0.7333
+v7L_v4rerank | + v5,114,7.6,0,0.0439,0.0088,0.6044,0.6193,0.6053
+v7L_v4rerank | + v5 + v4(tau_std)+floor,72,4.8,0,0.0556,0.0139,0.6496,0.7479,0.692
+v7L_v4rerank | + v5 + pos<=1 + no_ilhaeng + v4(tau_std)+floor,70,4.67,0,0.0571,0.0,0.648,0.7489,0.6913
+v7L_v4rerank | + v5 + pos<=1 + no_ilhaeng + v4(tau_std) [no_fb],69,4.6,0,0.058,0.0,0.6476,0.7522,0.6926
+v7L_v4rerank | + v5 + pos<=1 + no_ilhaeng + v4(tau_strict),45,3.0,0,0.0889,0.0,0.6761,0.8019,0.7319

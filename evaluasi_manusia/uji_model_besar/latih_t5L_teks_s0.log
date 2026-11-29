@@ -1,0 +1,9 @@
+{'epoch': 0, 'loss_val': 2.1308}
+{'epoch': 1, 'loss_latih': 1.6095, 'loss_val': 1.3624, 'detik': 278.3, 'disimpan': True}
+{'epoch': 2, 'loss_latih': 1.1463, 'loss_val': 1.3271, 'detik': 276.1, 'disimpan': True}
+{'epoch': 3, 'loss_latih': 0.8314, 'loss_val': 1.3702, 'detik': 275.0}
+{'epoch': 4, 'loss_latih': 0.6091, 'loss_val': 1.4538, 'detik': 275.7}
+W1116 18:52:41.967000 34096 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 40460.83it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'model': 't5L_teks', 'base': 'lcw99/t5-large-korean-text-summary', 'fine_tune': True, 'seed': 0, 'lr': 0.0001, 'n_latih': 781, 'epoch_terbaik': 2, 'loss_val': 1.3271, 'menit_latih': 19.0, 'kalimat_per_ch': 8.875, 'lolos_per_ch': 6.0, 'terverifikasi_per_ch': 5.5, 'lolos_dr_yg_dicek': 0.6567, 'sim_kal': 0.1095, 'uji_kalimat_per_ch': 8.5, 'uji_lolos_per_ch': 6.1154, 'uji_terverifikasi_per_ch': 5.4231, 'uji_lolos_dr_yg_dicek': 0.6946, 'uji_sim_kal': 0.1567, 'ringkasan': 't5L_teks_806_s0'}

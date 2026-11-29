@@ -1,0 +1,17 @@
+{
+  "early_stop_gate": false,
+  "v6c_mdeb_2m7": {
+    "sel_t5": 0.8127,
+    "auc_val_6c_contrast": 0.7929,
+    "auc_uji_v5_ns_u": 0.7241,
+    "auc_uji_v5_ben_u": 0.8403,
+    "auc_val_chs_hard": 0.8738
+  },
+  "v5_mdeb_2m7": {
+    "sel_t5": 0.8283,
+    "auc_val_6c_contrast": 0.6282,
+    "auc_uji_v5_ns_u": 0.7508,
+    "auc_uji_v5_ben_u": 0.8652,
+    "auc_val_chs_hard": 0.8688
+  }
+}

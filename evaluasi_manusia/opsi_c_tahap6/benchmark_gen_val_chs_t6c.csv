@@ -1,0 +1,8 @@
+﻿generator,seleksi,n,kal_per_unit,lolos_v6c_pct,compound_pct,exact_subj_match_pct,sim_gold,rouge_l_f1,mean_nli_win,ch_nonempty,macro0_proxy,micro_proxy
+T5-v6-Base,single_v5_v6c_bge_boost_v6c,48,0.762,1.0,0.0625,0.6667,0.6369,0.4598,0.7172,12,0.4542,0.4583
+T5-v8-Large-DPO,single_v5_v6c_bge_boost_v6c,42,0.667,1.0,0.0,0.7857,0.6955,0.5093,0.6863,12,0.6438,0.5952
+T5-v9-Colloq-Large,single_v5_v6c_bge_boost_v6c,39,0.619,1.0,0.0256,0.8974,0.7288,0.53,0.6758,12,0.7528,0.7564
+Dual-Dialog (v6+v9L),6C_Policy_Only,31,0.492,1.0,0.0,0.9032,0.6863,0.5117,0.7637,12,0.6806,0.7419
+Dual-Dialog (v6+v9L),6C_NLI_Only_Sym6B,32,0.508,1.0,0.0,0.9062,0.6967,0.5127,0.7528,12,0.8007,0.7969
+Dual-Dialog (v6+v9L),6C_Full_Asym,30,0.476,1.0,0.0,0.9667,0.7189,0.5272,0.7552,12,0.8563,0.85
+Tri-Gen (v6+v9L+v8L),6C_TriGen_Asym,38,0.603,1.0,0.0,0.8421,0.6831,0.5167,0.7565,12,0.6729,0.6711

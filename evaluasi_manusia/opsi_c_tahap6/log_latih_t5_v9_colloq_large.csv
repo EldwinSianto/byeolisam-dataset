@@ -1,0 +1,6 @@
+﻿epoch,mode,loss_latih,loss_ce,loss_con,val_loss_orig,val_loss_swap,val_loss_gab,val_acc_orig,val_acc_swap,val_acc_multi,margin_orig,margin_swap,detik,disimpan
+0,adafactor_full,,,,1.61,1.6337,1.6219,0.8095,0.6667,0.8306,0.1184,0.0849,0.0,
+1,adafactor_full,3.6575,3.0437,0.9442,1.2071,1.2158,1.2115,0.873,0.7937,0.8952,0.2177,0.1652,412.1,True
+2,adafactor_full,3.1795,2.6673,0.7881,1.1247,1.1482,1.1365,0.8571,0.7937,0.8952,0.337,0.2682,413.1,True
+3,adafactor_full,2.9683,2.5534,0.6383,1.1343,1.1552,1.1448,0.873,0.8095,0.8992,0.5518,0.484,407.4,
+4,adafactor_full,2.8309,2.4669,0.5601,1.1428,1.1528,1.1478,0.8254,0.7937,0.8831,0.7531,0.6711,404.3,

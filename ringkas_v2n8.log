@@ -1,0 +1,17 @@
+W1116 09:10:45.056000 13180 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/260 [00:00<?, ?it/s]Loading weights:  43%|████▎     | 111/260 [00:00<00:00, 1081.49it/s]Loading weights:  85%|████████▍ | 220/260 [00:00<00:00, 709.78it/s] Loading weights: 100%|██████████| 260/260 [00:00<00:00, 882.08it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 18955.91it/s]
+ch146 unit 7 | cek 3 | ver 2 | ver_multi 5
+ch164 unit 6 | cek 4 | ver 1 | ver_multi 4
+ch165 unit 5 | cek 4 | ver 1 | ver_multi 4
+ch171 unit 5 | cek 6 | ver 2 | ver_multi 5
+ch182 unit 5 | cek 7 | ver 5 | ver_multi 8
+ch184 unit 4 | cek 2 | ver 0 | ver_multi 4
+ch188 unit 6 | cek 4 | ver 2 | ver_multi 7
+ch191 unit 5 | cek 3 | ver 1 | ver_multi 3
+ch203 unit 5 | cek 3 | ver 0 | ver_multi 1
+ch208 unit 6 | cek 6 | ver 2 | ver_multi 5
+ch211 unit 6 | cek 6 | ver 4 | ver_multi 6
+ch216 unit 4 | cek 5 | ver 3 | ver_multi 3
+tersimpan: evaluasi_manusia/uji_verifier_v2/kandidat.csv (tau 0.600)
