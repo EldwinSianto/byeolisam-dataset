@@ -1,0 +1,49 @@
+{
+  "keterangan": {
+    "train_at_chs": "139 chapter latih aman (743 unit di acuan/adegan_latih_atomik.csv)",
+    "val_chs": "12 chapter validasi aman (63 unit di acuan/adegan_latih_atomik.csv)",
+    "setel_16": "16 chapter sanity check awal (ch001-ch016, tanpa acuan atomik)",
+    "train_uji_16": "16 chapter historis pra-Opsi C (dipertahankan terpisah agar bebas kebocoran)",
+    "val_uji_10": "10 chapter validasi verifikator NLI (jangan dipakai latih generator)",
+    "rem15": "15 chapter set evaluasi benchmark utama — JANGAN dipakai melatih model",
+    "cadangan8": "8 chapter hold-out bersih sekali pakai — JANGAN disentuh saat eksperimen"
+  },
+  "train_at_chs": [
+    "ch018", "ch019", "ch021", "ch022", "ch023", "ch024", "ch025", "ch026", "ch027", "ch028",
+    "ch029", "ch031", "ch032", "ch033", "ch034", "ch035", "ch036", "ch037", "ch038", "ch039",
+    "ch043", "ch044", "ch045", "ch046", "ch047", "ch048", "ch049", "ch051", "ch052", "ch053",
+    "ch054", "ch055", "ch056", "ch057", "ch059", "ch060", "ch061", "ch062", "ch064", "ch065",
+    "ch067", "ch069", "ch070", "ch071", "ch072", "ch074", "ch075", "ch077", "ch078", "ch079",
+    "ch081", "ch082", "ch083", "ch085", "ch086", "ch088", "ch089", "ch090", "ch091", "ch093",
+    "ch095", "ch096", "ch097", "ch098", "ch099", "ch100", "ch101", "ch103", "ch104", "ch105",
+    "ch106", "ch107", "ch108", "ch109", "ch110", "ch111", "ch113", "ch115", "ch116", "ch118",
+    "ch119", "ch120", "ch121", "ch123", "ch124", "ch125", "ch126", "ch127", "ch128", "ch129",
+    "ch131", "ch132", "ch133", "ch134", "ch136", "ch137", "ch138", "ch140", "ch141", "ch144",
+    "ch145", "ch147", "ch148", "ch149", "ch151", "ch152", "ch153", "ch154", "ch155", "ch156",
+    "ch157", "ch159", "ch161", "ch162", "ch166", "ch167", "ch168", "ch174", "ch175", "ch179",
+    "ch180", "ch183", "ch186", "ch187", "ch190", "ch192", "ch193", "ch194", "ch197", "ch198",
+    "ch199", "ch201", "ch202", "ch205", "ch209", "ch212", "ch213", "ch214", "ch215"
+  ],
+  "val_chs": [
+    "ch017", "ch041", "ch042", "ch066", "ch094", "ch114", "ch117", "ch142", "ch163", "ch178",
+    "ch206", "ch217"
+  ],
+  "setel_16": [
+    "ch001", "ch002", "ch003", "ch004", "ch005", "ch006", "ch007", "ch008",
+    "ch009", "ch010", "ch011", "ch012", "ch013", "ch014", "ch015", "ch016"
+  ],
+  "train_uji_16": [
+    "ch020", "ch040", "ch050", "ch063", "ch068", "ch076", "ch080", "ch087",
+    "ch092", "ch112", "ch122", "ch135", "ch139", "ch150", "ch170", "ch195"
+  ],
+  "val_uji_10": [
+    "ch030", "ch058", "ch073", "ch084", "ch102", "ch130", "ch143", "ch160", "ch185", "ch210"
+  ],
+  "rem15": [
+    "ch146", "ch164", "ch169", "ch171", "ch173", "ch176", "ch182", "ch184",
+    "ch189", "ch191", "ch196", "ch203", "ch207", "ch211", "ch216"
+  ],
+  "cadangan8": [
+    "ch158", "ch165", "ch172", "ch177", "ch181", "ch188", "ch204", "ch208"
+  ]
+}
